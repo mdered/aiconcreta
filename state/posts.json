@@ -614,7 +614,10 @@
       "media/2026-11-19-ai-mode-chat-temporanee/07.jpg"
     ],
     "kind": "news",
+    "media_id": "18146418748618835",
     "msg_id": 212,
+    "permalink": "https://www.instagram.com/p/DgSziN4CXKP/",
+    "published_at": "2026-11-28T17:36:16+00:00",
     "reel": {
       "msg_id": 227,
       "status": "scheduled",
@@ -622,7 +625,7 @@
       "when": "2026-11-28T21:00:00+01:00"
     },
     "sent_at": "2026-11-19T05:33:53+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-11-28T18:30:00+01:00"
   },
   "2026-11-19-gemini-android-go": {
