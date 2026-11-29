@@ -1553,6 +1553,7 @@
       487
     ],
     "created": "2026-11-29T07:00:00+01:00",
+    "decided_at": "2026-11-29T16:14:19+00:00",
     "hash": "36b9b99a42e7dd4bdee426d8152e95b1280c25e27affc517278ef18a3fbe0e7d",
     "images": [
       "media/2026-11-29-italia-data-center/01.jpg",
@@ -1565,8 +1566,15 @@
     ],
     "kind": "italia",
     "msg_id": 488,
+    "reel": {
+      "msg_id": 505,
+      "status": "scheduled",
+      "video": "media/2026-11-29-italia-data-center/reel.mp4",
+      "when": "2026-12-11T21:00:00+01:00"
+    },
     "sent_at": "2026-11-29T05:34:00+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-11T18:30:00+01:00"
   },
   "2026-11-29-prompt-imparare-argomento": {
     "album": [
@@ -1578,6 +1586,7 @@
       494
     ],
     "created": "2026-11-29T07:00:00+01:00",
+    "decided_at": "2026-11-29T16:14:20+00:00",
     "hash": "0950680aa10a6e07d42352eab5608d68761bee55e217a9e585016c831087a291",
     "images": [
       "media/2026-11-29-prompt-imparare-argomento/01.jpg",
@@ -1590,7 +1599,8 @@
     "kind": "prompt",
     "msg_id": 495,
     "sent_at": "2026-11-29T05:34:02+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-12T12:30:00+01:00"
   },
   "2026-11-29-prompt-sollecito": {
     "album": [
@@ -1602,6 +1612,7 @@
       501
     ],
     "created": "2026-11-29T07:00:00+01:00",
+    "decided_at": "2026-11-29T16:14:21+00:00",
     "hash": "4a15711ee95d546a0288e5189314e7c220f5132ce97ce67a36ee2f95d715b7df",
     "images": [
       "media/2026-11-29-prompt-sollecito/01.jpg",
@@ -1614,6 +1625,7 @@
     "kind": "prompt",
     "msg_id": 502,
     "sent_at": "2026-11-29T05:34:03+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-12T18:30:00+01:00"
   }
 }
