@@ -1,0 +1,25 @@
+{
+  "id": "2026-11-29-prompt-sollecito",
+  "kind": "prompt",
+  "created": "2026-11-29T07:00:00+01:00",
+  "story_key": "evergreen:prompt-sollecito",
+  "sources": [],
+  "slides": [
+    {"type": "cover", "title": "Un sollecito di pagamento *gentile ma fermo*", "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+     "image_prompt": "A single sheet of paper pinned to a concrete wall by a lime-lit nail, a small clock face carved in the stone beside it."},
+    {"type": "point", "title": "Il problema", "body": "Una fattura è scaduta e non sai come scriverlo. Se sei troppo morbido ti ignorano, se sei duro rovini il rapporto."},
+    {"type": "prompt", "title": "Scrivi i dati, poi questo:", "prompt": "Scrivi una mail di sollecito per una fattura scaduta. Tono: cortese e deciso, tra due professionisti. Massimo 6 righe. Includi: numero fattura [N], importo [€], scadenza [data], una nuova data entro cui pagare [data] e una frase che chiede conferma. Non minacciare azioni legali e non inventare dati.",
+     "note": "Non incollare dati riservati del cliente."},
+    {"type": "list", "title": "Perché funziona", "items": ["Tono e lunghezza sono definiti", "Dati e nuova scadenza rendono facile rispondere", "Niente minacce: il rapporto resta in piedi"]},
+    {"type": "concreto", "items": ["Riempi le parentesi con i tuoi dati e rileggi prima di inviare.", "Se il ritardo continua, per le azioni legali chiedi a un professionista."]}
+  ],
+  "caption": "Il sollecito che rimandi da giorni si scrive in un minuto.\n\nCopia il prompt dalla slide 3 e inserisci numero fattura, importo, scadenza e nuova data: l'AI scrive una mail cortese e decisa, in massimo 6 righe, senza minacce.\n\nIn concreto: riempi le parentesi con i tuoi dati e rileggi prima di inviare.\n\nTu come scrivi un sollecito?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#prompt", "#freelance", "#lavoro"],
+  "voiceover": [
+    "Un sollecito di pagamento gentile ma fermo? Te lo scrive l'AI.",
+    "Il problema: se sei troppo morbido ti ignorano, se sei duro rovini il rapporto.",
+    "Dai all'AI numero fattura, importo, scadenza e una nuova data entro cui pagare.",
+    "Chiedi massimo sei righe, tono cortese e deciso, senza minacce.",
+    "In concreto: riempi i tuoi dati e rileggi prima di inviare."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-29-italia-data-center",
+  "kind": "italia",
+  "created": "2026-11-29T07:00:00+01:00",
+  "story_key": "https://www.ai4business.it/data-center/data-center-litalia-puo-triplicare-la-capacita-entro-il-2030-due-anni-per-attrarre-investimenti/",
+  "sources": [
+    {"name": "AI4Business (studio BCG sui data center)", "url": "https://www.ai4business.it/data-center/data-center-litalia-puo-triplicare-la-capacita-entro-il-2030-due-anni-per-attrarre-investimenti/"}
+  ],
+  "slides": [
+    {"type": "cover", "title": "I data center dell'AI: l'Italia *può triplicare* la capacità", "sub": "Lo dice uno studio di BCG. Ecco i numeri e gli ostacoli.",
+     "image_prompt": "A long concrete corridor lined with identical dark server cabinets, a single lime light glowing at the far end."},
+    {"type": "point", "title": "Cos'è un data center", "body": "È il capannone pieno di computer dove girano chatbot e servizi cloud. Più AI usiamo, più ne servono. Secondo lo studio, circa metà della domanda mondiale è legata all'AI."},
+    {"type": "list", "title": "I numeri per l'Italia", "items": ["Oggi: 0,6 GW di capacità IT", "Al 2030, scenario base: 1,2 GW", "Pieno potenziale: 1,7–1,9 GW", "Consumi: da circa 4 TWh l'anno (1,3% della domanda) a 10–20 TWh nel 2030 (5–10%)"]},
+    {"type": "point", "title": "Il nodo energia", "body": "Tra gennaio e ottobre 2025 l'elettricità all'ingrosso è costata in media 116 euro al megawattora in Italia, contro 61 in Francia e 65 in Spagna. Per lo studio, senza incentivi i progetti italiani sono \"strutturalmente meno competitivi\"."},
+    {"type": "point", "title": "Cosa è già cambiato", "body": "Il Decreto Bollette 2026 introduce un'autorizzazione unica: al massimo 10 mesi, prorogabili di 3. Lo studio indica anche rete elettrica, competenze e tempi dei trasformatori tra le sfide."},
+    {"type": "concreto", "items": ["Ogni chat con l'AI passa da un data center: l'energia è parte del costo.", "Se vivi vicino a un progetto, cerca le informazioni del tuo Comune."]}
+  ],
+  "caption": "Più AI usiamo, più data center servono. L'Italia può triplicarli entro il 2030.\n\nLo dice uno studio di Boston Consulting Group, riportato da AI4Business: da 0,6 GW di capacità IT oggi a 1,7–1,9 GW nello scenario di pieno potenziale. I consumi salirebbero da circa 4 TWh l'anno a 10–20 TWh. Il freno principale è l'energia: 116 euro al MWh in Italia, 61 in Francia.\n\nIn concreto: ogni chat con l'AI passa da un data center, e l'energia è parte del costo.\n\nVorresti un data center vicino a casa tua?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#datacenter", "#energia", "#italia", "#tecnologia"],
+  "voiceover": [
+    "L'Italia può triplicare i suoi data center entro il 2030, dice uno studio di BCG.",
+    "I data center sono i grandi capannoni di computer dove girano chatbot e servizi cloud.",
+    "Oggi l'Italia ha zero virgola sei gigawatt. Nello scenario migliore arriva a quasi due.",
+    "Il freno è l'energia: costa centosedici euro al megawattora, contro sessantuno in Francia.",
+    "Il Decreto Bollette 2026 prevede un'autorizzazione unica, al massimo dieci mesi.",
+    "In concreto: ogni chat con l'AI passa da un data center, e l'energia è parte del costo."
+  ]
+}

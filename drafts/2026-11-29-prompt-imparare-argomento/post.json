@@ -1,0 +1,25 @@
+{
+  "id": "2026-11-29-prompt-imparare-argomento",
+  "kind": "prompt",
+  "created": "2026-11-29T07:00:00+01:00",
+  "story_key": "evergreen:prompt-imparare-argomento",
+  "sources": [],
+  "slides": [
+    {"type": "cover", "title": "Impara un argomento nuovo *in tre passi*", "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+     "image_prompt": "Three concrete steps rising from a dark floor, the top step lit by a single lime light."},
+    {"type": "point", "title": "Il problema", "body": "Devi capire un tema nuovo per lavoro, dalla contabilità a un software. Online trovi troppo, e non sai da dove partire."},
+    {"type": "prompt", "title": "Cambia solo la prima riga:", "prompt": "Voglio imparare: [argomento]. Io parto da zero e ho 30 minuti al giorno. Spiegami le 5 idee base con un esempio dalla vita quotidiana. Poi fammi 3 domande per verificare se ho capito e aspetta le mie risposte prima di continuare.",
+     "note": "Verifica sempre i dettagli importanti su una fonte ufficiale."},
+    {"type": "list", "title": "Perché funziona", "items": ["Dici da dove parti e quanto tempo hai", "Cinque idee base, non un muro di testo", "Le domande ti fanno ripassare davvero"]},
+    {"type": "concreto", "items": ["Scegli un argomento che ti serve questa settimana.", "Rispondi alle domande prima di chiedere altro."]}
+  ],
+  "caption": "Non serve un corso per capire le basi di un tema.\n\nCopia il prompt dalla slide 3 e cambia solo l'argomento: l'AI ti spiega 5 idee base con esempi concreti, poi ti fa 3 domande per controllare che tu abbia capito.\n\nIn concreto: scegli un tema che ti serve questa settimana e rispondi alle domande prima di andare avanti.\n\nCosa vorresti imparare per primo?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#prompt", "#studio", "#lavoro"],
+  "voiceover": [
+    "Vuoi imparare un argomento nuovo? Fallo in tre passi con l'AI.",
+    "Il problema: online trovi troppo e non sai da dove partire.",
+    "Scrivi l'argomento, dici che parti da zero e quanto tempo hai.",
+    "L'AI ti spiega cinque idee base, poi ti fa tre domande per controllare.",
+    "In concreto: scegli un tema che ti serve questa settimana."
+  ]
+}
