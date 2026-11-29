@@ -690,14 +690,17 @@
       "media/2026-11-19-italia-imprese-ai-istat/06.jpg"
     ],
     "kind": "italia",
+    "media_id": "18123894566098314",
     "msg_id": 226,
+    "permalink": "https://www.instagram.com/p/DgVYUSwFy6M/",
+    "published_at": "2026-11-29T17:36:12+00:00",
     "reel": {
       "attempts": 3,
       "error": "Gemini TTS HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
       "status": "make_failed"
     },
     "sent_at": "2026-11-19T05:33:56+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-11-29T18:30:00+01:00"
   },
   "2026-11-20-canva-interruttore-ai": {
