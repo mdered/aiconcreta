@@ -1630,6 +1630,12 @@
     ],
     "kind": "prompt",
     "msg_id": 502,
+    "reel": {
+      "msg_id": 507,
+      "status": "scheduled",
+      "video": "media/2026-11-29-prompt-sollecito/reel.mp4",
+      "when": "2026-12-12T21:00:00+01:00"
+    },
     "sent_at": "2026-11-29T05:34:03+00:00",
     "status": "scheduled",
     "when": "2026-12-12T18:30:00+01:00"
