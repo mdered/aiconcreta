@@ -652,7 +652,10 @@
       "media/2026-11-19-gemini-android-go/06.jpg"
     ],
     "kind": "tool",
+    "media_id": "18019912442988718",
     "msg_id": 219,
+    "permalink": "https://www.instagram.com/p/DgUvG9XDd2k/",
+    "published_at": "2026-11-29T11:36:03+00:00",
     "reel": {
       "msg_id": 362,
       "status": "scheduled",
@@ -660,7 +663,7 @@
       "when": "2026-11-29T13:00:00+01:00"
     },
     "sent_at": "2026-11-19T05:33:55+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-11-29T12:30:00+01:00"
   },
   "2026-11-19-italia-imprese-ai-istat": {
