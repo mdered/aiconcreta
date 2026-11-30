@@ -1,0 +1,25 @@
+{
+  "id": "2026-11-30-prompt-regalo-budget",
+  "kind": "prompt",
+  "created": "2026-11-30T07:00:00+01:00",
+  "story_key": "evergreen:prompt-regalo-budget",
+  "sources": [],
+  "slides": [
+    {"type": "cover", "title": "Un regalo giusto *entro il budget*", "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+     "image_prompt": "A small matte black gift box on a concrete block, a lime ribbon glowing softly, empty dark space below."},
+    {"type": "point", "title": "Il problema", "body": "Natale si avvicina e non sai cosa regalare. Cerchi a caso e finisci per prendere la prima cosa che trovi."},
+    {"type": "prompt", "title": "Descrivi la persona, poi questo:", "prompt": "Aiutami a scegliere un regalo di Natale. Persona: [età, rapporto con me, interessi]. Budget massimo: [€]. Dammi 5 idee diverse, ognuna con una riga sul perché potrebbe piacere. Poi fammi 3 domande per capire quale scegliere. Non citare prezzi precisi né negozi.",
+     "note": "Non incollare dati personali di altri: bastano età e interessi."},
+    {"type": "list", "title": "Perché funziona", "items": ["Budget e persona rendono le idee concrete", "Cinque idee diverse, non una sola", "Le domande finali ti aiutano a decidere", "Niente prezzi inventati: li controlli tu"]},
+    {"type": "concreto", "items": ["Riempi le parentesi e scegli 2 idee su 5.", "Cerca tu prezzi e disponibilità prima di comprare."]}
+  ],
+  "caption": "Il regalo di Natale giusto, senza girare a vuoto.\n\nCopia il prompt dalla slide 3 e inserisci età, interessi e budget. L'AI ti dà 5 idee diverse e 3 domande per scegliere. I prezzi li controlli tu.\n\nIn concreto: riempi le parentesi e scegli 2 idee su 5.\n\nChe regalo cerchi quest'anno?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#prompt", "#natale", "#regali"],
+  "voiceover": [
+    "Non sai cosa regalare a Natale? Fatti aiutare dall'AI, con un budget chiaro.",
+    "Il problema: cerchi a caso e prendi la prima cosa che trovi.",
+    "Descrivi la persona, scrivi il budget e chiedi cinque idee diverse.",
+    "Fatti fare anche tre domande per scegliere. I prezzi, controllali tu.",
+    "In concreto: scegli due idee su cinque e cerca tu i prezzi."
+  ]
+}

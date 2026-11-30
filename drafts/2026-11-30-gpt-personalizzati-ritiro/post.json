@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-30-gpt-personalizzati-ritiro",
+  "kind": "news",
+  "created": "2026-11-30T07:00:00+01:00",
+  "story_key": "https://mixed-news.com/en/openai-retiring-custom-gpts-what-carries-over-to-plugins/",
+  "sources": [
+    {"name": "OpenAI: Moving your custom GPT workflows to plugins", "url": "https://learn.chatgpt.com/docs/migrate-custom-gpts"},
+    {"name": "Mixed", "url": "https://mixed-news.com/en/openai-retiring-custom-gpts-what-carries-over-to-plugins/"},
+    {"name": "Edtech Innovation Hub", "url": "https://www.edtechinnovationhub.com/news/openai-to-retire-custom-gpts-in-december-as-creators-move-to-plugins"}
+  ],
+  "slides": [
+    {"type": "cover", "title": "I tuoi *GPT personalizzati* stanno per chiudere", "sub": "OpenAI li sostituisce con i plugin. Cosa fare prima dell'11 dicembre.",
+     "image_prompt": "A row of small matte black blocks on a concrete shelf, the last one fading into a lime-lit outline, empty shelf space to the right."},
+    {"type": "point", "title": "Cosa succede", "body": "OpenAI sta ritirando i GPT personalizzati di ChatGPT e li sostituisce con i plugin. Le testate che riportano l'annuncio indicano l'11 dicembre 2026 come data di chiusura."},
+    {"type": "list", "title": "Cosa passa al plugin", "items": ["Le istruzioni diventano una \"skill\"", "I file di conoscenza vengono copiati", "Le app collegate restano nel plugin"]},
+    {"type": "list", "title": "Cosa non passa", "items": ["Le azioni personalizzate: vanno ricreate", "Il modello scelto per il GPT", "La condivisione: il plugin parte privato"]},
+    {"type": "concreto", "items": ["Elenca i GPT che usi ogni settimana, anche quelli fatti da altri.", "Se ne hai creato uno: apri \"I miei GPT\", scegli \"Migra a plugin\" e provalo su un caso reale.", "Salva le istruzioni altrove: ti servono anche se cambi strumento."]}
+  ],
+  "caption": "I GPT personalizzati di ChatGPT chiudono l'11 dicembre.\n\nOpenAI li sostituisce con i plugin. Le istruzioni e i file si possono migrare, le azioni personalizzate no. Il plugin nasce privato: chi usava il GPT non ci accede in automatico. La data può variare in base all'account o al workspace.\n\nIn concreto: elenca i GPT che usi e, se li hai creati tu, migrali e testali.\n\nQuale GPT personalizzato userai di meno?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#openai", "#produttività", "#lavoro"],
+  "voiceover": [
+    "I GPT personalizzati di ChatGPT chiudono l'11 dicembre. Al loro posto arrivano i plugin.",
+    "OpenAI sta ritirando i GPT personalizzati e li sostituisce con i plugin.",
+    "Le istruzioni diventano una skill. I file e le app collegate passano al plugin.",
+    "Le azioni personalizzate no: vanno ricreate. E il plugin parte privato.",
+    "In concreto: elenca i GPT che usi e migra quelli che hai creato."
+  ]
+}
