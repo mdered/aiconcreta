@@ -1642,5 +1642,77 @@
     "sent_at": "2026-11-29T05:34:03+00:00",
     "status": "scheduled",
     "when": "2026-12-12T18:30:00+01:00"
+  },
+  "2026-11-30-alexa-shopping-italia": {
+    "album": [
+      509,
+      510,
+      511,
+      512,
+      513,
+      514
+    ],
+    "created": "2026-11-30T07:00:00+01:00",
+    "hash": "7b488f679942181ca3f70b25224d05ed3f630c1350ba7855b050a3b35a547203",
+    "images": [
+      "media/2026-11-30-alexa-shopping-italia/01.jpg",
+      "media/2026-11-30-alexa-shopping-italia/02.jpg",
+      "media/2026-11-30-alexa-shopping-italia/03.jpg",
+      "media/2026-11-30-alexa-shopping-italia/04.jpg",
+      "media/2026-11-30-alexa-shopping-italia/05.jpg",
+      "media/2026-11-30-alexa-shopping-italia/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 515,
+    "sent_at": "2026-11-30T05:35:02+00:00",
+    "status": "sent"
+  },
+  "2026-11-30-gpt-personalizzati-ritiro": {
+    "album": [
+      516,
+      517,
+      518,
+      519,
+      520,
+      521
+    ],
+    "created": "2026-11-30T07:00:00+01:00",
+    "hash": "836b133ae1cdd7942b0faaea098dda66401d66935d47e2123176fc6f99617026",
+    "images": [
+      "media/2026-11-30-gpt-personalizzati-ritiro/01.jpg",
+      "media/2026-11-30-gpt-personalizzati-ritiro/02.jpg",
+      "media/2026-11-30-gpt-personalizzati-ritiro/03.jpg",
+      "media/2026-11-30-gpt-personalizzati-ritiro/04.jpg",
+      "media/2026-11-30-gpt-personalizzati-ritiro/05.jpg",
+      "media/2026-11-30-gpt-personalizzati-ritiro/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 522,
+    "sent_at": "2026-11-30T05:35:04+00:00",
+    "status": "sent"
+  },
+  "2026-11-30-prompt-regalo-budget": {
+    "album": [
+      523,
+      524,
+      525,
+      526,
+      527,
+      528
+    ],
+    "created": "2026-11-30T07:00:00+01:00",
+    "hash": "09df7e9253a9a3333331b90965a354ffa625c4a60159b3ed69716c7a863263ed",
+    "images": [
+      "media/2026-11-30-prompt-regalo-budget/01.jpg",
+      "media/2026-11-30-prompt-regalo-budget/02.jpg",
+      "media/2026-11-30-prompt-regalo-budget/03.jpg",
+      "media/2026-11-30-prompt-regalo-budget/04.jpg",
+      "media/2026-11-30-prompt-regalo-budget/05.jpg",
+      "media/2026-11-30-prompt-regalo-budget/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 529,
+    "sent_at": "2026-11-30T05:35:06+00:00",
+    "status": "sent"
   }
 }
