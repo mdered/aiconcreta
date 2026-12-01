@@ -1758,6 +1758,7 @@
       541
     ],
     "created": "2026-12-01T07:00:00+01:00",
+    "decided_at": "2026-12-01T09:24:24+00:00",
     "hash": "dc97eff23176be568e3c1e956a6a89c983f07f5e1f5548dc2ccd1ac7a0a0e3f3",
     "images": [
       "media/2026-12-01-amazon-quick-office/01.jpg",
@@ -1769,8 +1770,15 @@
     ],
     "kind": "news",
     "msg_id": 542,
+    "reel": {
+      "msg_id": 557,
+      "status": "scheduled",
+      "video": "media/2026-12-01-amazon-quick-office/reel.mp4",
+      "when": "2026-12-14T21:00:00+01:00"
+    },
     "sent_at": "2026-12-01T05:33:41+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-14T18:30:00+01:00"
   },
   "2026-12-01-google-storico-addestramento": {
     "album": [
@@ -1782,6 +1790,7 @@
       548
     ],
     "created": "2026-12-01T07:00:00+01:00",
+    "decided_at": "2026-12-01T09:24:25+00:00",
     "hash": "cc3c53137f07fbe8aec89e0bad5886d63a85a88464a0866da62fff0bc215569f",
     "images": [
       "media/2026-12-01-google-storico-addestramento/01.jpg",
@@ -1794,7 +1803,8 @@
     "kind": "news",
     "msg_id": 549,
     "sent_at": "2026-12-01T05:33:44+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-15T12:30:00+01:00"
   },
   "2026-12-01-prompt-verbale-riunione": {
     "album": [
@@ -1806,6 +1816,7 @@
       555
     ],
     "created": "2026-12-01T07:00:00+01:00",
+    "decided_at": "2026-12-01T09:24:26+00:00",
     "hash": "49eb72baeb5b623461c8f0682a10bea3863dd66e40a408ee3505647018f5e8df",
     "images": [
       "media/2026-12-01-prompt-verbale-riunione/01.jpg",
@@ -1818,6 +1829,7 @@
     "kind": "prompt",
     "msg_id": 556,
     "sent_at": "2026-12-01T05:33:46+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-15T18:30:00+01:00"
   }
 }
