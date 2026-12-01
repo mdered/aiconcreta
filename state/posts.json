@@ -1747,5 +1747,77 @@
     "sent_at": "2026-11-30T05:35:06+00:00",
     "status": "scheduled",
     "when": "2026-12-14T12:30:00+01:00"
+  },
+  "2026-12-01-amazon-quick-office": {
+    "album": [
+      536,
+      537,
+      538,
+      539,
+      540,
+      541
+    ],
+    "created": "2026-12-01T07:00:00+01:00",
+    "hash": "dc97eff23176be568e3c1e956a6a89c983f07f5e1f5548dc2ccd1ac7a0a0e3f3",
+    "images": [
+      "media/2026-12-01-amazon-quick-office/01.jpg",
+      "media/2026-12-01-amazon-quick-office/02.jpg",
+      "media/2026-12-01-amazon-quick-office/03.jpg",
+      "media/2026-12-01-amazon-quick-office/04.jpg",
+      "media/2026-12-01-amazon-quick-office/05.jpg",
+      "media/2026-12-01-amazon-quick-office/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 542,
+    "sent_at": "2026-12-01T05:33:41+00:00",
+    "status": "sent"
+  },
+  "2026-12-01-google-storico-addestramento": {
+    "album": [
+      543,
+      544,
+      545,
+      546,
+      547,
+      548
+    ],
+    "created": "2026-12-01T07:00:00+01:00",
+    "hash": "cc3c53137f07fbe8aec89e0bad5886d63a85a88464a0866da62fff0bc215569f",
+    "images": [
+      "media/2026-12-01-google-storico-addestramento/01.jpg",
+      "media/2026-12-01-google-storico-addestramento/02.jpg",
+      "media/2026-12-01-google-storico-addestramento/03.jpg",
+      "media/2026-12-01-google-storico-addestramento/04.jpg",
+      "media/2026-12-01-google-storico-addestramento/05.jpg",
+      "media/2026-12-01-google-storico-addestramento/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 549,
+    "sent_at": "2026-12-01T05:33:44+00:00",
+    "status": "sent"
+  },
+  "2026-12-01-prompt-verbale-riunione": {
+    "album": [
+      550,
+      551,
+      552,
+      553,
+      554,
+      555
+    ],
+    "created": "2026-12-01T07:00:00+01:00",
+    "hash": "49eb72baeb5b623461c8f0682a10bea3863dd66e40a408ee3505647018f5e8df",
+    "images": [
+      "media/2026-12-01-prompt-verbale-riunione/01.jpg",
+      "media/2026-12-01-prompt-verbale-riunione/02.jpg",
+      "media/2026-12-01-prompt-verbale-riunione/03.jpg",
+      "media/2026-12-01-prompt-verbale-riunione/04.jpg",
+      "media/2026-12-01-prompt-verbale-riunione/05.jpg",
+      "media/2026-12-01-prompt-verbale-riunione/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 556,
+    "sent_at": "2026-12-01T05:33:46+00:00",
+    "status": "sent"
   }
 }
