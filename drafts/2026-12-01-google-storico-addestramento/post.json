@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-01-google-storico-addestramento",
+  "kind": "news",
+  "created": "2026-12-01T07:00:00+01:00",
+  "story_key": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "sources": [
+    {"name": "Google: nuovo controllo per l'addestramento dei modelli", "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"}
+  ],
+  "slides": [
+    {"type": "cover", "title": "Google: *cronologia sì*, addestramento AI no", "sub": "Un nuovo interruttore separa le due cose.",
+     "image_prompt": "A matte black toggle switch on a concrete slab, one half lit in lime, empty dark space below."},
+    {"type": "point", "title": "Il problema finora", "body": "Per non far usare la tua attività a Google per addestrare l'AI, dovevi spegnere del tutto la cronologia. Tutto o niente."},
+    {"type": "point", "title": "Cosa cambia", "body": "Un nuovo controllo ti fa tenere attiva la cronologia dei servizi di ricerca (Search, Maps, Shopping) e impedisce che la tua attività futura serva ad addestrare modelli di AI generativa."},
+    {"type": "list", "title": "Cosa sapere", "items": ["Arriva in tutto il mondo \"nei prossimi mesi\"", "Riguarda l'attività futura", "Google non dice se tocca quella passata"]},
+    {"type": "concreto", "items": ["Apri la pagina Search Services History del tuo account Google.", "Quando l'impostazione arriva, scegli se tenerla attiva.", "Non la vedi ancora? Riprova tra qualche settimana."]}
+  ],
+  "caption": "Google separa la cronologia dall'addestramento dell'AI.\n\nFinora, per non far usare la tua attività per addestrare i modelli, dovevi spegnere la cronologia. Ora un nuovo controllo lascia la cronologia attiva e blocca l'uso della tua attività futura in Search, Maps e Shopping. Arriva in tutto il mondo nei prossimi mesi.\n\nIn concreto: controlla la pagina Search Services History del tuo account.\n\nLascerai la cronologia attiva?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#google", "#privacy", "#tecnologia"],
+  "voiceover": [
+    "Google ti lascia tenere la cronologia, senza usarla per addestrare l'AI.",
+    "Finora era tutto o niente: per dire no, spegnevi la cronologia.",
+    "Il nuovo controllo tiene la cronologia attiva e blocca l'uso dell'attività futura.",
+    "Arriva in tutto il mondo nei prossimi mesi. Sul passato, Google non dice nulla.",
+    "In concreto: apri Search Services History nel tuo account e scegli."
+  ]
+}

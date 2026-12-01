@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-01-prompt-verbale-riunione",
+  "kind": "prompt",
+  "created": "2026-12-01T07:00:00+01:00",
+  "story_key": "evergreen:prompt-verbale-riunione",
+  "sources": [],
+  "slides": [
+    {"type": "cover", "title": "Dagli appunti al *verbale* in un minuto", "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+     "image_prompt": "A stack of crumpled matte black paper notes beside one clean lime-edged sheet on a concrete table, empty dark space below."},
+    {"type": "point", "title": "Il problema", "body": "La riunione è finita, hai appunti sparsi e nessuno ricorda chi doveva fare cosa. Scrivere il verbale richiede tempo."},
+    {"type": "prompt", "title": "Incolla i tuoi appunti, poi questo:", "prompt": "Trasforma questi appunti in un verbale breve. Struttura: 1) decisioni prese, 2) azioni con responsabile e scadenza, 3) punti ancora aperti. Usa solo ciò che c'è negli appunti. Se manca un responsabile o una scadenza, scrivi \"da definire\". Appunti: [incolla qui]",
+     "note": "Non incollare dati sensibili di clienti o colleghi."},
+    {"type": "list", "title": "Perché funziona", "items": ["Una struttura fissa: decisioni, azioni, aperti", "\"Solo ciò che c'è\" riduce le invenzioni", "\"Da definire\" ti mostra cosa manca"]},
+    {"type": "concreto", "items": ["Rileggi il verbale prima di inviarlo: l'AI può sbagliare.", "Mandalo ai partecipanti entro la sera."]}
+  ],
+  "caption": "Il verbale della riunione, senza passarci mezz'ora.\n\nIncolla i tuoi appunti con il prompt della slide 3. Ottieni decisioni, azioni con responsabile e scadenza, punti aperti. Dove manca un'informazione, scrive \"da definire\".\n\nIn concreto: rileggi sempre prima di inviare.\n\nQuante riunioni a settimana ti servirebbero con un verbale pronto?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#prompt", "#produttività", "#lavoro"],
+  "voiceover": [
+    "Riunione finita? Trasforma gli appunti in un verbale in un minuto.",
+    "Il problema: appunti sparsi e nessuno sa chi deve fare cosa.",
+    "Incolla gli appunti e chiedi decisioni, azioni con responsabile e punti aperti.",
+    "Chiedi di usare solo ciò che c'è: dove manca qualcosa, scrive da definire.",
+    "In concreto: rileggi il verbale prima di inviarlo."
+  ]
+}
