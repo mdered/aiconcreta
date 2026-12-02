@@ -1937,6 +1937,12 @@
     ],
     "kind": "tool",
     "msg_id": 583,
+    "reel": {
+      "msg_id": 586,
+      "status": "scheduled",
+      "video": "media/2026-12-02-tool-claude-watch/reel.mp4",
+      "when": "2026-12-17T13:00:00+01:00"
+    },
     "sent_at": "2026-12-02T05:35:02+00:00",
     "status": "scheduled",
     "when": "2026-12-17T12:30:00+01:00"
