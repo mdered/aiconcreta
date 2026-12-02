@@ -1849,5 +1849,79 @@
     "sent_at": "2026-12-01T05:33:46+00:00",
     "status": "scheduled",
     "when": "2026-12-15T18:30:00+01:00"
+  },
+  "2026-12-02-italia-aiact-nudify": {
+    "album": [
+      562,
+      563,
+      564,
+      565,
+      566,
+      567,
+      568
+    ],
+    "created": "2026-12-02T06:35:00+01:00",
+    "hash": "6547c57f2a38217dc72b274a1c15859b0e1718de853f4dae82361b119d59ff76",
+    "images": [
+      "media/2026-12-02-italia-aiact-nudify/01.jpg",
+      "media/2026-12-02-italia-aiact-nudify/02.jpg",
+      "media/2026-12-02-italia-aiact-nudify/03.jpg",
+      "media/2026-12-02-italia-aiact-nudify/04.jpg",
+      "media/2026-12-02-italia-aiact-nudify/05.jpg",
+      "media/2026-12-02-italia-aiact-nudify/06.jpg",
+      "media/2026-12-02-italia-aiact-nudify/07.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 569,
+    "sent_at": "2026-12-02T05:34:58+00:00",
+    "status": "sent"
+  },
+  "2026-12-02-italia-lavoro-piattaforme": {
+    "album": [
+      570,
+      571,
+      572,
+      573,
+      574,
+      575
+    ],
+    "created": "2026-12-02T06:36:00+01:00",
+    "hash": "c34e6d60e21c9c6c55ae73e3372e6dbf3a2537d302b65dc6c001050d3dcf0187",
+    "images": [
+      "media/2026-12-02-italia-lavoro-piattaforme/01.jpg",
+      "media/2026-12-02-italia-lavoro-piattaforme/02.jpg",
+      "media/2026-12-02-italia-lavoro-piattaforme/03.jpg",
+      "media/2026-12-02-italia-lavoro-piattaforme/04.jpg",
+      "media/2026-12-02-italia-lavoro-piattaforme/05.jpg",
+      "media/2026-12-02-italia-lavoro-piattaforme/06.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 576,
+    "sent_at": "2026-12-02T05:35:00+00:00",
+    "status": "sent"
+  },
+  "2026-12-02-tool-claude-watch": {
+    "album": [
+      577,
+      578,
+      579,
+      580,
+      581,
+      582
+    ],
+    "created": "2026-12-02T06:37:00+01:00",
+    "hash": "2c3bd7fcc01d6edc5517632c20fe5ce38227ca911d0b416c3395f1d5c27e81f9",
+    "images": [
+      "media/2026-12-02-tool-claude-watch/01.jpg",
+      "media/2026-12-02-tool-claude-watch/02.jpg",
+      "media/2026-12-02-tool-claude-watch/03.jpg",
+      "media/2026-12-02-tool-claude-watch/04.jpg",
+      "media/2026-12-02-tool-claude-watch/05.jpg",
+      "media/2026-12-02-tool-claude-watch/06.jpg"
+    ],
+    "kind": "tool",
+    "msg_id": 583,
+    "sent_at": "2026-12-02T05:35:02+00:00",
+    "status": "sent"
   }
 }
