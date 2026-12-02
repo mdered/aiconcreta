@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-02-tool-claude-watch",
+  "kind": "tool",
+  "created": "2026-12-02T06:37:00+01:00",
+  "story_key": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+  "sources": [
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"}
+  ],
+  "slides": [
+    {"type": "cover", "title": "Ora puoi parlare con *Claude dal polso*", "sub": "C'è un'app dedicata per Apple Watch, anche nel piano gratuito.",
+     "image_prompt": "A small round concrete disc with a soft lime glow at its center, resting on a dark stone slab."},
+    {"type": "point", "title": "Cos'è", "body": "Un'app di Claude fatta apposta per Apple Watch, annunciata il 1° dicembre 2026. Si usa con la voce: parli, Claude risponde."},
+    {"type": "list", "title": "Cosa serve", "items": ["Un Apple Watch con watchOS 26", "Un iPhone abbinato con l'ultima versione dell'app Claude", "Funziona su tutti i piani, anche quello gratuito"]},
+    {"type": "point", "title": "Cosa vedi e cosa può usare", "body": "Lo schermo mostra se Claude sta ascoltando, pensando o parlando. Può accedere a promemoria, posizione e calendario: puoi regolare questi permessi dalle impostazioni dell'orologio. Nell'app si possono scegliere anche lingua e voce."},
+    {"type": "concreto", "items": ["Provalo: aggiorna l'app Claude sull'iPhone e cerca Claude sull'orologio.", "Controlla i permessi su promemoria, posizione e calendario, e lascia solo quelli che ti servono."]}
+  ],
+  "caption": "Claude ora ha un'app tutta sua per Apple Watch.\n\nSi usa a voce. Serve watchOS 26 e un iPhone abbinato con l'ultima versione dell'app Claude. Anthropic dice che è disponibile su tutti i piani, anche quello gratuito. Può accedere a promemoria, posizione e calendario, e i permessi si regolano dalle impostazioni dell'orologio.\n\nIn concreto: aggiorna l'app sull'iPhone e controlla i permessi prima di usarla.\n\nLo useresti per dettare promemoria e domande veloci?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#claude", "#applewatch", "#produttività", "#tecnologia"],
+  "voiceover": [
+    "Claude ora ha un'app tutta sua per Apple Watch.",
+    "Si usa con la voce: parli all'orologio e Claude risponde.",
+    "Serve watchOS ventisei e un iPhone abbinato con l'ultima versione dell'app Claude. Funziona anche nel piano gratuito.",
+    "Può accedere a promemoria, posizione e calendario, e i permessi si regolano dall'orologio.",
+    "In concreto: aggiorna l'app sull'iPhone e controlla i permessi prima di usarla."
+  ]
+}

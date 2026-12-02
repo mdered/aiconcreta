@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-02-italia-aiact-nudify",
+  "kind": "italia",
+  "created": "2026-12-02T06:35:00+01:00",
+  "story_key": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
+  "sources": [
+    {"name": "EUR-Lex, Regolamento (UE) 2026/1744 (modifica dell'AI Act)", "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"},
+    {"name": "AI4Business", "url": "https://www.ai4business.it/intelligenza-artificiale/ai-dal-2-dicembre-2026-nuove-regole-e-piu-tutele/"}
+  ],
+  "slides": [
+    {"type": "cover", "title": "Da oggi l'UE *vieta le app che spogliano* con l'AI", "sub": "Cosa dice la nuova regola dell'AI Act, dal 2 dicembre 2026.",
+     "image_prompt": "A heavy concrete door with a glowing lime padlock in the center, standing alone in a dark empty room."},
+    {"type": "point", "title": "Cosa è vietato", "body": "Sistemi di AI che creano immagini, video o audio realistici delle parti intime di una persona riconoscibile, o che la mostrano in atti sessuali, senza il suo consenso. Vietato anche il materiale pedopornografico generato con l'AI."},
+    {"type": "point", "title": "Chi è coinvolto", "body": "Chi mette sul mercato il sistema: il divieto vale se è pensato per questo, oppure se lo rende prevedibile senza misure di sicurezza adeguate. Chi lo usa: il divieto vale se lo usa proprio per creare quel materiale."},
+    {"type": "point", "title": "Cosa resta fuori", "body": "Un sistema che modifica un'immagine senza aumentare l'esposizione delle parti intime e senza cambiare gli atti mostrati non conta come manipolazione. È il testo del regolamento a dirlo."},
+    {"type": "point", "title": "Anche le etichette", "body": "Lo stesso giorno scade il termine per i fornitori di AI generativa già sul mercato prima del 2 agosto 2026: devono adottare le misure per marcare i contenuti sintetici (audio, immagini, video, testi)."},
+    {"type": "concreto", "items": ["Non devi fare nulla: le regole riguardano chi sviluppa e chi usa questi sistemi.", "Le etichette sui contenuti AI sono compito di chi fornisce il sistema, non tuo."]}
+  ],
+  "caption": "Dal 2 dicembre 2026 l'UE vieta le app che \"spogliano\" le persone con l'AI.\n\nLa modifica dell'AI Act (Regolamento UE 2026/1744) aggiunge due divieti: immagini intime o sessuali di persone riconoscibili senza consenso, e materiale pedopornografico generato con l'AI. Stesso giorno: scade il termine per marcare i contenuti sintetici per i sistemi già sul mercato prima del 2 agosto.\n\nIn concreto: non devi fare nulla, le regole riguardano chi sviluppa e usa questi sistemi.\n\nPensi che le etichette sui contenuti AI ti aiuteranno a riconoscerli?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#aiact", "#italia", "#privacy", "#tecnologia"],
+  "voiceover": [
+    "Da oggi l'Unione europea vieta le app che spogliano le persone con l'AI.",
+    "Il divieto riguarda immagini intime o sessuali di persone riconoscibili, create senza il loro consenso.",
+    "Vietato anche il materiale pedopornografico generato con l'AI.",
+    "Vale per chi vende questi sistemi senza protezioni adeguate, e per chi li usa per creare quei contenuti.",
+    "Sempre da oggi, i fornitori di AI generativa già sul mercato devono adottare le misure per marcare i contenuti sintetici.",
+    "In concreto: non devi fare nulla, le regole riguardano chi sviluppa e usa questi sistemi."
+  ]
+}

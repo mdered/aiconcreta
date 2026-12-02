@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-02-italia-lavoro-piattaforme",
+  "kind": "italia",
+  "created": "2026-12-02T06:36:00+01:00",
+  "story_key": "https://www.lavoro.gov.it/notizie/pagine/lavoro-su-piattaforme-recepita-la-direttiva-ue",
+  "sources": [
+    {"name": "Ministero del Lavoro: recepita la direttiva UE sul lavoro su piattaforme", "url": "https://www.lavoro.gov.it/notizie/pagine/lavoro-su-piattaforme-recepita-la-direttiva-ue"},
+    {"name": "Lavorosì: D.Lgs. 2 novembre 2026, n. 208", "url": "https://www.lavorosi.it/piattaforme-digitali-in-gazzetta-il-d-lgs-2-novembre-2026-n-208"},
+    {"name": "AI4Business", "url": "https://www.ai4business.it/intelligenza-artificiale/ai-dal-2-dicembre-2026-nuove-regole-e-piu-tutele/"}
+  ],
+  "slides": [
+    {"type": "cover", "title": "Lavoro su piattaforme: *un blocco account* lo decide una persona", "sub": "Da oggi in vigore il decreto 208/2026.",
+     "image_prompt": "A single lime-lit gear resting on a concrete table beside an empty wooden chair, dark background."},
+    {"type": "point", "title": "Cos'è il decreto", "body": "Il D.Lgs. 2 novembre 2026, n. 208 recepisce la direttiva UE 2024/2831 sul lavoro su piattaforme digitali. Vale per le piattaforme che organizzano lavoro in Italia, ovunque abbiano sede. È in vigore dal 2 dicembre 2026."},
+    {"type": "list", "title": "Cosa cambia per chi ci lavora", "items": ["Se la piattaforma dirige e controlla il lavoro, anche con algoritmi, si presume lavoro subordinato", "Limitare o chiudere un account lo decide una persona, sennò è nullo", "Puoi chiedere una spiegazione scritta di una decisione automatica: risposta entro 15 giorni"]},
+    {"type": "point", "title": "Dati e limiti", "body": "Le piattaforme non possono trattare dati sul tuo stato emotivo o psicologico né sulle tue conversazioni private. Eccezione sugli account: una sospensione fino a 72 ore senza decisione umana è ammessa per frodi, accessi non autorizzati o sicurezza."},
+    {"type": "concreto", "items": ["Se lavori per una piattaforma, sai che puoi chiedere la spiegazione scritta di una decisione automatica.", "La presunzione di lavoro subordinato si può superare con prova contraria: non è automatica."]}
+  ],
+  "caption": "Dal 2 dicembre un blocco dell'account sulle piattaforme lo decide una persona, non un algoritmo.\n\nÈ il D.Lgs. 208/2026, che recepisce la direttiva UE sul lavoro su piattaforme. Se la piattaforma dirige e controlla il lavoro, anche con algoritmi, si presume lavoro subordinato. Spiegazione scritta delle decisioni automatiche entro 15 giorni.\n\nIn concreto: se lavori per una piattaforma, puoi chiedere perché un sistema ha deciso su di te.\n\nConosci qualcuno a cui è capitato un blocco dell'account senza spiegazioni?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#lavoro", "#italia", "#diritti", "#tecnologia"],
+  "voiceover": [
+    "Da oggi, sulle piattaforme digitali, un blocco dell'account lo decide una persona.",
+    "È il decreto legislativo duecentotto del 2026, in vigore dal 2 dicembre.",
+    "Se la piattaforma dirige e controlla il lavoro, anche con sistemi automatizzati, il rapporto si presume subordinato. Salvo prova contraria.",
+    "Chiudere o sospendere un account deve deciderlo una persona. Fa eccezione una sospensione fino a settantadue ore per frodi o sicurezza.",
+    "In concreto: puoi chiedere una spiegazione scritta di una decisione automatica."
+  ]
+}
