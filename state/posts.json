@@ -1905,6 +1905,12 @@
     ],
     "kind": "italia",
     "msg_id": 576,
+    "reel": {
+      "msg_id": 585,
+      "status": "scheduled",
+      "video": "media/2026-12-02-italia-lavoro-piattaforme/reel.mp4",
+      "when": "2026-12-16T21:00:00+01:00"
+    },
     "sent_at": "2026-12-02T05:35:00+00:00",
     "status": "scheduled",
     "when": "2026-12-16T18:30:00+01:00"
