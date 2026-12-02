@@ -1875,7 +1875,7 @@
     "kind": "italia",
     "msg_id": 569,
     "reel": {
-      "attempts": 2,
+      "attempts": 3,
       "error": "'content'",
       "status": "make_failed"
     },
