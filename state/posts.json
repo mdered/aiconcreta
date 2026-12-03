@@ -966,7 +966,10 @@
       "media/2026-11-22-google-sidebar-ai-mode/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18042282521894662",
     "msg_id": 296,
+    "permalink": "https://www.instagram.com/p/DgfCScDj3XD/",
+    "published_at": "2026-12-03T11:36:04+00:00",
     "reel": {
       "msg_id": 313,
       "status": "scheduled",
@@ -974,7 +977,7 @@
       "when": "2026-12-03T13:00:00+01:00"
     },
     "sent_at": "2026-11-22T05:34:45+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-03T12:30:00+01:00"
   },
   "2026-11-22-italia-ia-scuole-garante": {
