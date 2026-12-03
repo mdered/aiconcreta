@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-03-instagram-etichetta-ai",
+  "kind": "news",
+  "created": "2026-12-03T07:00:00+01:00",
+  "story_key": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+  "sources": [
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"},
+    {"name": "Interesting Engineering", "url": "https://interestingengineering.com/ai-robotics/instagram-restricts-unlabeled-generated-content"}
+  ],
+  "slides": [
+    {"type": "cover", "title": "Instagram: foto AI *senza etichetta*, niente suggerimenti", "sub": "Le nuove regole di Meta per le immagini realistiche.",
+     "image_prompt": "A blank matte black label tag hanging from a string on a concrete pedestal, one lime light grazing its edge, empty dark space below."},
+    {"type": "point", "title": "Cosa cambia", "body": "I contenuti realistici creati con l'AI, che potrebbero essere scambiati per foto vere, vanno segnalati come tali. Prima l'obbligo riguardava video e audio, ora anche le immagini."},
+    {"type": "list", "title": "Se non li segnali", "items": ["Il post non viene suggerito a chi non ti segue", "Il post resta online", "Se succede spesso, il limite può valere per tutto il profilo"]},
+    {"type": "list", "title": "Cosa è escluso", "items": ["Cartoni e illustrazioni digitali", "Contenuti chiaramente stilizzati", "Piccoli ritocchi fatti con l'AI"]},
+    {"type": "point", "title": "Prima e dopo", "body": "Se i file hanno segnali standard di AI, Instagram ti avvisa prima di pubblicare. Se un post sembra senza etichetta, ti avvisa dopo: aggiungila e torna idoneo, oppure chiedi una revisione."},
+    {"type": "concreto", "items": ["Se pubblichi immagini fatte con l'AI e realistiche, aggiungi l'etichetta.", "Illustrazioni e grafiche evidenti non la richiedono.", "Se Instagram sbaglia, chiedi la revisione."]}
+  ],
+  "caption": "Instagram limita le foto AI realistiche senza etichetta.\n\nMeta ha annunciato che i contenuti realistici fatti con l'AI, che potrebbero sembrare foto vere, vanno segnalati. Senza etichetta non vengono più suggeriti a chi non ti segue. Restano online. Cartoni, illustrazioni e piccoli ritocchi sono esclusi.\n\nIn concreto: se pubblichi immagini AI realistiche, metti l'etichetta.\n\nTu le segnali sempre, le immagini fatte con l'AI?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#instagram", "#meta", "#socialmedia", "#creator"],
+  "voiceover": [
+    "Instagram non suggerisce più le immagini AI realistiche senza etichetta.",
+    "Se un'immagine fatta con l'AI sembra una foto vera, va segnalata.",
+    "Se non lo fai, il post non viene suggerito a chi non ti segue. Ma resta online.",
+    "Cartoni, illustrazioni e piccoli ritocchi sono esclusi.",
+    "Instagram ti avvisa prima e dopo la pubblicazione, e puoi chiedere una revisione.",
+    "In concreto: se pubblichi immagini AI realistiche, aggiungi l'etichetta."
+  ]
+}

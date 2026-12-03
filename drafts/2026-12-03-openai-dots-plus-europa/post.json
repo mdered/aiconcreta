@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-03-openai-dots-plus-europa",
+  "kind": "news",
+  "created": "2026-12-03T07:00:00+01:00",
+  "story_key": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "sources": [
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"}
+  ],
+  "slides": [
+    {"type": "cover", "title": "Gli agenti *dots* di ChatGPT arrivano in Europa", "sub": "Ora anche con l'abbonamento Plus.",
+     "image_prompt": "A single glowing lime dot resting on a matte black concrete slab, with a few smaller dots in a loose line behind it, empty dark space below."},
+    {"type": "point", "title": "Cos'è un dot", "body": "È l'agente di OpenAI, lanciato a settembre. Ha un suo computer virtuale e porta a termine compiti al posto tuo, anche mentre fai altro."},
+    {"type": "list", "title": "Cosa può fare", "items": ["Prenotare un tavolo o ordinare la spesa", "Scrivere bozze di email", "Controllare pagine o account e avvisarti dei cambiamenti", "Seguire il calo di un prezzo"]},
+    {"type": "list", "title": "Cosa cambia ora", "items": ["Disponibile per chi ha ChatGPT Plus", "Si estende a SEE, Regno Unito e Svizzera", "Una vista attività ti fa controllare e fermare ogni compito", "Su mobile arriva una scheda dedicata ai dots"]},
+    {"type": "point", "title": "I limiti", "body": "Gli acquisti con Wallet sono solo per gli abbonati Plus negli Stati Uniti. Scrivere ai dots per messaggio è per ora limitato ad alcuni utenti Pro in USA, Canada e Messico."},
+    {"type": "concreto", "items": ["Se hai Plus, cerca la scheda dots nell'app ChatGPT.", "Parti da un compito che puoi controllare tu: una bozza o un monitoraggio di prezzo.", "Controlla l'attività dei dots prima di dare accessi a email e account."]}
+  ],
+  "caption": "Gli agenti dots di ChatGPT arrivano in Europa, anche con Plus.\n\nÈ l'agente che OpenAI ha lanciato a settembre: ha un suo computer virtuale e lavora su compiti come bozze di email o controllo dei prezzi. Ora è disponibile per gli abbonati Plus e si estende a SEE, Regno Unito e Svizzera.\n\nLimiti: gli acquisti con Wallet restano solo per Plus negli Stati Uniti.\n\nIn concreto: prova con un compito semplice e tieni d'occhio la vista attività.\n\nDelegheresti a un agente un compito noioso del tuo lavoro?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#openai", "#agentiai", "#produttività"],
+  "voiceover": [
+    "Gli agenti dots di ChatGPT arrivano in Europa, anche con l'abbonamento Plus.",
+    "Un dot è l'agente di OpenAI: ha un suo computer virtuale e lavora anche mentre fai altro.",
+    "Può prenotare un tavolo, scrivere bozze di email o controllare un prezzo.",
+    "Ora è disponibile con Plus e si estende a Europa, Regno Unito e Svizzera.",
+    "Gli acquisti con Wallet, però, restano solo per gli abbonati Plus negli Stati Uniti.",
+    "In concreto: parti da un compito semplice e controlla l'attività dei dots."
+  ]
+}

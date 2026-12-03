@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-03-prompt-richiesta-aumento",
+  "kind": "prompt",
+  "created": "2026-12-03T07:00:00+01:00",
+  "story_key": "evergreen:prompt-richiesta-aumento",
+  "sources": [],
+  "slides": [
+    {"type": "cover", "title": "Prepara la *richiesta di aumento* con l'AI", "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+     "image_prompt": "A matte black concrete staircase with one lime-lit step near the top, empty dark space below."},
+    {"type": "point", "title": "Il problema", "body": "Sai di valere di più, ma davanti al capo le parole non vengono. Arrivi senza esempi concreti e la conversazione finisce in fretta."},
+    {"type": "prompt", "title": "Scrivi i tuoi risultati, poi questo:", "prompt": "Voglio chiedere un aumento al mio capo. Qui sotto trovi i miei risultati degli ultimi mesi. Aiutami a preparare: 1) tre argomenti chiari, ognuno con un esempio concreto, 2) un'apertura di due frasi, calma e diretta, 3) le tre obiezioni più probabili con una risposta per ciascuna. Usa solo i fatti che ti do. Se manca un dato, chiedimelo. Risultati: [scrivi qui]",
+     "note": "Non incollare dati riservati dell'azienda."},
+    {"type": "list", "title": "Perché funziona", "items": ["Chiede esempi concreti, non frasi generiche", "Prepara le obiezioni prima della conversazione", "\"Solo i fatti che ti do\" evita invenzioni"]},
+    {"type": "concreto", "items": ["Scrivi i risultati con numeri e date precisi, controllandoli prima.", "Prova a dire ad alta voce l'apertura prima della riunione."]}
+  ],
+  "caption": "Chiedere un aumento è più facile se arrivi preparato.\n\nCon il prompt della slide 3 ottieni tre argomenti con esempi, un'apertura calma e le obiezioni più probabili con le risposte. Parte solo dai fatti che scrivi tu.\n\nIn concreto: verifica numeri e date prima di usarli.\n\nTi è mai capitato di non sapere cosa dire in un colloquio con il capo?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#prompt", "#lavoro", "#carriera"],
+  "voiceover": [
+    "Vuoi chiedere un aumento? Preparati con l'AI.",
+    "Il problema: davanti al capo mancano le parole e gli esempi.",
+    "Scrivi i tuoi risultati e chiedi tre argomenti, un'apertura e le obiezioni probabili.",
+    "Funziona perché parte da esempi concreti e dai soli fatti che dai tu.",
+    "In concreto: verifica numeri e date, poi prova l'apertura ad alta voce."
+  ]
+}
