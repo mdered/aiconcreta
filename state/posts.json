@@ -2047,9 +2047,10 @@
     "kind": "prompt",
     "msg_id": 614,
     "reel": {
-      "attempts": 1,
-      "error": "Chrome did not start (google-chrome)",
-      "status": "make_failed"
+      "msg_id": 617,
+      "status": "scheduled",
+      "video": "media/2026-12-03-prompt-richiesta-aumento/reel.mp4",
+      "when": "2026-12-18T21:00:00+01:00"
     },
     "sent_at": "2026-12-03T05:34:07+00:00",
     "status": "scheduled",
