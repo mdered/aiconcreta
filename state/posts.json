@@ -1132,14 +1132,17 @@
       "media/2026-11-24-ai-mode-wallet-drive/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18165405025559241",
     "msg_id": 342,
+    "permalink": "https://www.instagram.com/p/DghnGKAmInV/",
+    "published_at": "2026-12-04T11:36:10+00:00",
     "reel": {
       "attempts": 3,
       "error": "Gemini TTS HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede",
       "status": "make_failed"
     },
     "sent_at": "2026-11-24T05:33:39+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-04T12:30:00+01:00"
   },
   "2026-11-24-italia-caio-ibm": {
