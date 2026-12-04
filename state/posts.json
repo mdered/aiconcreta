@@ -2075,6 +2075,7 @@
       626
     ],
     "created": "2026-12-04T07:00:00+01:00",
+    "decided_at": "2026-12-04T09:15:19+00:00",
     "hash": "bd4376ce1d9791fd4683afa3acbfad9486d5c5dd49183b270ff95b73621ff5bd",
     "images": [
       "media/2026-12-04-gemini-4-live-traduzione/01.jpg",
@@ -2087,7 +2088,8 @@
     "kind": "news",
     "msg_id": 627,
     "sent_at": "2026-12-04T05:33:38+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-20T12:30:00+01:00"
   },
   "2026-12-04-italia-efai-ricerca-ue": {
     "album": [
@@ -2100,6 +2102,7 @@
       634
     ],
     "created": "2026-12-04T07:00:00+01:00",
+    "decided_at": "2026-12-04T09:15:18+00:00",
     "hash": "8e9863b4f922903227427aec1d71ed4d8d11d89151ae60a457b6534dd5e70877",
     "images": [
       "media/2026-12-04-italia-efai-ricerca-ue/01.jpg",
@@ -2113,7 +2116,8 @@
     "kind": "italia",
     "msg_id": 635,
     "sent_at": "2026-12-04T05:33:39+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-19T18:30:00+01:00"
   },
   "2026-12-04-prompt-comunica-ritardo": {
     "album": [
@@ -2125,6 +2129,7 @@
       641
     ],
     "created": "2026-12-04T07:00:00+01:00",
+    "decided_at": "2026-12-04T09:15:18+00:00",
     "hash": "0b781297b74a38e8b02ca506915ed5cd5edf5054cf008592005b3de25b099843",
     "images": [
       "media/2026-12-04-prompt-comunica-ritardo/01.jpg",
@@ -2136,7 +2141,14 @@
     ],
     "kind": "prompt",
     "msg_id": 642,
+    "reel": {
+      "msg_id": 643,
+      "status": "scheduled",
+      "video": "media/2026-12-04-prompt-comunica-ritardo/reel.mp4",
+      "when": "2026-12-19T13:00:00+01:00"
+    },
     "sent_at": "2026-12-04T05:33:40+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-19T12:30:00+01:00"
   }
 }
