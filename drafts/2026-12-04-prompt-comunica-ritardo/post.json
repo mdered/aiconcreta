@@ -1,0 +1,57 @@
+{
+  "id": "2026-12-04-prompt-comunica-ritardo",
+  "kind": "prompt",
+  "created": "2026-12-04T07:00:00+01:00",
+  "story_key": "evergreen:prompt-comunica-ritardo",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Avvisa un cliente di un ritardo *senza scuse*",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A matte black analog clock on a concrete pedestal, its hands stopped, one lime marker at a new time."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Un ritardo va comunicato subito. Ma scrivere la mail mette ansia: o ti scusi dieci volte o sembri freddo."
+    },
+    {
+      "type": "prompt",
+      "title": "Scrivi i fatti, poi aggiungi:",
+      "prompt": "Scrivi una mail breve a un cliente per comunicare un ritardo. Tono: professionale e calmo, in italiano. Struttura: 1) il fatto, 2) la nuova data, 3) cosa faccio per limitare il disagio. Massimo 100 parole. Una sola scusa. Non inventare motivi o date che non ti ho dato."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Dai una struttura: fatto, data, rimedio",
+        "Limiti le scuse a una sola",
+        "\"Non inventare\" evita promesse che non puoi mantenere"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Dai al prompt la nuova data realistica, non quella ottimista",
+        "Rileggi la mail prima di inviarla"
+      ]
+    }
+  ],
+  "caption": "Un ritardo da comunicare? Questa mail si scrive in un minuto.\n\nCopia il prompt dalla slide 3 e aggiungi i fatti: cosa è successo e la nuova data. Ti restituisce una mail breve, senza scuse a raffica.\n\nIn concreto: usa una data realistica e rileggi prima di inviare.\n\nTu come avvisi un cliente di un ritardo?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#lavoro",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Devi avvisare un cliente di un ritardo? Fatti scrivere la mail dall'AI.",
+    "Il problema è il tono: o ti scusi troppo, o sembri freddo.",
+    "Dai all'AI i fatti e chiedile tre cose: il fatto, la nuova data e cosa fai per limitare il disagio.",
+    "Funziona perché la struttura è chiara e le scuse sono una sola.",
+    "In concreto: usa una data realistica e rileggi la mail prima di inviarla."
+  ]
+}

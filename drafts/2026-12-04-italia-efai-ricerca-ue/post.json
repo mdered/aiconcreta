@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-04-italia-efai-ricerca-ue",
+  "kind": "italia",
+  "created": "2026-12-04T07:00:00+01:00",
+  "story_key": "https://www.elysee.fr/emmanuel-macron/2026/12/02/leurope-lance-efai-une-initiative-public-prive-historique-pour-faire-progresser-la-recherche-europeenne-en-ia-souveraine",
+  "sources": [
+    {
+      "name": "Élysée",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/leurope-lance-efai-une-initiative-public-prive-historique-pour-faire-progresser-la-recherche-europeenne-en-ia-souveraine"
+    },
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/efai-oltre-un-miliardo-di-risorse-per-la-ricerca-ai-europea/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "L'Italia entra nel *nuovo laboratorio AI europeo*",
+      "sub": "Si chiama EFAI e punta a più di 1 miliardo di euro.",
+      "image_prompt": "A concrete laboratory table with seven small matching bricks arranged in a ring, one glowing lime."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è EFAI",
+      "body": "European Future AI Initiative: un laboratorio di ricerca europeo senza scopo di lucro, lanciato il 2 dicembre a Parigi. Unisce calcolo pubblico, investimenti privati, dati e talenti."
+    },
+    {
+      "type": "list",
+      "title": "Chi c'è",
+      "items": [
+        "Finlandia, Francia, Germania, Italia",
+        "Lussemburgo, Paesi Bassi, Polonia",
+        "Insieme alla Commissione europea",
+        "Altri Paesi possono unirsi"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "I numeri",
+      "items": [
+        "Prima fase: più di 1 miliardo di euro da mobilitare",
+        "Partner privati (tra cui AMD e Schwarz Digits): più di 800 milioni in 5 anni",
+        "100 milioni di ore GPU l'anno per 5 anni"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Cosa studierà",
+      "body": "Nuovi metodi di apprendimento, modelli del mondo fisico, ambienti di simulazione e scoperta scientifica. Le attività partono all'inizio del 2027."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Non è un prodotto: oggi non c'è nulla da provare",
+        "Il contributo specifico dell'Italia non è ancora indicato",
+        "I prossimi finanziatori saranno annunciati con l'avvio, nel secondo trimestre 2027"
+      ]
+    }
+  ],
+  "caption": "Sette Paesi, Italia compresa, lanciano un laboratorio AI europeo.\n\nSi chiama EFAI ed è stato presentato il 2 dicembre a Parigi. Prima fase: più di 1 miliardo di euro da mobilitare, di cui più di 800 milioni dai partner privati in 5 anni.\n\nIn concreto: non è un prodotto da usare. È ricerca, e le attività partono all'inizio del 2027.\n\nServe un laboratorio europeo o contano di più le app?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#europa",
+    "#italia",
+    "#ricerca",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "L'Italia è tra i sette Paesi che lanciano un nuovo laboratorio AI europeo.",
+    "Si chiama EFAI ed è stato presentato a Parigi il due dicembre.",
+    "Unisce calcolo pubblico, investimenti privati, dati e talenti.",
+    "La prima fase punta a mobilitare più di un miliardo di euro.",
+    "Studierà nuovi metodi di apprendimento e modelli del mondo fisico.",
+    "In concreto: non è un prodotto da provare. Le attività partono all'inizio del duemilaventisette."
+  ]
+}

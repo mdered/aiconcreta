@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-04-gemini-4-live-traduzione",
+  "kind": "news",
+  "created": "2026-12-04T07:00:00+01:00",
+  "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/gemini-4-live-accelera-voce-e-traduzioni-cosa-cambia-per-tutti/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Gemini Live ora risponde *3 volte più veloce*",
+      "sub": "E Google Traduttore traduce in cuffia in meno di 2 secondi.",
+      "image_prompt": "A pair of matte black headphones on a concrete pedestal, a single lime sound wave leaving one earcup."
+    },
+    {
+      "type": "point",
+      "title": "Gemini 4 Live: voce più rapida",
+      "body": "Google ha aggiornato il modello vocale di Gemini. Il tempo per la prima risposta parlata è 0,39 secondi, più di 3 volte più veloce di Gemini 3.8 Live."
+    },
+    {
+      "type": "point",
+      "title": "Traduzione in cuffia",
+      "body": "Gemini 4 Live Translate parte in meno di 2 secondi: prima ne servivano più di 3. Supporta più di 70 lingue ed è in arrivo nell'app Google Traduttore, con qualsiasi cuffia."
+    },
+    {
+      "type": "list",
+      "title": "Dove lo trovi",
+      "items": [
+        "Gemini Live, nell'app Gemini",
+        "Search Live: arrivo globale nelle prossime settimane",
+        "Traduttore su Android e iOS, in tutto il mondo",
+        "Meet: solo per abbonati Google AI idonei"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se viaggi, prova la traduzione in cuffia nell'app Traduttore",
+        "Velocità e punteggi sono dichiarati da Google: provali con la tua lingua",
+        "Il post non dice se Gemini 4 Live sia gratis o a pagamento nell'app"
+      ]
+    }
+  ],
+  "caption": "Gemini Live risponde più in fretta e Traduttore traduce in cuffia in meno di 2 secondi.\n\nGoogle ha presentato Gemini 4 Live e Gemini 4 Live Translate. La prima risposta parlata arriva in 0,39 secondi. La traduzione supporta più di 70 lingue.\n\nIn concreto: apri l'app Traduttore e prova la traduzione in cuffia. I dati di velocità sono quelli dichiarati da Google.\n\nLa useresti per viaggiare o per lavoro?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#gemini",
+    "#google",
+    "#traduzione",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "Gemini Live adesso risponde più di tre volte più veloce.",
+    "Google dice che la prima risposta parlata arriva in zero virgola trentanove secondi.",
+    "La traduzione in cuffia parte in meno di due secondi, in più di settanta lingue.",
+    "La trovi nell'app Gemini, in Search Live e in Google Traduttore su Android e iOS.",
+    "In concreto: se viaggi, prova la traduzione in cuffia. I tempi sono dichiarati da Google."
+  ]
+}
