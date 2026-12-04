@@ -2115,6 +2115,12 @@
     ],
     "kind": "italia",
     "msg_id": 635,
+    "reel": {
+      "msg_id": 644,
+      "status": "scheduled",
+      "video": "media/2026-12-04-italia-efai-ricerca-ue/reel.mp4",
+      "when": "2026-12-19T21:00:00+01:00"
+    },
     "sent_at": "2026-12-04T05:33:39+00:00",
     "status": "scheduled",
     "when": "2026-12-19T18:30:00+01:00"
