@@ -2168,5 +2168,81 @@
     "sent_at": "2026-12-04T05:33:40+00:00",
     "status": "scheduled",
     "when": "2026-12-19T12:30:00+01:00"
+  },
+  "2026-12-05-google-pillowfort-giochi": {
+    "album": [
+      648,
+      649,
+      650,
+      651,
+      652,
+      653,
+      654
+    ],
+    "created": "2026-12-05T07:00:00+01:00",
+    "hash": "75097bbbf50505c9601434480016d9576379fbed42e7d188718c5deb23514e8f",
+    "images": [
+      "media/2026-12-05-google-pillowfort-giochi/01.jpg",
+      "media/2026-12-05-google-pillowfort-giochi/02.jpg",
+      "media/2026-12-05-google-pillowfort-giochi/03.jpg",
+      "media/2026-12-05-google-pillowfort-giochi/04.jpg",
+      "media/2026-12-05-google-pillowfort-giochi/05.jpg",
+      "media/2026-12-05-google-pillowfort-giochi/06.jpg",
+      "media/2026-12-05-google-pillowfort-giochi/07.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 655,
+    "sent_at": "2026-12-05T05:33:54+00:00",
+    "status": "sent"
+  },
+  "2026-12-05-italia-ai-lavoro-strategia": {
+    "album": [
+      656,
+      657,
+      658,
+      659,
+      660,
+      661,
+      662
+    ],
+    "created": "2026-12-05T07:00:00+01:00",
+    "hash": "11150b99732106c67dc7808512ff208a3efe8d0f55b20f25d48e919012c359b6",
+    "images": [
+      "media/2026-12-05-italia-ai-lavoro-strategia/01.jpg",
+      "media/2026-12-05-italia-ai-lavoro-strategia/02.jpg",
+      "media/2026-12-05-italia-ai-lavoro-strategia/03.jpg",
+      "media/2026-12-05-italia-ai-lavoro-strategia/04.jpg",
+      "media/2026-12-05-italia-ai-lavoro-strategia/05.jpg",
+      "media/2026-12-05-italia-ai-lavoro-strategia/06.jpg",
+      "media/2026-12-05-italia-ai-lavoro-strategia/07.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 663,
+    "sent_at": "2026-12-05T05:33:56+00:00",
+    "status": "sent"
+  },
+  "2026-12-05-prompt-cv-annuncio": {
+    "album": [
+      664,
+      665,
+      666,
+      667,
+      668,
+      669
+    ],
+    "created": "2026-12-05T07:00:00+01:00",
+    "hash": "568c5d9e50eb2f8ddaa9d944a708dd28edb85a8923327a2eb7cd92cdae862db7",
+    "images": [
+      "media/2026-12-05-prompt-cv-annuncio/01.jpg",
+      "media/2026-12-05-prompt-cv-annuncio/02.jpg",
+      "media/2026-12-05-prompt-cv-annuncio/03.jpg",
+      "media/2026-12-05-prompt-cv-annuncio/04.jpg",
+      "media/2026-12-05-prompt-cv-annuncio/05.jpg",
+      "media/2026-12-05-prompt-cv-annuncio/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 670,
+    "sent_at": "2026-12-05T05:33:58+00:00",
+    "status": "sent"
   }
 }
