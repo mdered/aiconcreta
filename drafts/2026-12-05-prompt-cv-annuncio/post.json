@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-05-prompt-cv-annuncio",
+  "kind": "prompt",
+  "created": "2026-12-05T07:00:00+01:00",
+  "story_key": "evergreen:prompt-cv-annuncio",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Adatta il tuo CV a *ogni annuncio* in 2 minuti",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A single sheet of paper on a concrete pedestal, one line lit in lime, a small key resting beside it."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Un CV uguale per tutti gli annunci passa inosservato. Chi legge cerca le parole e le competenze che ha scritto l'azienda."
+    },
+    {
+      "type": "prompt",
+      "title": "Incolla CV e annuncio, poi questo:",
+      "prompt": "Sopra trovi il mio CV e un annuncio di lavoro.\n1. Elenca le 5 competenze che l'annuncio chiede di più\n2. Dimmi quali ho già nel CV e quali mancano\n3. Riscrivi il mio profilo in 4 righe per questo annuncio\nUsa solo ciò che c'è nel mio CV. Non inventare esperienze o titoli."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Parte da ciò che l'azienda chiede",
+        "Ti mostra cosa manca, senza inventare",
+        "Fissa lunghezza e formato"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Rifai il passaggio per ogni candidatura",
+        "Rileggi tutto: date e ruoli devono essere veri",
+        "Se manca una competenza, non fingere: citane una vicina"
+      ]
+    }
+  ],
+  "caption": "Lo stesso CV per ogni annuncio? Poche possibilità di farti notare.\n\nCopia il prompt dalla slide 3, incolla CV e annuncio: ottieni le competenze chiave, cosa ti manca e un profilo su misura.\n\nIn concreto: rileggi sempre date e ruoli prima di inviare.\n\nQuando hai aggiornato il CV l'ultima volta?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#lavoro",
+    "#prompt",
+    "#chatgpt",
+    "#carriera",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Mandi sempre lo stesso CV a tutti gli annunci? Così passi inosservato.",
+    "Chi legge cerca le parole e le competenze scritte dall'azienda.",
+    "Incolla CV e annuncio e chiedi le cinque competenze più richieste. Fatti dire quali hai e quali mancano, senza inventare.",
+    "Funziona perché parte da ciò che l'azienda chiede e fissa un formato preciso.",
+    "In concreto: rileggi sempre date e ruoli prima di inviare."
+  ]
+}

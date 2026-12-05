@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-05-italia-ai-lavoro-strategia",
+  "kind": "italia",
+  "created": "2026-12-05T07:00:00+01:00",
+  "story_key": "https://www.money.it/strategia-ia-lavoro-2027-2029-proposte-obblighi",
+  "sources": [
+    {
+      "name": "Agenda Digitale",
+      "url": "https://www.agendadigitale.eu/intelligenza-artificiale-ai/etica-regole-societa/ai-e-lavoro-la-strategia-italiana-2027-2029-punta-su-competenze-e-occupazione/"
+    },
+    {
+      "name": "Money.it",
+      "url": "https://www.money.it/strategia-ia-lavoro-2027-2029-proposte-obblighi"
+    },
+    {
+      "name": "Agenzia Opinione (comunicato Ministero del Lavoro)",
+      "url": "https://www.agenziagiornalisticaopinione.it/opinionews/ministero-del-lavoro-osservatorio-ia-e-lavoro-approvata-la-strategia-2027-2029/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "AI al lavoro: l'Italia ha la sua *prima strategia*",
+      "sub": "Cosa è già obbligo e cosa è solo una proposta.",
+      "image_prompt": "A concrete blueprint pinned to a dark wall, one lime line drawn across it, a hard hat resting on a pedestal below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa è successo",
+      "body": "Il 27 novembre il comitato dell'Osservatorio su AI e lavoro, creato dalla legge 132/2025, ha approvato la prima Strategia 2027-2029. Il Ministero del Lavoro l'ha presentata il 4 dicembre."
+    },
+    {
+      "type": "point",
+      "title": "Per ora sono proposte",
+      "body": "Incentivi alle imprese con una quota per la formazione dei lavoratori, corsi per le piccole aziende, un assistente AI per i centri per l'impiego. Il testo dice \"propone\" e \"potrebbe\": servono ancora piano, risorse e fondi."
+    },
+    {
+      "type": "list",
+      "title": "Già in vigore",
+      "items": [
+        "Dal 23 ottobre: licenziamenti, sanzioni e valutazioni li decide una persona",
+        "Dal 2 dicembre: regole sul lavoro tramite piattaforme digitali",
+        "Devi essere informato se usano sistemi automatizzati su di te"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Il dato",
+      "body": "Nel 2025 usa almeno una tecnologia AI il 16,4% delle imprese italiane con 10 o più addetti (8,2% nel 2024). Media UE: 20%. Fonte: Istat."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se lavori in azienda, chiedi quali strumenti AI usa e per cosa",
+        "Una decisione su sanzioni o licenziamento deve avere una persona dietro",
+        "Il piano operativo è atteso entro il primo semestre 2027"
+      ]
+    }
+  ],
+  "caption": "L'Italia ha la sua prima strategia su AI e lavoro. Ma quasi tutto è ancora proposta.\n\nApprovata il 27 novembre dall'Osservatorio del Ministero del Lavoro, presentata il 4 dicembre. Copre il 2027-2029. Il piano con risorse e responsabili arriva entro metà 2027.\n\nGià obbligatorio: dal 23 ottobre licenziamenti, sanzioni e valutazioni non possono essere decisi solo da un sistema automatico.\n\nIn concreto: chiedi nella tua azienda quali strumenti AI usano e per cosa.\n\nSul tuo posto di lavoro l'AI c'è già?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#lavoro",
+    "#aiact",
+    "#pmi",
+    "#formazione",
+    "#italia"
+  ],
+  "voiceover": [
+    "L'Italia ha la sua prima strategia su intelligenza artificiale e lavoro.",
+    "Approvata il ventisette novembre, vale per il periodo duemilaventisette, duemilaventinove.",
+    "Per ora quasi tutto sono proposte: incentivi, formazione, corsi per le piccole aziende.",
+    "Sono già in vigore regole su licenziamenti e sanzioni: non li decide solo un sistema automatico.",
+    "Solo il sedici virgola quattro per cento delle imprese usa AI, dice Istat.",
+    "In concreto: chiedi nella tua azienda quali strumenti AI usano e per cosa."
+  ]
+}

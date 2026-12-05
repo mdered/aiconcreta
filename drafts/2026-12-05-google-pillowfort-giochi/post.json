@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-05-google-pillowfort-giochi",
+  "kind": "news",
+  "created": "2026-12-05T07:00:00+01:00",
+  "story_key": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+  "sources": [
+    {
+      "name": "Google Labs",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google: crea un videogioco da *un'idea o uno schizzo*",
+      "sub": "Pillowfort è un nuovo esperimento di Google Labs.",
+      "image_prompt": "A single lime-lit joystick standing on a concrete pedestal, a hand-drawn paper sketch leaning against it."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è Pillowfort",
+      "body": "Una tela sul web, sperimentale, per creare giochi 2D e 3D giocabili. Usa i modelli Gemini 4 e si occupa di impostazione, codice e immagini. Tu mantieni il controllo creativo."
+    },
+    {
+      "type": "list",
+      "title": "Come si parte",
+      "items": [
+        "Da un'idea scritta",
+        "Da uno schizzo che carichi",
+        "Dal remix di un gioco esistente",
+        "Rispondendo a domande su stile e meccaniche"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Puoi correggere giocando",
+      "body": "Metti in pausa il gioco e segna sullo schermo cosa cambiare. Poi condividi un link per giocare dal browser oppure esporti il progetto in un file ZIP."
+    },
+    {
+      "type": "point",
+      "title": "Chi può provarlo",
+      "body": "Per ora parte in USA, India, Giappone, Messico, Nigeria, Pakistan e Filippine, per maggiorenni. Le altre regioni sono in lista d'attesa. Il prezzo non è indicato."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Iscriviti alla lista d'attesa su labs.google/pillowfort",
+        "Prepara intanto uno schizzo semplice del gioco che vorresti",
+        "È un esperimento: può cambiare nel tempo"
+      ]
+    }
+  ],
+  "caption": "Google ti fa creare un videogioco da un'idea o da uno schizzo.\n\nSi chiama Pillowfort, è un esperimento di Google Labs basato su Gemini 4. Gioca 2D e 3D, si modifica in pausa segnando lo schermo e si condivide con un link.\n\nPer ora è disponibile in 7 paesi, per maggiorenni. Le altre regioni sono in lista d'attesa. Il prezzo non è indicato.\n\nIn concreto: iscriviti alla lista d'attesa su labs.google/pillowfort.\n\nChe gioco creeresti?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#google",
+    "#gemini",
+    "#videogiochi",
+    "#tecnologia",
+    "#creatività"
+  ],
+  "voiceover": [
+    "Google ti fa creare un videogioco partendo da un'idea o da uno schizzo.",
+    "Si chiama Pillowfort ed è un esperimento di Google Labs.",
+    "Funziona con Gemini 4, e scrive codice e immagini al posto tuo.",
+    "Puoi partire da un testo, da un disegno o da un gioco già fatto.",
+    "Per ora è in sette paesi, le altre regioni sono in lista d'attesa. Il prezzo non è indicato.",
+    "In concreto: iscriviti alla lista d'attesa e prepara uno schizzo."
+  ]
+}
