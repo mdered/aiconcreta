@@ -2273,7 +2273,7 @@
     "kind": "prompt",
     "msg_id": 670,
     "reel": {
-      "attempts": 2,
+      "attempts": 3,
       "error": "Gemini TTS HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
       "status": "make_failed"
     },
