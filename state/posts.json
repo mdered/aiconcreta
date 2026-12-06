@@ -2253,5 +2253,77 @@
     "msg_id": 670,
     "sent_at": "2026-12-05T05:33:58+00:00",
     "status": "sent"
+  },
+  "2026-12-06-crittografia-openai-anthropic": {
+    "album": [
+      674,
+      675,
+      676,
+      677,
+      678,
+      679
+    ],
+    "created": "2026-12-06T06:40:00+01:00",
+    "hash": "9d6ce9e08d177d041029ed32f826309aecc44d41188788bc3a98e01d74afa9b4",
+    "images": [
+      "media/2026-12-06-crittografia-openai-anthropic/01.jpg",
+      "media/2026-12-06-crittografia-openai-anthropic/02.jpg",
+      "media/2026-12-06-crittografia-openai-anthropic/03.jpg",
+      "media/2026-12-06-crittografia-openai-anthropic/04.jpg",
+      "media/2026-12-06-crittografia-openai-anthropic/05.jpg",
+      "media/2026-12-06-crittografia-openai-anthropic/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 680,
+    "sent_at": "2026-12-06T05:32:24+00:00",
+    "status": "sent"
+  },
+  "2026-12-06-prompt-email-lunga-risposta": {
+    "album": [
+      681,
+      682,
+      683,
+      684,
+      685,
+      686
+    ],
+    "created": "2026-12-06T06:42:00+01:00",
+    "hash": "8e2278ada89226e7880626842d2584068e7843da7dfed49d08419ea30b82704a",
+    "images": [
+      "media/2026-12-06-prompt-email-lunga-risposta/01.jpg",
+      "media/2026-12-06-prompt-email-lunga-risposta/02.jpg",
+      "media/2026-12-06-prompt-email-lunga-risposta/03.jpg",
+      "media/2026-12-06-prompt-email-lunga-risposta/04.jpg",
+      "media/2026-12-06-prompt-email-lunga-risposta/05.jpg",
+      "media/2026-12-06-prompt-email-lunga-risposta/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 687,
+    "sent_at": "2026-12-06T05:32:25+00:00",
+    "status": "sent"
+  },
+  "2026-12-06-youtube-brani-ai-compensi": {
+    "album": [
+      688,
+      689,
+      690,
+      691,
+      692,
+      693
+    ],
+    "created": "2026-12-06T06:41:00+01:00",
+    "hash": "2ea0155b84996d00f89b9f7b5902c2f586b7bc52534ea843b05c62a41a30aec8",
+    "images": [
+      "media/2026-12-06-youtube-brani-ai-compensi/01.jpg",
+      "media/2026-12-06-youtube-brani-ai-compensi/02.jpg",
+      "media/2026-12-06-youtube-brani-ai-compensi/03.jpg",
+      "media/2026-12-06-youtube-brani-ai-compensi/04.jpg",
+      "media/2026-12-06-youtube-brani-ai-compensi/05.jpg",
+      "media/2026-12-06-youtube-brani-ai-compensi/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 694,
+    "sent_at": "2026-12-06T05:32:27+00:00",
+    "status": "sent"
   }
 }
