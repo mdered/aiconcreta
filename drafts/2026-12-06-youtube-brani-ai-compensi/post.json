@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-06-youtube-brani-ai-compensi",
+  "kind": "news",
+  "created": "2026-12-06T06:41:00+01:00",
+  "story_key": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "YouTube *non paga* i brani fatti solo dall'AI",
+      "sub": "Stop ai compensi da abbonamento per la musica \"fully AI\".",
+      "image_prompt": "A single vinyl record on a concrete slab, its grooves replaced by a faint circuit pattern, one lime light from the side."
+    },
+    {
+      "type": "point",
+      "title": "Cosa cambia",
+      "body": "I brani musicali \"fully AI\", cioè interamente generati con l'AI, restano fuori dai compensi che arrivano dagli abbonamenti musicali di YouTube. Dice YouTube: i soldi degli abbonati devono andare a chi fa la musica."
+    },
+    {
+      "type": "list",
+      "title": "Cosa non cambia",
+      "items": [
+        "I brani AI non vengono rimossi",
+        "Non sono esclusi i brani con solo qualche elemento AI",
+        "Nessuna data di entrata in vigore indicata",
+        "Sulla pubblicità, per ora, nessun annuncio"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Per gli artisti",
+      "body": "Arriva uno strumento per cercare i brani che sembrano imitare la propria voce con l'AI e chiederne la rimozione. YouTube dice che continuerà a favorire nelle raccomandazioni la \"musica di alta qualità fatta da esseri umani\"."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se ascolti musica su YouTube, i tuoi abbonamenti vanno agli artisti, non ai brani solo AI",
+        "Se produci musica con l'AI, i compensi da abbonamento non sono più per te",
+        "Non è chiaro come YouTube riconoscerà un brano \"fully AI\""
+      ]
+    }
+  ],
+  "caption": "YouTube taglia i compensi da abbonamento ai brani fatti solo con l'AI.\n\nNon li rimuove dalla piattaforma: li esclude dai ricavi degli abbonamenti musicali. Arriva anche uno strumento per segnalare i brani che imitano la voce di un artista.\n\nNon sono state indicate date e non è chiaro come verrà riconosciuto un brano \"fully AI\".\n\nIn concreto: se produci musica con l'AI, guarda come cambiano i tuoi guadagni su YouTube.\n\nAscolteresti musica fatta solo dall'AI?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#youtube",
+    "#musica",
+    "#tecnologia",
+    "#creator"
+  ],
+  "voiceover": [
+    "YouTube non pagherà più i brani musicali fatti solo con l'AI. Almeno con i soldi degli abbonamenti.",
+    "I brani interamente generati dall'AI restano fuori dai compensi degli abbonamenti musicali. Ma non vengono rimossi.",
+    "Non sono esclusi i brani con solo qualche elemento AI. Non c'è una data di partenza.",
+    "Arriva anche uno strumento per segnalare chi imita la voce di un artista.",
+    "In concreto: se fai musica con l'AI, controlla come cambiano i tuoi guadagni."
+  ]
+}

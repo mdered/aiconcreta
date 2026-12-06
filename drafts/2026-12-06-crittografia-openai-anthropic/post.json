@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-06-crittografia-openai-anthropic",
+  "kind": "news",
+  "created": "2026-12-06T06:40:00+01:00",
+  "story_key": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "sources": [
+    {
+      "name": "OpenAI e Anthropic: dichiarazione congiunta",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "L'AI ha trovato *falle nella crittografia* di internet",
+      "sub": "OpenAI e Anthropic: \"non è una minaccia immediata\".",
+      "image_prompt": "A heavy steel padlock resting on a concrete block, a thin hairline crack running through the metal, lit by a single lime-green light."
+    },
+    {
+      "type": "point",
+      "title": "Cosa è successo",
+      "body": "Testando modelli non ancora rilasciati, i ricercatori di OpenAI e Anthropic hanno trovato, separatamente, punti deboli in parte della crittografia che protegge internet. La crittografia è il lucchetto matematico dietro pagamenti e messaggi."
+    },
+    {
+      "type": "point",
+      "title": "Il punto importante",
+      "body": "Le debolezze sono nella matematica e \"esistono da sempre\". Le due aziende dicono che non sono una minaccia immediata per il pubblico e non toccano i nuovi standard post-quantistici del NIST."
+    },
+    {
+      "type": "list",
+      "title": "Cosa fanno le aziende",
+      "items": [
+        "Hanno avvisato subito il governo USA",
+        "Non pubblicano i metodi né le date delle scoperte",
+        "Accelerano il passaggio ai nuovi standard: primo semestre 2027"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Non devi cambiare nulla: nessuna azione richiesta agli utenti",
+        "Tieni app e telefono aggiornati, come sempre",
+        "I dettagli tecnici restano riservati: nuovi sviluppi arriveranno dalle aziende"
+      ]
+    }
+  ],
+  "caption": "OpenAI e Anthropic hanno trovato punti deboli nella crittografia di internet.\n\nLe hanno scoperte separatamente, testando modelli non ancora rilasciati. Per le due aziende non sono una minaccia immediata per il pubblico e non toccano i nuovi standard post-quantistici del NIST.\n\nHanno avvisato il governo USA e accelerano il passaggio ai nuovi standard: primo semestre 2027.\n\nIn concreto: non devi fare nulla, tieni aggiornati app e telefono.\n\nTi fidi di più di un'AI che segnala le falle o ti preoccupa?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#sicurezza",
+    "#openai",
+    "#anthropic",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "Due aziende di AI hanno trovato falle nella crittografia di internet. Dicono che non è una minaccia immediata.",
+    "Testando modelli non ancora rilasciati, OpenAI e Anthropic hanno trovato punti deboli in parte della crittografia online.",
+    "Le debolezze sono nella matematica e esistono da sempre. Non toccano i nuovi standard del NIST.",
+    "Le aziende hanno avvisato il governo americano. Passeranno ai nuovi standard entro la prima metà del 2027.",
+    "In concreto: tu non devi fare nulla. Tieni solo aggiornati app e telefono."
+  ]
+}

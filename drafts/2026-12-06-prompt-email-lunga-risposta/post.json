@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-06-prompt-email-lunga-risposta",
+  "kind": "prompt",
+  "created": "2026-12-06T06:42:00+01:00",
+  "story_key": "evergreen:prompt-email-lunga-risposta",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Una mail lunga? Ottieni *cosa devi rispondere*",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A tall stack of paper envelopes on a concrete table, only the top one opened and glowing with a single lime light."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Una mail di 30 righe nasconde una sola cosa che conta: cosa ti chiedono e entro quando. Leggerla due volte è tempo perso."
+    },
+    {
+      "type": "prompt",
+      "title": "Incolla la mail, poi questo:",
+      "prompt": "Leggi la mail qui sopra e rispondi in questo ordine:\n1. Cosa mi viene chiesto, in una frase\n2. Scadenze o date citate\n3. Cosa devo decidere o fare io\n4. Una bozza di risposta di 4 righe, cortese e diretta\nNon inventare informazioni che non sono nella mail. Se manca qualcosa, dimmelo."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Ordine fisso: capisci in 10 secondi",
+        "Separa i fatti dalla bozza di risposta",
+        "\"Se manca qualcosa, dimmelo\" evita risposte inventate"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Provalo sulla prossima mail lunga che ricevi",
+        "Prima di inviare la bozza, controlla nomi, date e importi",
+        "Non incollare dati riservati di clienti in un chatbot senza permesso"
+      ]
+    }
+  ],
+  "caption": "Una mail di 30 righe, una cosa da fare.\n\nCopia il prompt dalla slide 3 e incollalo dopo la mail: ti dice cosa ti chiedono, le scadenze e ti prepara una bozza di risposta.\n\nIn concreto: usalo sulla prossima mail lunga e controlla sempre date e importi prima di inviare.\n\nQual è la mail più lunga che hai dovuto leggere questa settimana?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#produttività",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "Una mail lunga nasconde una sola cosa da fare. Fattela trovare dall'AI.",
+    "Quasi sempre conta solo cosa ti chiedono e per quando.",
+    "Incolla la mail in un chatbot e chiedi: cosa mi chiedono, che scadenze ci sono, cosa devo fare io. Poi una bozza di risposta.",
+    "Funziona perché l'ordine è fisso. E gli dici di non inventare nulla.",
+    "In concreto: provalo sulla prossima mail lunga. E controlla date e importi prima di inviare."
+  ]
+}
