@@ -1267,8 +1267,11 @@
     "permalink": "https://www.instagram.com/p/DgmwsIgjAe2/",
     "published_at": "2026-12-06T11:36:13+00:00",
     "reel": {
+      "media_id": "18402158305166263",
       "msg_id": 392,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/Dgmz9xzsQXl/",
+      "published_at": "2026-12-06T12:05:09+00:00",
+      "status": "published",
       "video": "media/2026-11-25-tidal-stop-musica-ai/reel.mp4",
       "when": "2026-12-06T13:00:00+01:00"
     },
@@ -2270,7 +2273,7 @@
     "kind": "prompt",
     "msg_id": 670,
     "reel": {
-      "attempts": 1,
+      "attempts": 2,
       "error": "Gemini TTS HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
       "status": "make_failed"
     },
