@@ -1300,7 +1300,10 @@
       "media/2026-11-25-tool-muse-meta/06.jpg"
     ],
     "kind": "tool",
+    "media_id": "18123689369005830",
     "msg_id": 390,
+    "permalink": "https://www.instagram.com/p/DgnZ4ZjDJRI/",
+    "published_at": "2026-12-06T17:36:07+00:00",
     "reel": {
       "msg_id": 393,
       "status": "scheduled",
@@ -1308,7 +1311,7 @@
       "when": "2026-12-06T21:00:00+01:00"
     },
     "sent_at": "2026-11-25T05:33:48+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-06T18:30:00+01:00"
   },
   "2026-11-26-chatgpt-limiti-condivisi": {
