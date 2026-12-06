@@ -1305,8 +1305,11 @@
     "permalink": "https://www.instagram.com/p/DgnZ4ZjDJRI/",
     "published_at": "2026-12-06T17:36:07+00:00",
     "reel": {
+      "media_id": "17922889575533072",
       "msg_id": 393,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/Dgnq4LXhzWE/",
+      "published_at": "2026-12-06T20:05:02+00:00",
+      "status": "published",
       "video": "media/2026-11-25-tool-muse-meta/reel.mp4",
       "when": "2026-12-06T21:00:00+01:00"
     },
