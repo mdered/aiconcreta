@@ -2379,5 +2379,77 @@
     "sent_at": "2026-12-06T05:32:27+00:00",
     "status": "scheduled",
     "when": "2026-12-23T12:30:00+01:00"
+  },
+  "2026-12-07-chatgpt-voce-gpt-live": {
+    "album": [
+      705,
+      706,
+      707,
+      708,
+      709,
+      710
+    ],
+    "created": "2026-12-07T06:40:00+01:00",
+    "hash": "71915e7ea743ec59164bc9b4a9e9fcf6ba9d74ecd2a6aa964f6988073c6b03f0",
+    "images": [
+      "media/2026-12-07-chatgpt-voce-gpt-live/01.jpg",
+      "media/2026-12-07-chatgpt-voce-gpt-live/02.jpg",
+      "media/2026-12-07-chatgpt-voce-gpt-live/03.jpg",
+      "media/2026-12-07-chatgpt-voce-gpt-live/04.jpg",
+      "media/2026-12-07-chatgpt-voce-gpt-live/05.jpg",
+      "media/2026-12-07-chatgpt-voce-gpt-live/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 711,
+    "sent_at": "2026-12-07T05:33:42+00:00",
+    "status": "sent"
+  },
+  "2026-12-07-pangram-rilevatore-ai": {
+    "album": [
+      712,
+      713,
+      714,
+      715,
+      716,
+      717
+    ],
+    "created": "2026-12-07T06:40:00+01:00",
+    "hash": "2845d8cef8713dd40b20c1782dc50c6c786f0cc805ab1990dda73abb0bc686d1",
+    "images": [
+      "media/2026-12-07-pangram-rilevatore-ai/01.jpg",
+      "media/2026-12-07-pangram-rilevatore-ai/02.jpg",
+      "media/2026-12-07-pangram-rilevatore-ai/03.jpg",
+      "media/2026-12-07-pangram-rilevatore-ai/04.jpg",
+      "media/2026-12-07-pangram-rilevatore-ai/05.jpg",
+      "media/2026-12-07-pangram-rilevatore-ai/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 718,
+    "sent_at": "2026-12-07T05:33:43+00:00",
+    "status": "sent"
+  },
+  "2026-12-07-prompt-compito-in-passi": {
+    "album": [
+      719,
+      720,
+      721,
+      722,
+      723,
+      724
+    ],
+    "created": "2026-12-07T06:40:00+01:00",
+    "hash": "29158c132e9d6fdb3b44134072756b583e7cdc55f765cd937b3f52d8d54a5038",
+    "images": [
+      "media/2026-12-07-prompt-compito-in-passi/01.jpg",
+      "media/2026-12-07-prompt-compito-in-passi/02.jpg",
+      "media/2026-12-07-prompt-compito-in-passi/03.jpg",
+      "media/2026-12-07-prompt-compito-in-passi/04.jpg",
+      "media/2026-12-07-prompt-compito-in-passi/05.jpg",
+      "media/2026-12-07-prompt-compito-in-passi/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 725,
+    "sent_at": "2026-12-07T05:33:45+00:00",
+    "status": "sent"
   }
 }
