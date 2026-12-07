@@ -1376,7 +1376,10 @@
       "media/2026-11-26-italia-minervae/06.jpg"
     ],
     "kind": "italia",
+    "media_id": "18095789558224965",
     "msg_id": 411,
+    "permalink": "https://www.instagram.com/p/Dgp-sGgjFPi/",
+    "published_at": "2026-12-07T17:36:15+00:00",
     "reel": {
       "msg_id": 424,
       "status": "scheduled",
@@ -1384,7 +1387,7 @@
       "when": "2026-12-07T21:00:00+01:00"
     },
     "sent_at": "2026-11-26T05:33:39+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-07T18:30:00+01:00"
   },
   "2026-11-26-prompt-chat-in-decisioni": {
