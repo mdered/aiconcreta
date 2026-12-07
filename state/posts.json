@@ -1343,8 +1343,11 @@
     "permalink": "https://www.instagram.com/p/DgpVe2uGrX7/",
     "published_at": "2026-12-07T11:36:12+00:00",
     "reel": {
+      "media_id": "18087307064389531",
       "msg_id": 423,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DgpYvufh6dw/",
+      "published_at": "2026-12-07T12:05:21+00:00",
+      "status": "published",
       "video": "media/2026-11-26-chatgpt-limiti-condivisi/reel.mp4",
       "when": "2026-12-07T13:00:00+01:00"
     },
