@@ -2396,6 +2396,7 @@
       710
     ],
     "created": "2026-12-07T06:40:00+01:00",
+    "decided_at": "2026-12-07T15:00:24+00:00",
     "hash": "71915e7ea743ec59164bc9b4a9e9fcf6ba9d74ecd2a6aa964f6988073c6b03f0",
     "images": [
       "media/2026-12-07-chatgpt-voce-gpt-live/01.jpg",
@@ -2408,7 +2409,7 @@
     "kind": "news",
     "msg_id": 711,
     "sent_at": "2026-12-07T05:33:42+00:00",
-    "status": "sent"
+    "status": "rejected"
   },
   "2026-12-07-pangram-rilevatore-ai": {
     "album": [
@@ -2420,6 +2421,7 @@
       717
     ],
     "created": "2026-12-07T06:40:00+01:00",
+    "decided_at": "2026-12-07T15:00:24+00:00",
     "hash": "2845d8cef8713dd40b20c1782dc50c6c786f0cc805ab1990dda73abb0bc686d1",
     "images": [
       "media/2026-12-07-pangram-rilevatore-ai/01.jpg",
@@ -2431,8 +2433,15 @@
     ],
     "kind": "news",
     "msg_id": 718,
+    "reel": {
+      "msg_id": 728,
+      "status": "scheduled",
+      "video": "media/2026-12-07-pangram-rilevatore-ai/reel.mp4",
+      "when": "2026-12-23T21:00:00+01:00"
+    },
     "sent_at": "2026-12-07T05:33:43+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-23T18:30:00+01:00"
   },
   "2026-12-07-prompt-compito-in-passi": {
     "album": [
