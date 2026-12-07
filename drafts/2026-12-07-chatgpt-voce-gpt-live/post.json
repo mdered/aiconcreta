@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-07-chatgpt-voce-gpt-live",
+  "kind": "news",
+  "created": "2026-12-07T06:40:00+01:00",
+  "story_key": "https://www.androidauthority.com/openai-retiring-chatgpt-advanced-standard-voice-3733978/",
+  "sources": [
+    {"name": "Android Authority", "url": "https://www.androidauthority.com/openai-retiring-chatgpt-advanced-standard-voice-3733978/"}
+  ],
+  "slides": [
+    {"type": "cover", "title": "Il 11 dicembre ChatGPT *cambia voce*", "sub": "Le modalità vocali Advanced e Standard vanno in pensione.",
+     "image_prompt": "An old matte black microphone on a concrete pedestal next to a newer sleek one, one lime light on the newer one."},
+    {"type": "point", "title": "Cosa cambia", "body": "L'11 dicembre 2026 OpenAI ritira le voci Advanced e Standard di ChatGPT. Resta GPT-Live, il modello vocale più recente. Secondo OpenAI, quasi tutti gli utenti della voce lo usano già."},
+    {"type": "point", "title": "Un'eccezione", "body": "Per video in diretta e condivisione dello schermo, per ora resta la voce Advanced. Verrà ritirata anche lì quando GPT-Live saprà fare lo stesso. Nessuna data indicata."},
+    {"type": "list", "title": "Cosa farà OpenAI", "items": ["Porterà le funzioni di Advanced e Standard su GPT-Live", "Unifica l'esperienza vocale in un solo modello"]},
+    {"type": "concreto", "items": ["Se parli con ChatGPT, non devi fare nulla", "Dopo l'11 dicembre prova la voce e controlla che ti vada bene", "Per video e schermo condiviso, per ora nessun cambio"]}
+  ],
+  "caption": "L'11 dicembre ChatGPT ritira le voci Advanced e Standard.\n\nResta solo GPT-Live, il modello vocale più recente. Per OpenAI quasi tutti gli utenti della voce lo usano già.\n\nEccezione: video in diretta e condivisione dello schermo usano ancora la voce Advanced, senza data di cambio.\n\nIn concreto: non devi fare nulla, ma dopo l'11 prova la voce e vedi se ti va bene.\n\nUsi la voce di ChatGPT o scrivi e basta?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#openai", "#tecnologia"],
+  "voiceover": [
+    "L'11 dicembre ChatGPT cambia voce. Advanced e Standard vanno in pensione.",
+    "Resta GPT-Live, il modello vocale più recente. Secondo OpenAI, quasi tutti lo usano già.",
+    "Per video in diretta e schermo condiviso resta la voce Advanced. Non c'è una data per il cambio.",
+    "OpenAI porterà le funzioni delle vecchie voci su GPT-Live.",
+    "In concreto: non devi fare nulla. Dopo l'11, prova la voce e controlla che ti vada bene."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-07-prompt-compito-in-passi",
+  "kind": "prompt",
+  "created": "2026-12-07T06:40:00+01:00",
+  "story_key": "evergreen:prompt-compito-in-passi",
+  "sources": [],
+  "slides": [
+    {"type": "cover", "title": "Un compito enorme? *Spezzalo* in passi da 15 minuti", "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+     "image_prompt": "A large concrete block split into small even slabs, arranged like steps, one lime light on the first step."},
+    {"type": "point", "title": "Il problema", "body": "Un compito grande fa paura e lo rimandi. Il primo passo non è chiaro, così non parti. Con passi piccoli e concreti, partire costa poco."},
+    {"type": "prompt", "title": "Scrivi il compito, poi questo:", "prompt": "Voglio completare questo compito: [descrivi]. Scadenza: [data]. Dividilo in passi da massimo 15 minuti. Per ogni passo scrivi: cosa fare, cosa serve, come capisco che è finito. Metti prima il passo più facile. Se ti manca un'informazione, chiedimela prima."},
+    {"type": "list", "title": "Perché funziona", "items": ["Passi da 15 minuti: abbassano la soglia per iniziare", "\"Come capisco che è finito\" evita i passi vaghi", "Le domande iniziali riducono le ipotesi inventate"]},
+    {"type": "concreto", "items": ["Prova oggi con il compito che rimandi da più tempo", "Fai solo il primo passo e fermati: poi decidi", "Controlla che i tempi siano realistici per te"]}
+  ],
+  "caption": "Il compito che rimandi da giorni? Spezzalo.\n\nCopia il prompt dalla slide 3: l'AI lo divide in passi da 15 minuti, con cosa serve e come capire che è finito.\n\nIn concreto: fai solo il primo passo, poi decidi se continuare.\n\nQual è il compito che rimandi da più tempo?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#prompt", "#produttività", "#lavoro"],
+  "voiceover": [
+    "Un compito enorme che rimandi? Fallo spezzare all'AI in passi da quindici minuti.",
+    "Un compito grande fa paura. Con passi piccoli, partire costa poco.",
+    "Scrivi il compito e la scadenza. Chiedi passi con cosa fare, cosa serve e come capire che sono finiti.",
+    "Funziona perché i passi sono corti e chiari. E l'AI ti chiede ciò che manca.",
+    "In concreto: prova oggi con il compito che rimandi da più tempo. Fai solo il primo passo."
+  ]
+}

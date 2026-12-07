@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-07-pangram-rilevatore-ai",
+  "kind": "news",
+  "created": "2026-12-07T06:40:00+01:00",
+  "story_key": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+  "sources": [
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"}
+  ],
+  "slides": [
+    {"type": "cover", "title": "Il rilevatore di testi AI *può sbagliare*", "sub": "Lo ammette il capo di Pangram, uno dei più usati.",
+     "image_prompt": "A magnifying glass resting on a blank sheet of paper on a concrete slab, one lime light grazing the glass."},
+    {"type": "point", "title": "Cosa ha detto", "body": "Max Spero, CEO di Pangram, dice che il suo strumento non è infallibile e che \"possono capitare errori\". Pangram dà un punteggio: quanto è probabile che un testo sia scritto dall'AI."},
+    {"type": "list", "title": "Dove funziona meno", "items": ["Testi misti: bozza dell'AI rivista da una persona", "Spero: c'è \"molto margine di miglioramento\"", "Può non dare 100% AI a un testo tutto AI"]},
+    {"type": "point", "title": "Un caso reale", "body": "Pangram ha segnalato quasi tutto un racconto premiato con il Caine Prize come scritto dall'AI. Il comitato ha poi esaminato come l'autore lavora e lo ha scagionato."},
+    {"type": "concreto", "items": ["Un punteggio AI non è una prova: chiedi sempre il contesto", "Se ti accusano ingiustamente, conserva bozze e cronologia delle modifiche", "Se valuti testi altrui, non decidere solo con un rilevatore"]}
+  ],
+  "caption": "Il rilevatore di testi AI può sbagliare. Lo dice il suo stesso CEO.\n\nMax Spero, di Pangram, ammette che lo strumento non è infallibile. I testi misti, bozza AI rivista da una persona, sono il punto più debole.\n\nIl racconto vincitore del Caine Prize è stato segnalato quasi per intero come AI. Il comitato ha poi verificato come l'autore lavora e lo ha scagionato.\n\nIn concreto: un punteggio non basta per accusare qualcuno. Conserva bozze e cronologia delle modifiche.\n\nTi è mai capitato di essere sospettato di aver usato l'AI?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#scrittura", "#lavoro", "#scuola", "#tecnologia"],
+  "voiceover": [
+    "Un rilevatore di testi AI può sbagliare. Lo ammette il suo stesso capo.",
+    "Il CEO di Pangram dice che lo strumento non è infallibile. Possono capitare errori.",
+    "Il punto più debole sono i testi misti: una bozza dell'AI rivista da una persona.",
+    "Un racconto premiato con il Caine Prize è stato segnalato quasi tutto come AI. Il comitato ha poi scagionato l'autore.",
+    "In concreto: un punteggio non è una prova. Conserva bozze e cronologia delle modifiche."
+  ]
+}
