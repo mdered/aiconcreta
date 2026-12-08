@@ -1489,8 +1489,11 @@
     "permalink": "https://www.instagram.com/p/DgsjxBMH4M1/",
     "published_at": "2026-12-08T17:38:44+00:00",
     "reel": {
+      "media_id": "18149731822586920",
       "msg_id": 451,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/Dgs4B8EB0iC/",
+      "published_at": "2026-12-08T20:36:05+00:00",
+      "status": "published",
       "video": "media/2026-11-27-newyork-vieta-giocattoli-ai/reel.mp4",
       "when": "2026-12-08T21:00:00+01:00"
     },
@@ -2480,7 +2483,7 @@
     "kind": "prompt",
     "msg_id": 725,
     "sent_at": "2026-12-07T05:33:45+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-08-italia-prelude-cineca": {
     "album": [
