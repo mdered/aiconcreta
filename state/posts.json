@@ -1419,8 +1419,11 @@
     "permalink": "https://www.instagram.com/p/Dgr6eh7Dkin/",
     "published_at": "2026-12-08T11:37:57+00:00",
     "reel": {
+      "media_id": "18109463510363982",
       "msg_id": 425,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DgsjhMFBU7a/",
+      "published_at": "2026-12-08T17:36:58+00:00",
+      "status": "published",
       "video": "media/2026-11-26-prompt-chat-in-decisioni/reel.mp4",
       "when": "2026-12-08T13:00:00+01:00"
     },
@@ -1481,7 +1484,10 @@
       "media/2026-11-27-newyork-vieta-giocattoli-ai/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18353262061251365",
     "msg_id": 439,
+    "permalink": "https://www.instagram.com/p/DgsjxBMH4M1/",
+    "published_at": "2026-12-08T17:38:44+00:00",
     "reel": {
       "msg_id": 451,
       "status": "scheduled",
@@ -1489,7 +1495,7 @@
       "when": "2026-12-08T21:00:00+01:00"
     },
     "sent_at": "2026-11-27T05:33:47+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-08T18:30:00+01:00"
   },
   "2026-11-27-tool-gemini-canvas": {
