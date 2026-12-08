@@ -2472,5 +2472,81 @@
     "msg_id": 725,
     "sent_at": "2026-12-07T05:33:45+00:00",
     "status": "sent"
+  },
+  "2026-12-08-italia-prelude-cineca": {
+    "album": [
+      731,
+      732,
+      733,
+      734,
+      735,
+      736,
+      737
+    ],
+    "created": "2026-12-08T06:40:00+01:00",
+    "hash": "790a353a5d67bdab5214ca2d17420d154d2fa2333a4097d0fbdf774f76a80c38",
+    "images": [
+      "media/2026-12-08-italia-prelude-cineca/01.jpg",
+      "media/2026-12-08-italia-prelude-cineca/02.jpg",
+      "media/2026-12-08-italia-prelude-cineca/03.jpg",
+      "media/2026-12-08-italia-prelude-cineca/04.jpg",
+      "media/2026-12-08-italia-prelude-cineca/05.jpg",
+      "media/2026-12-08-italia-prelude-cineca/06.jpg",
+      "media/2026-12-08-italia-prelude-cineca/07.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 738,
+    "sent_at": "2026-12-08T05:33:25+00:00",
+    "status": "sent"
+  },
+  "2026-12-08-meta-muse-italia": {
+    "album": [
+      739,
+      740,
+      741,
+      742,
+      743,
+      744,
+      745
+    ],
+    "created": "2026-12-08T06:40:00+01:00",
+    "hash": "ab254c8e59e5368a55faaec7ef645584a8694d05e4962523524e86ae25586165",
+    "images": [
+      "media/2026-12-08-meta-muse-italia/01.jpg",
+      "media/2026-12-08-meta-muse-italia/02.jpg",
+      "media/2026-12-08-meta-muse-italia/03.jpg",
+      "media/2026-12-08-meta-muse-italia/04.jpg",
+      "media/2026-12-08-meta-muse-italia/05.jpg",
+      "media/2026-12-08-meta-muse-italia/06.jpg",
+      "media/2026-12-08-meta-muse-italia/07.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 746,
+    "sent_at": "2026-12-08T05:33:26+00:00",
+    "status": "sent"
+  },
+  "2026-12-08-prompt-settimana": {
+    "album": [
+      747,
+      748,
+      749,
+      750,
+      751,
+      752
+    ],
+    "created": "2026-12-08T06:40:00+01:00",
+    "hash": "de1f7722d41940a4fc1610ac10781868e650d4d0744ef4d4afdea8944ed171a0",
+    "images": [
+      "media/2026-12-08-prompt-settimana/01.jpg",
+      "media/2026-12-08-prompt-settimana/02.jpg",
+      "media/2026-12-08-prompt-settimana/03.jpg",
+      "media/2026-12-08-prompt-settimana/04.jpg",
+      "media/2026-12-08-prompt-settimana/05.jpg",
+      "media/2026-12-08-prompt-settimana/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 753,
+    "sent_at": "2026-12-08T05:33:27+00:00",
+    "status": "sent"
   }
 }
