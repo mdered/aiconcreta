@@ -1414,7 +1414,10 @@
       "media/2026-11-26-prompt-chat-in-decisioni/06.jpg"
     ],
     "kind": "prompt",
+    "media_id": "18114803528626197",
     "msg_id": 418,
+    "permalink": "https://www.instagram.com/p/Dgr6eh7Dkin/",
+    "published_at": "2026-12-08T11:37:57+00:00",
     "reel": {
       "msg_id": 425,
       "status": "scheduled",
@@ -1422,7 +1425,7 @@
       "when": "2026-12-08T13:00:00+01:00"
     },
     "sent_at": "2026-11-26T05:33:41+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-08T12:30:00+01:00"
   },
   "2026-11-27-google-foto-ricordi-feste": {
