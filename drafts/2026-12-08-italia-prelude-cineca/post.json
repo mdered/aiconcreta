@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-08-italia-prelude-cineca",
+  "kind": "italia",
+  "created": "2026-12-08T06:40:00+01:00",
+  "story_key": "https://www.ai4business.it/intelligenza-artificiale/openeurollm-al-cineca-il-primo-modello-ai-aperto-del-progetto-europeo/",
+  "sources": [
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/openeurollm-al-cineca-il-primo-modello-ai-aperto-del-progetto-europeo/"
+    },
+    {
+      "name": "Techzine",
+      "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Un modello AI europeo *addestrato a Bologna*, aperto a tutti",
+      "sub": "Si chiama Prelude 9B. Non è un chatbot, per ora.",
+      "image_prompt": "A massive concrete server hall with rows of dark racks and a single lime light running along the floor."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è successo",
+      "body": "Il progetto europeo OpenEuroLLM ha presentato Prelude 9B, il suo primo modello. È stato addestrato sul supercomputer Leonardo del Cineca, a Bologna, con 1.024 GPU."
+    },
+    {
+      "type": "list",
+      "title": "Cosa ha di speciale",
+      "items": [
+        "Pesi, codice e informazioni sui dati sono aperti",
+        "Licenza Apache 2.0, che permette anche l'uso commerciale",
+        "Circa 35 lingue, tra cui l'italiano",
+        "Circa 10 mila miliardi di token di addestramento"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Cosa non è",
+      "body": "È un modello \"base\": non è addestrato a conversare né reso sicuro. I suoi autori sconsigliano di usarlo come chatbot senza ulteriori passaggi. Le sue conoscenze arrivano a fine 2025."
+    },
+    {
+      "type": "point",
+      "title": "Cosa arriva dopo",
+      "body": "Una versione addestrata a rispondere è attesa tra alcune settimane. I test sono dei suoi sviluppatori: nella media multilingue pareggia Qwen3.5 9B (0,67), in inglese resta sotto."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se ti serve un assistente come ChatGPT, aspetta la versione conversazionale",
+        "Se lavori in un'azienda tecnica, è un'alternativa aperta da valutare",
+        "Controlla sempre licenza e diritti sui dati prima di usarlo"
+      ]
+    }
+  ],
+  "caption": "Un modello AI europeo, addestrato a Bologna.\n\nSi chiama Prelude 9B ed è il primo di OpenEuroLLM: addestrato sul supercomputer Leonardo del Cineca, aperto con licenza Apache 2.0, circa 35 lingue tra cui l'italiano.\n\nPerò non è un chatbot: è un modello base. La versione che risponde è attesa tra alcune settimane.\n\nIn concreto: per ora è per sviluppatori, ma è un'alternativa aperta in più.\n\nTi fideresti di più un'AI europea?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#openeurollm",
+    "#cineca",
+    "#tecnologia",
+    "#italia"
+  ],
+  "voiceover": [
+    "Un modello AI europeo è stato addestrato a Bologna, e chiunque può usarlo.",
+    "Si chiama Prelude 9B. Lo ha addestrato OpenEuroLLM sul supercomputer Leonardo del Cineca.",
+    "Pesi e codice sono aperti, con licenza Apache 2.0. Conosce circa trentacinque lingue, italiano compreso.",
+    "Ma non è un chatbot: è un modello base. Le sue conoscenze arrivano a fine duemilacinque.",
+    "La versione che risponde è attesa tra alcune settimane.",
+    "In concreto: per ora è per sviluppatori. Aspetta la versione conversazionale."
+  ]
+}

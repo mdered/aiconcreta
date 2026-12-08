@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-08-prompt-settimana",
+  "kind": "prompt",
+  "created": "2026-12-08T06:40:00+01:00",
+  "story_key": "evergreen:prompt-settimana",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Pianifica la settimana partendo da *ciò che non sposti*",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A concrete weekly planner made of seven slabs, three of them lit in lime, the others left empty."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Fai una lista di cose da fare e poi non entra tutto nei giorni. Conviene partire dagli impegni fissi e metterci intorno il resto."
+    },
+    {
+      "type": "prompt",
+      "title": "Scrivi impegni e cose da fare, poi questo:",
+      "prompt": "Aiutami a pianificare la prossima settimana. Impegni fissi con giorno e orario: [elenca]. Cose da fare: [elenca, con scadenza se c'è]. Costruisci un piano giorno per giorno. Metti prima gli impegni fissi, poi le scadenze, poi il resto. Lascia ogni giorno un'ora libera. Se qualcosa non entra, dimmi cosa rimandare e perché."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Parte dai vincoli reali, non dai desideri",
+        "L'ora libera evita un piano irrealistico",
+        "\"Cosa rimandare\" ti fa scegliere, invece di sovraccaricarti"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Provalo domenica sera, con la lista della settimana",
+        "Controlla che orari e scadenze coincidano con il tuo calendario",
+        "Sposta ciò che non ti convince: è un punto di partenza"
+      ]
+    }
+  ],
+  "caption": "Troppe cose, pochi giorni?\n\nCopia il prompt dalla slide 3: l'AI parte dai tuoi impegni fissi, poi mette le scadenze e ti dice cosa rimandare.\n\nIn concreto: provalo domenica sera e confrontalo con il tuo calendario.\n\nCome pianifichi la tua settimana?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#produttività",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "Troppe cose da fare e pochi giorni? Fai pianificare la settimana all'AI.",
+    "Una lista lunga non entra mai nei giorni. Conviene partire dagli impegni fissi.",
+    "Scrivi impegni fissi e cose da fare. Chiedi un piano giorno per giorno, con un'ora libera ogni giorno.",
+    "Funziona perché parte da vincoli reali e ti dice cosa rimandare.",
+    "In concreto: provalo domenica sera e confronta il piano con il tuo calendario."
+  ]
+}

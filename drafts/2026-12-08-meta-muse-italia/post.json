@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-08-meta-muse-italia",
+  "kind": "news",
+  "created": "2026-12-08T06:40:00+01:00",
+  "story_key": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+  "sources": [
+    {
+      "name": "Meta",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+    },
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/agenti-ai/meta-muse-arriva-in-italia-come-gli-agenti-ai-cambiano-gli-acquisti/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Muse di Meta, l'agente che *agisce al posto tuo*, arriva in Italia",
+      "sub": "Disponibile da oggi in UE, solo per maggiorenni.",
+      "image_prompt": "A small lime-lit robotic hand holding a pen above a concrete desk covered in neatly stacked paper forms."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è Muse",
+      "body": "È un agente AI personale: non risponde solo, fa. Può inviare email, prenotare viaggi, compilare moduli e chiedere un rimborso, anche dopo che hai chiuso l'app."
+    },
+    {
+      "type": "list",
+      "title": "Dove e quanto",
+      "items": [
+        "App per iOS e Android, sito muse.ai, oppure chat su WhatsApp",
+        "Solo per chi ha 18 anni o più",
+        "Gratis per la maggior parte degli usi, con abbonamenti opzionali per un uso più intenso",
+        "Prezzi degli abbonamenti: non indicati"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Cosa dice Meta sul controllo",
+      "items": [
+        "Chiede conferma prima di azioni importanti, come inviare email o fare acquisti",
+        "Non vede le tue password né i dati delle carte",
+        "Puoi vedere cosa ha fatto e cosa farà",
+        "Chat e dati non vanno ai sistemi pubblicitari di Meta"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Attenzione",
+      "body": "Sono dichiarazioni di Meta. Un agente può comunque sbagliare, e non tutti i servizi collegati funzionano già in Italia."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se lo provi, parti da compiti piccoli, come una prenotazione",
+        "Leggi ogni richiesta di conferma prima di approvare",
+        "Controlla nelle Impostazioni se i tuoi dati possono addestrare l'AI di Meta"
+      ]
+    }
+  ],
+  "caption": "Muse, l'agente AI di Meta, è arrivato in Italia.\n\nNon si limita a rispondere: manda email, prenota viaggi, compila moduli. App iOS e Android, muse.ai o WhatsApp, solo per maggiorenni. Gratis per la maggior parte degli usi.\n\nMeta dice che chiede conferma prima di azioni importanti. Sono dichiarazioni dell'azienda: l'agente può comunque sbagliare.\n\nIn concreto: parti da un compito piccolo e leggi ogni conferma.\n\nLo useresti per prenotare un viaggio?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#meta",
+    "#muse",
+    "#agentiai",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "Muse, l'agente AI di Meta, è arrivato in Italia. Non risponde soltanto: agisce al posto tuo.",
+    "Può mandare email, prenotare viaggi, compilare moduli e chiedere un rimborso.",
+    "Si usa da app, dal sito muse.ai o su WhatsApp. Serve avere almeno diciotto anni. Per la maggior parte degli usi è gratis.",
+    "Meta dice che chiede conferma prima di azioni importanti e che non vede password e dati delle carte.",
+    "Sono dichiarazioni di Meta. Un agente può sbagliare.",
+    "In concreto: parti da un compito piccolo e leggi ogni conferma prima di approvare."
+  ]
+}
