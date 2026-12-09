@@ -2518,7 +2518,7 @@
     "kind": "italia",
     "msg_id": 738,
     "sent_at": "2026-12-08T05:33:25+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-08-meta-muse-italia": {
     "album": [
@@ -2544,7 +2544,7 @@
     "kind": "news",
     "msg_id": 746,
     "sent_at": "2026-12-08T05:33:26+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-08-prompt-settimana": {
     "album": [
@@ -2568,7 +2568,7 @@
     "kind": "prompt",
     "msg_id": 753,
     "sent_at": "2026-12-08T05:33:27+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-09-nano-banana-3": {
     "album": [
