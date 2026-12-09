@@ -2560,5 +2560,79 @@
     "msg_id": 753,
     "sent_at": "2026-12-08T05:33:27+00:00",
     "status": "sent"
+  },
+  "2026-12-09-nano-banana-3": {
+    "album": [
+      758,
+      759,
+      760,
+      761,
+      762,
+      763,
+      764
+    ],
+    "created": "2026-12-09T06:40:00+01:00",
+    "hash": "c480c5b18dce47533c6283347828564a02bed5b73e0f908589ba2dff24d81a63",
+    "images": [
+      "media/2026-12-09-nano-banana-3/01.jpg",
+      "media/2026-12-09-nano-banana-3/02.jpg",
+      "media/2026-12-09-nano-banana-3/03.jpg",
+      "media/2026-12-09-nano-banana-3/04.jpg",
+      "media/2026-12-09-nano-banana-3/05.jpg",
+      "media/2026-12-09-nano-banana-3/06.jpg",
+      "media/2026-12-09-nano-banana-3/07.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 765,
+    "sent_at": "2026-12-09T05:33:47+00:00",
+    "status": "sent"
+  },
+  "2026-12-09-prompt-dire-no": {
+    "album": [
+      766,
+      767,
+      768,
+      769,
+      770,
+      771
+    ],
+    "created": "2026-12-09T06:40:00+01:00",
+    "hash": "df8cf57eebebd8018e36621294207f9a31895683161dcbfeb9f017a6f8c9f3a5",
+    "images": [
+      "media/2026-12-09-prompt-dire-no/01.jpg",
+      "media/2026-12-09-prompt-dire-no/02.jpg",
+      "media/2026-12-09-prompt-dire-no/03.jpg",
+      "media/2026-12-09-prompt-dire-no/04.jpg",
+      "media/2026-12-09-prompt-dire-no/05.jpg",
+      "media/2026-12-09-prompt-dire-no/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 772,
+    "sent_at": "2026-12-09T05:33:48+00:00",
+    "status": "sent"
+  },
+  "2026-12-09-prompt-lettore-distratto": {
+    "album": [
+      773,
+      774,
+      775,
+      776,
+      777,
+      778
+    ],
+    "created": "2026-12-09T06:40:00+01:00",
+    "hash": "d0b2f6b617c9da63c777efd500e6c988276337eca4ebfed21ce156bd07d78509",
+    "images": [
+      "media/2026-12-09-prompt-lettore-distratto/01.jpg",
+      "media/2026-12-09-prompt-lettore-distratto/02.jpg",
+      "media/2026-12-09-prompt-lettore-distratto/03.jpg",
+      "media/2026-12-09-prompt-lettore-distratto/04.jpg",
+      "media/2026-12-09-prompt-lettore-distratto/05.jpg",
+      "media/2026-12-09-prompt-lettore-distratto/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 779,
+    "sent_at": "2026-12-09T05:33:50+00:00",
+    "status": "sent"
   }
 }
