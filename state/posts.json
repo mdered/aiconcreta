@@ -1452,7 +1452,10 @@
       "media/2026-11-27-google-foto-ricordi-feste/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18144308425620140",
     "msg_id": 432,
+    "permalink": "https://www.instagram.com/p/DgvIrJZCUoe/",
+    "published_at": "2026-12-09T17:39:42+00:00",
     "reel": {
       "msg_id": 453,
       "status": "scheduled",
@@ -1460,7 +1463,7 @@
       "when": "2026-12-09T21:00:00+01:00"
     },
     "sent_at": "2026-11-27T05:33:46+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-09T18:30:00+01:00"
   },
   "2026-11-27-newyork-vieta-giocattoli-ai": {
@@ -1527,8 +1530,11 @@
     "permalink": "https://www.instagram.com/p/DgufRP_DnM9/",
     "published_at": "2026-12-09T11:37:55+00:00",
     "reel": {
+      "media_id": "18026953079949761",
       "msg_id": 452,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DgvIaUKOsgV/",
+      "published_at": "2026-12-09T17:38:00+00:00",
+      "status": "published",
       "video": "media/2026-11-27-tool-gemini-canvas/reel.mp4",
       "when": "2026-12-09T13:00:00+01:00"
     },
