@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-09-nano-banana-3",
+  "kind": "news",
+  "created": "2026-12-09T06:40:00+01:00",
+  "story_key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "name": "Google (Search)",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google ti fa *modificare un'immagine a strati*",
+      "sub": "Arriva Nano Banana 3, nel Gemini e in Google Search.",
+      "image_prompt": "A stack of translucent concrete slabs separated in the air, one lit by a lime light, each holding a different object."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è",
+      "body": "Nano Banana 3 è il nuovo modello di Google per creare e modificare immagini. Google lo chiama il suo modello di immagini più preciso finora."
+    },
+    {
+      "type": "list",
+      "title": "Cosa puoi fare",
+      "items": [
+        "Separare un'immagine in strati: sfondo, oggetti, testo",
+        "Modificare un solo oggetto senza toccare il resto",
+        "Cambiare il colore con un codice esadecimale",
+        "Creare sfondi trasparenti per sticker e icone"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Dove lo trovi",
+      "body": "Nell'app Gemini, in Google Search e in Gemini Notebook. In Search serve essere loggati e avere almeno 18 anni. Google parla di arrivo globale, da oggi."
+    },
+    {
+      "type": "point",
+      "title": "Come capire che è AI",
+      "body": "Ogni immagine creata o modificata con Nano Banana 3 ha una filigrana invisibile SynthID e le Content Credentials C2PA. Puoi controllarle nell'app Gemini e in Google Search."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Provalo su una foto tua: cambia un solo oggetto e guarda cosa resta uguale",
+        "Ti serve un logo o un'icona senza sfondo? Chiedi lo sfondo trasparente",
+        "Se pubblichi un'immagine fatta con l'AI, dillo"
+      ]
+    }
+  ],
+  "caption": "Google ti fa modificare un'immagine a strati.\n\nNano Banana 3 separa sfondo, oggetti e testo. Puoi cambiare un solo oggetto o creare sfondi trasparenti.\n\nLo trovi nell'app Gemini e in Google Search (in Search serve essere loggati, 18+).\n\nIn concreto: provalo su una tua foto e cambia un solo dettaglio.\n\nLo useresti per il lavoro o per divertirti?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#gemini",
+    "#google",
+    "#immagini",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "Google ti fa modificare un'immagine a strati, con il nuovo Nano Banana 3.",
+    "È un modello per creare e modificare immagini, più preciso dei precedenti.",
+    "Separa sfondo, oggetti e testo. Puoi cambiare un solo oggetto, o avere uno sfondo trasparente.",
+    "Lo trovi nell'app Gemini e in Google Search. In Search serve essere loggati, con almeno 18 anni.",
+    "Ogni immagine ha una filigrana invisibile che ne segnala l'origine.",
+    "In concreto: provalo su una tua foto e cambia un solo dettaglio."
+  ]
+}

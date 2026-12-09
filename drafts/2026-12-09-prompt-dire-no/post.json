@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-09-prompt-dire-no",
+  "kind": "prompt",
+  "created": "2026-12-09T06:40:00+01:00",
+  "story_key": "evergreen:prompt-dire-no",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Dire di no a una richiesta, *senza rovinare il rapporto*",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A matte concrete door slightly open, a thin line of lime light coming through the gap."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Un collega o un cliente ti chiede qualcosa che non puoi fare. Rispondi subito di sì e poi ti pesa. Oppure scrivi un no troppo secco."
+    },
+    {
+      "type": "prompt",
+      "title": "Scrivi la situazione, poi questo:",
+      "prompt": "Devo dire di no a questa richiesta: [descrivi la richiesta e chi te la fa]. Il motivo è: [motivo vero]. Scrivi una risposta breve, in italiano, con un tono cortese e diretto. Non chiedere scusa più di una volta. Se ha senso, proponi un'alternativa realistica. Dammi due versioni: una formale e una più amichevole."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Il motivo vero rende il no credibile",
+        "\"Non scusarti troppo\" evita risposte deboli",
+        "Due versioni ti fanno scegliere il tono giusto"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Usalo prima di rispondere a caldo",
+        "Scrivi solo un'alternativa che puoi mantenere davvero",
+        "Rileggi e adatta il testo alla persona"
+      ]
+    }
+  ],
+  "caption": "Un no scritto bene vale più di un sì che ti pesa.\n\nCopia il prompt dalla slide 3: descrivi la richiesta e il motivo, e ricevi due versioni di risposta, una formale e una amichevole.\n\nIn concreto: proponi solo un'alternativa che puoi mantenere.\n\nTi riesce facile dire di no al lavoro?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#lavoro",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Devi dire di no a una richiesta, senza rovinare il rapporto? Fatti aiutare dall'AI.",
+    "Un sì detto per fretta poi pesa. Un no troppo secco può far male.",
+    "Descrivi la richiesta e il motivo vero. Chiedi due versioni: formale e amichevole.",
+    "Funziona perché il motivo rende il no credibile, e puoi scegliere il tono.",
+    "In concreto: proponi solo un'alternativa che puoi mantenere."
+  ]
+}

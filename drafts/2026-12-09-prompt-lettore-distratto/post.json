@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-09-prompt-lettore-distratto",
+  "kind": "prompt",
+  "created": "2026-12-09T06:40:00+01:00",
+  "story_key": "evergreen:prompt-lettore-distratto",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Fai leggere il tuo testo a *un lettore distratto*",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A single sheet of paper on a concrete slab, one line highlighted in glowing lime, the rest faded."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Rileggi la tua mail e ti sembra chiara. Ma chi la riceve ha dieci cose da fare e la legge in fretta. Spesso salta proprio il punto importante."
+    },
+    {
+      "type": "prompt",
+      "title": "Incolla il testo, poi questo:",
+      "prompt": "Leggi il testo qui sopra come una persona di fretta che lo scorre in 20 secondi. Dimmi: 1. Cosa ha capito che deve fare. 2. Quale frase ha probabilmente saltato. 3. Cosa è poco chiaro. Poi riscrivi il testo mettendo la richiesta nella prima riga. Non cambiare i fatti, le cifre e le date."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Ti fa vedere il testo da fuori",
+        "La richiesta nella prima riga è quella che si legge",
+        "\"Non cambiare i fatti\" evita modifiche indesiderate"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Usalo per mail a clienti, capi, colleghi",
+        "Confronta le cifre e le date con l'originale",
+        "Se la prima riga non dice cosa vuoi, riscrivila tu"
+      ]
+    }
+  ],
+  "caption": "La tua mail è chiara? Per te sì.\n\nCopia il prompt dalla slide 3: l'AI legge il testo come una persona di fretta e ti dice cosa ha capito e cosa ha saltato.\n\nIn concreto: controlla cifre e date con l'originale.\n\nQuanto tempo dedichi a rileggere una mail importante?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#lavoro",
+    "#produttività"
+  ],
+  "voiceover": [
+    "La tua mail è chiara? Per te sì. Ma chi la riceve?",
+    "Chi legge ha poco tempo, e salta proprio il punto importante.",
+    "Incolla il testo e chiedi all'AI di leggerlo come una persona di fretta. Poi chiedi di mettere la richiesta nella prima riga.",
+    "Funziona perché vedi il testo da fuori.",
+    "In concreto: controlla cifre e date con l'originale."
+  ]
+}
