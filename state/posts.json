@@ -1566,7 +1566,10 @@
       "media/2026-11-28-openai-correzione-limiti/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18082982999721809",
     "msg_id": 460,
+    "permalink": "https://www.instagram.com/p/DgxEEr0l45Q/",
+    "published_at": "2026-12-10T11:37:59+00:00",
     "reel": {
       "msg_id": 476,
       "status": "scheduled",
@@ -1574,7 +1577,7 @@
       "when": "2026-12-10T13:00:00+01:00"
     },
     "sent_at": "2026-11-28T05:34:44+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-10T12:30:00+01:00"
   },
   "2026-11-28-prompt-obiezioni": {
