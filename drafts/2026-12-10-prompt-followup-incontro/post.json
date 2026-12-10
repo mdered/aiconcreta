@@ -1,0 +1,57 @@
+{
+  "id": "2026-12-10-prompt-followup-incontro",
+  "kind": "prompt",
+  "created": "2026-12-10T06:42:00+01:00",
+  "story_key": "evergreen:prompt-followup-incontro",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Dopo un incontro, il *messaggio di follow-up* in un minuto",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A single paper airplane made of grey concrete resting on a dark pedestal, a thin lime light along its edge."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Dopo una call o un incontro serve un messaggio che riassuma cosa vi siete detti. Si rimanda, e intanto il contatto si raffredda."
+    },
+    {
+      "type": "prompt",
+      "title": "Incolla i tuoi appunti, poi questo:",
+      "prompt": "Scrivi un messaggio di follow-up in italiano, tono cordiale e professionale, max 120 parole. Includi: un ringraziamento, 2-3 punti su cosa abbiamo deciso, chi fa cosa e entro quando, e una frase finale con il prossimo passo. Usa solo ciò che c'è negli appunti: se manca una data, scrivi [DATA DA CONFERMARE]."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Fissi lunghezza e tono, quindi niente testo da rifare",
+        "Chiedi chi fa cosa e quando: è ciò che conta",
+        "I segnaposto evitano date inventate"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Usalo entro un'ora dall'incontro, finché ricordi tutto",
+        "Sostituisci i segnaposto e rileggi nomi e date prima di inviare"
+      ]
+    }
+  ],
+  "caption": "Dopo ogni incontro, il follow-up scritto in un minuto.\n\nIncolla i tuoi appunti, poi il prompt della slide 3: ottieni un messaggio breve con decisioni, compiti e scadenze. Se manca una data, l'AI lascia un segnaposto invece di inventarla.\n\nIn concreto: usalo entro un'ora dall'incontro e rileggi nomi e date.\n\nTu i follow-up li scrivi subito o li rimandi?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#produttività",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "Dopo un incontro, il messaggio di follow-up si scrive in un minuto.",
+    "Gli appunti restano sparsi, e intanto il contatto si raffredda.",
+    "Incolla gli appunti e chiedi all'AI un messaggio breve con decisioni, compiti e scadenze.",
+    "Funziona perché fissi tono e lunghezza, e le date mancanti restano segnaposto.",
+    "In concreto: usalo entro un'ora e rileggi nomi e date prima di inviare."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-10-claude-explore-artifact",
+  "kind": "news",
+  "created": "2026-12-10T06:41:00+01:00",
+  "story_key": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Claude ti fa trovare i *lavori dei colleghi*",
+      "sub": "Arriva la pagina Explore. Ma non in Europa.",
+      "image_prompt": "A wall of identical concrete shelves in a dark room, one small object glowing lime on a single shelf."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è Explore",
+      "body": "Una pagina in beta su claude.ai/explore dove trovi gli artifact, cioè documenti, dashboard e piccole app creati con Claude dai tuoi colleghi. Così nessuno rifà da zero ciò che esiste già."
+    },
+    {
+      "type": "point",
+      "title": "Chi decide cosa si vede",
+      "body": "Vedi solo ciò che hai già il permesso di vedere. Chi pubblica un artifact deve spuntare \"Show on Explore\". Gli amministratori possono mettere in evidenza i più utili."
+    },
+    {
+      "type": "list",
+      "title": "Limiti da sapere",
+      "items": [
+        "Solo piani Team ed Enterprise",
+        "Nei Team è attivo di default, in Enterprise lo accende l'owner",
+        "Beta su web e desktop, non nell'app mobile",
+        "Non disponibile in UE e Regno Unito"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "In Italia, per ora, non puoi usarlo: è fuori dall'UE",
+        "Se lavori con Claude in team, condividi i lavori che si ripetono",
+        "C'è anche una pagina pubblica di esempi da cui prendere spunto"
+      ]
+    }
+  ],
+  "caption": "Claude ora ti fa trovare i lavori dei colleghi. In Europa, però, no.\n\nAnthropic ha lanciato in beta la pagina Explore: raccoglie gli artifact (documenti, dashboard, piccole app) creati dal tuo team. Solo piani Team ed Enterprise, su web e desktop. Non è disponibile in UE e Regno Unito.\n\nIn concreto: oggi in Italia non puoi usarlo, ma l'idea vale ovunque: condividi ciò che funziona.\n\nNel tuo team qualcuno rifà ogni volta le stesse cose?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#claude",
+    "#anthropic",
+    "#lavoro",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Claude ti fa trovare i lavori dei colleghi. Ma non in Europa.",
+    "Si chiama Explore: raccoglie documenti, dashboard e piccole app creati dal tuo team con Claude.",
+    "Vedi solo ciò che hai già il permesso di vedere. Chi pubblica deve scegliere di mostrarlo.",
+    "È in beta, solo per i piani Team ed Enterprise. Non è disponibile in Unione Europea e Regno Unito.",
+    "In concreto: in Italia per ora non puoi usarlo, ma condividere ciò che funziona fa risparmiare tempo."
+  ]
+}

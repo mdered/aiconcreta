@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-10-gemini-agent-minis-lavoro",
+  "kind": "news",
+  "created": "2026-12-10T06:40:00+01:00",
+  "story_key": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+    },
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/gemini-agent-arriva-nelle-aziende-minis-dati-e-controlli/"
+    },
+    {
+      "name": "9to5Google",
+      "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google ti dà dei *colleghi AI* con una mail",
+      "sub": "Gemini agent e i \"minis\" arrivano in Workspace.",
+      "image_prompt": "A small row of smooth rounded concrete figurines sitting at a long carbon-grey desk, one of them lit by a single lime glow."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è il Gemini agent",
+      "body": "Un assistente che esegue compiti dentro Google Workspace e in app collegate come Slack, invece di limitarsi a rispondere in chat. Google ha iniziato il rilascio globale graduale il 9 dicembre."
+    },
+    {
+      "type": "point",
+      "title": "E i \"minis\"?",
+      "body": "Sono assistenti specializzati, ognuno con il suo compito. I minis di squadra hanno un'identità aziendale e un indirizzo email: puoi scrivere loro come a un collega."
+    },
+    {
+      "type": "list",
+      "title": "Chi lo riceve, e come",
+      "items": [
+        "Prima i nuovi clienti Workspace self-service",
+        "Per chi ha già Workspace: nelle prossime settimane",
+        "Alcune funzioni, come i minis, sono in anteprima",
+        "Le azioni delicate richiedono l'approvazione di una persona"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Usi Workspace al lavoro? Chiedi a chi lo gestisce se l'agent è attivo",
+        "Parti da un compito ripetitivo, non da tutto",
+        "Controlla sempre quello che l'agent fa o scrive"
+      ]
+    }
+  ],
+  "caption": "Google ti dà dei colleghi AI, con tanto di indirizzo email.\n\nIl 9 dicembre Google ha iniziato il rilascio globale graduale del Gemini agent per il lavoro: esegue compiti in Workspace e in app come Slack. Arrivano anche i \"minis\", assistenti specializzati. Quelli di squadra hanno un'identità aziendale e una mail.\n\nPrima i nuovi clienti Workspace self-service, poi gli altri nelle prossime settimane. Alcune funzioni sono in anteprima.\n\nIn concreto: se usi Workspace, chiedi a chi lo amministra se è già attivo.\n\nDelegheresti un compito ripetitivo a un assistente così?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#gemini",
+    "#google",
+    "#workspace",
+    "#lavoro",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Google ti dà dei colleghi AI, con tanto di indirizzo email.",
+    "Il Gemini agent esegue compiti dentro Workspace e in app come Slack. Il rilascio globale è graduale, dal nove dicembre.",
+    "I minis sono assistenti specializzati. Quelli di squadra hanno una mail aziendale, come un collega.",
+    "Arrivano prima ai nuovi clienti Workspace, poi agli altri nelle prossime settimane. Alcune funzioni sono in anteprima.",
+    "In concreto: se usi Workspace, chiedi a chi lo gestisce se l'agent è già attivo."
+  ]
+}
