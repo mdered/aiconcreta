@@ -1457,8 +1457,11 @@
     "permalink": "https://www.instagram.com/p/DgvIrJZCUoe/",
     "published_at": "2026-12-09T17:39:42+00:00",
     "reel": {
+      "media_id": "18108900098379094",
       "msg_id": 453,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/Dgwai2BqpNP/",
+      "published_at": "2026-12-10T05:35:25+00:00",
+      "status": "published",
       "video": "media/2026-11-27-google-foto-ricordi-feste/reel.mp4",
       "when": "2026-12-09T21:00:00+01:00"
     },
@@ -2642,6 +2645,78 @@
     "kind": "prompt",
     "msg_id": 779,
     "sent_at": "2026-12-09T05:33:50+00:00",
+    "status": "sent"
+  },
+  "2026-12-10-claude-explore-artifact": {
+    "album": [
+      783,
+      784,
+      785,
+      786,
+      787,
+      788
+    ],
+    "created": "2026-12-10T06:41:00+01:00",
+    "hash": "57efadc7b560d5d5db70ae1e68ac979eccfa2c32a26fe51d57c21d85b3e396bf",
+    "images": [
+      "media/2026-12-10-claude-explore-artifact/01.jpg",
+      "media/2026-12-10-claude-explore-artifact/02.jpg",
+      "media/2026-12-10-claude-explore-artifact/03.jpg",
+      "media/2026-12-10-claude-explore-artifact/04.jpg",
+      "media/2026-12-10-claude-explore-artifact/05.jpg",
+      "media/2026-12-10-claude-explore-artifact/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 789,
+    "sent_at": "2026-12-10T05:34:38+00:00",
+    "status": "sent"
+  },
+  "2026-12-10-gemini-agent-minis-lavoro": {
+    "album": [
+      790,
+      791,
+      792,
+      793,
+      794,
+      795
+    ],
+    "created": "2026-12-10T06:40:00+01:00",
+    "hash": "0bfd3fe123f4acdab9cad640a874f4cc586adef84e0738a3c6ad1c4e9d1e3742",
+    "images": [
+      "media/2026-12-10-gemini-agent-minis-lavoro/01.jpg",
+      "media/2026-12-10-gemini-agent-minis-lavoro/02.jpg",
+      "media/2026-12-10-gemini-agent-minis-lavoro/03.jpg",
+      "media/2026-12-10-gemini-agent-minis-lavoro/04.jpg",
+      "media/2026-12-10-gemini-agent-minis-lavoro/05.jpg",
+      "media/2026-12-10-gemini-agent-minis-lavoro/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 796,
+    "sent_at": "2026-12-10T05:34:40+00:00",
+    "status": "sent"
+  },
+  "2026-12-10-prompt-followup-incontro": {
+    "album": [
+      797,
+      798,
+      799,
+      800,
+      801,
+      802
+    ],
+    "created": "2026-12-10T06:42:00+01:00",
+    "hash": "5d6d98a13d8063b18bf8b370f9e9adc4c7c1580abef22ba55db5cf8ab54ba9f6",
+    "images": [
+      "media/2026-12-10-prompt-followup-incontro/01.jpg",
+      "media/2026-12-10-prompt-followup-incontro/02.jpg",
+      "media/2026-12-10-prompt-followup-incontro/03.jpg",
+      "media/2026-12-10-prompt-followup-incontro/04.jpg",
+      "media/2026-12-10-prompt-followup-incontro/05.jpg",
+      "media/2026-12-10-prompt-followup-incontro/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 803,
+    "sent_at": "2026-12-10T05:34:42+00:00",
     "status": "sent"
   }
 }
