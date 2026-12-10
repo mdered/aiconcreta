@@ -1571,8 +1571,11 @@
     "permalink": "https://www.instagram.com/p/DgxEEr0l45Q/",
     "published_at": "2026-12-10T11:37:59+00:00",
     "reel": {
+      "media_id": "18171250876468979",
       "msg_id": 476,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DgxtGZ5JNuH/",
+      "published_at": "2026-12-10T17:36:50+00:00",
+      "status": "published",
       "video": "media/2026-11-28-openai-correzione-limiti/reel.mp4",
       "when": "2026-12-10T13:00:00+01:00"
     },
@@ -1601,7 +1604,10 @@
       "media/2026-11-28-prompt-obiezioni/06.jpg"
     ],
     "kind": "prompt",
+    "media_id": "17981998968140475",
     "msg_id": 467,
+    "permalink": "https://www.instagram.com/p/DgxtWJ5DsSB/",
+    "published_at": "2026-12-10T17:38:38+00:00",
     "reel": {
       "msg_id": 477,
       "status": "scheduled",
@@ -1609,7 +1615,7 @@
       "when": "2026-12-10T21:00:00+01:00"
     },
     "sent_at": "2026-11-28T05:34:45+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-10T18:30:00+01:00"
   },
   "2026-11-28-ray-ban-meta-olanda": {
