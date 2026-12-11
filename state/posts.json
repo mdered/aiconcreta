@@ -1609,8 +1609,11 @@
     "permalink": "https://www.instagram.com/p/DgxtWJ5DsSB/",
     "published_at": "2026-12-10T17:38:38+00:00",
     "reel": {
+      "media_id": "18104950655071835",
       "msg_id": 477,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DgyhPUtBupR/",
+      "published_at": "2026-12-11T01:12:27+00:00",
+      "status": "published",
       "video": "media/2026-11-28-prompt-obiezioni/reel.mp4",
       "when": "2026-12-10T21:00:00+01:00"
     },
@@ -2606,7 +2609,7 @@
     "kind": "news",
     "msg_id": 765,
     "sent_at": "2026-12-09T05:33:47+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-09-prompt-dire-no": {
     "album": [
@@ -2630,7 +2633,7 @@
     "kind": "prompt",
     "msg_id": 772,
     "sent_at": "2026-12-09T05:33:48+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-09-prompt-lettore-distratto": {
     "album": [
@@ -2654,7 +2657,7 @@
     "kind": "prompt",
     "msg_id": 779,
     "sent_at": "2026-12-09T05:33:50+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-10-claude-explore-artifact": {
     "album": [
