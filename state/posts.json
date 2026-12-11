@@ -1642,7 +1642,10 @@
       "media/2026-11-28-ray-ban-meta-olanda/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18127855088284966",
     "msg_id": 474,
+    "permalink": "https://www.instagram.com/p/Dgzo5Ncm_Az/",
+    "published_at": "2026-12-11T11:38:12+00:00",
     "reel": {
       "msg_id": 478,
       "status": "scheduled",
@@ -1650,7 +1653,7 @@
       "when": "2026-12-11T13:00:00+01:00"
     },
     "sent_at": "2026-11-28T05:34:46+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-11T12:30:00+01:00"
   },
   "2026-11-29-italia-data-center": {
