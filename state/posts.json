@@ -1682,7 +1682,10 @@
       "media/2026-11-29-italia-data-center/07.jpg"
     ],
     "kind": "italia",
+    "media_id": "18028222097933530",
     "msg_id": 488,
+    "permalink": "https://www.instagram.com/p/Dg0SFd9j708/",
+    "published_at": "2026-12-11T17:38:10+00:00",
     "reel": {
       "msg_id": 505,
       "status": "scheduled",
@@ -1690,7 +1693,7 @@
       "when": "2026-12-11T21:00:00+01:00"
     },
     "sent_at": "2026-11-29T05:34:00+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-11T18:30:00+01:00"
   },
   "2026-11-29-prompt-imparare-argomento": {
