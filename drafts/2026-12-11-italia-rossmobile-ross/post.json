@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-11-italia-rossmobile-ross",
+  "kind": "italia",
+  "created": "2026-12-11T06:41:00+01:00",
+  "story_key": "https://assodigitale.it/fastweb-lancia-rossmobile-con-150-giga-e-un-assistente-ai-incluso/",
+  "sources": [
+    {
+      "name": "Assodigitale",
+      "url": "https://assodigitale.it/fastweb-lancia-rossmobile-con-150-giga-e-un-assistente-ai-incluso/"
+    },
+    {
+      "name": "La Mia Finanza",
+      "url": "https://www.lamiafinanza.it/2026/12/rossmobile-unisce-150-giga-e-un-assistente-ai-nella-stessa-app/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Fastweb lancia *rossmobile*: 150 Giga e un agente AI",
+      "sub": "9,95 euro per dodici rinnovi, tutto da app.",
+      "image_prompt": "A concrete SIM card slab with a small lime circuit pattern glowing on it, resting on a dark pedestal."
+    },
+    {
+      "type": "list",
+      "title": "Cosa include",
+      "items": [
+        "150 GB di dati e 200 SMS",
+        "Minuti illimitati",
+        "Token per usare l'assistente, quantità non indicata",
+        "9,95 euro per dodici rinnovi"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Cosa fa l'assistente",
+      "body": "È \"agentico\": può agire per te, non solo rispondere. Gestire email e agenda, fare ricerche, preparare documenti. Sulla linea risponde su fatture e roaming e può fare la ricarica."
+    },
+    {
+      "type": "list",
+      "title": "Come si attiva",
+      "items": [
+        "eSIM, dallo smartphone: niente SIM fisica",
+        "Identità con SPID o carta d'identità elettronica",
+        "App su Apple e Google store, venduta con il marchio ho.Mobile"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Cosa non è chiaro",
+      "body": "Il prezzo dopo i dodici rinnovi e quanti token sono inclusi non risultano. Che l'assistente sia in Italia (modelli e infrastruttura) lo dice l'operatore. L'assistente è di Next Mind Lab, società controllata da Fastweb."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Prima di attivarla, leggi le condizioni su rossmobile.it",
+        "Chiedi quanti token hai e quanto costa dopo un anno",
+        "Ti serve un telefono compatibile con eSIM"
+      ]
+    }
+  ],
+  "caption": "Fastweb + Vodafone lancia rossmobile: una linea mobile con un agente AI incluso.\n\n150 GB, 200 SMS, minuti illimitati e token per l'assistente: 9,95 euro per dodici rinnovi. Si attiva con eSIM, SPID o CIE. L'assistente gestisce email, agenda, ricerche e documenti.\n\nPrezzo dopo i dodici rinnovi e numero di token: non indicati.\n\nIn concreto: leggi le condizioni su rossmobile.it prima di attivarla.\n\nUn agente AI nella tua SIM: lo useresti?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#fastweb",
+    "#agentiai",
+    "#tecnologia",
+    "#italia"
+  ],
+  "voiceover": [
+    "Fastweb lancia rossmobile, una linea mobile con un agente AI incluso.",
+    "Costa nove euro e novantacinque per dodici rinnovi, con centocinquanta giga e minuti illimitati.",
+    "L'assistente può gestire email e agenda, fare ricerche e preparare documenti.",
+    "Si attiva con eSIM, SPID o carta d'identità elettronica.",
+    "Il prezzo dopo dodici rinnovi e i token inclusi non sono indicati.",
+    "In concreto: leggi le condizioni su rossmobile.it prima di attivarla."
+  ]
+}

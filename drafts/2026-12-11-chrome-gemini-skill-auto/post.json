@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-11-chrome-gemini-skill-auto",
+  "kind": "news",
+  "created": "2026-12-11T06:40:00+01:00",
+  "story_key": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Gemini in Chrome *usa da solo* le tue istruzioni salvate",
+      "sub": "Le \"skill\" si applicano senza richiamarle ogni volta.",
+      "image_prompt": "A single brass key hanging on a concrete wall hook, a thin lime light glowing along its teeth."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è una skill",
+      "body": "È un insieme di istruzioni salvate, che Gemini in Chrome riusa. Ora può applicarle in automatico, quando secondo lui servono alla pagina e al compito che hai davanti."
+    },
+    {
+      "type": "list",
+      "title": "Le 3 novità",
+      "items": [
+        "Uso automatico delle skill salvate",
+        "Crei una skill chattando con Gemini, che fa domande per capire cosa vuoi",
+        "Alleghi file di riferimento, così non serve un prompt lungo"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Esempi di Google",
+      "items": [
+        "Controllare bozze e specifiche con la checklist del team",
+        "Trasformare le schede aperte in un riassunto con il tuo modello",
+        "Una skill con i tuoi testi, perché le mail suonino come te"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Controllo e limiti",
+      "body": "L'uso automatico si attiva o disattiva skill per skill. Puoi sempre lanciarle a mano con / o con il +. Gemini chiede conferma prima di azioni sensibili, come inviare una mail. Funziona su Chrome per computer."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Apri Gemini in Chrome e chiedigli di creare una skill",
+        "Oppure vai nel menu ⋮, Estensioni e skill, Gestisci skill",
+        "Parti da una sola skill, per un compito che ripeti spesso"
+      ]
+    }
+  ],
+  "caption": "Gemini in Chrome ora può usare da solo le tue skill salvate.\n\nUna skill è un insieme di istruzioni riutilizzabili. Puoi crearla chattando con Gemini e allegare file di riferimento. Se la ritiene utile per la pagina e il compito, Gemini la applica.\n\nUso automatico attivabile skill per skill. Disponibile su Chrome per computer. Chiede conferma prima di azioni sensibili.\n\nIn concreto: crea una skill per un compito che ripeti ogni settimana.\n\nPer quale compito la useresti?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#gemini",
+    "#chrome",
+    "#google",
+    "#produttività",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "Gemini in Chrome ora può usare da solo le istruzioni che hai salvato.",
+    "Si chiamano skill: istruzioni riutilizzabili. Gemini le applica quando servono alla pagina che stai guardando.",
+    "Le crei chattando con Gemini, e puoi allegare file di riferimento.",
+    "Google fa esempi come controllare bozze con la checklist del team.",
+    "Puoi spegnere l'uso automatico skill per skill. Funziona su Chrome per computer.",
+    "In concreto: crea una skill per un compito che ripeti ogni settimana."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-11-prompt-piano-studio",
+  "kind": "prompt",
+  "created": "2026-12-11T06:42:00+01:00",
+  "story_key": "evergreen:prompt-piano-studio",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Un esame tra poche settimane? *Fatti il piano di studio*",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A concrete staircase of seven steps on a dark floor, the top step lit by a thin lime light."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Hai un esame, una certificazione o un corso, e tanto da studiare. Senza un piano, si rimanda e si studia a caso."
+    },
+    {
+      "type": "prompt",
+      "title": "Scrivi i dati tra [ ], poi incolla:",
+      "prompt": "Fammi un piano di studio per [ESAME/ARGOMENTO]. Ho [N] settimane, posso studiare [ORE] ore a settimana. Argomenti da coprire: [LISTA]. Dividi per settimana, indica per ogni giorno cosa fare e metti un ripasso a metà percorso. Se il tempo non basta, dimmi cosa tagliare. Non inventare argomenti che non ho elencato."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Dai tempo e ore reali, così il piano è fattibile",
+        "Chiedi un ripasso a metà percorso",
+        "\"Cosa tagliare\" ti fa decidere le priorità subito"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Copia il piano nel calendario, giorno per giorno",
+        "Dopo una settimana, torna in chat e chiedi di aggiornarlo",
+        "Controlla che i temi siano quelli del tuo programma"
+      ]
+    }
+  ],
+  "caption": "Un esame vicino e nessun piano?\n\nCopia il prompt dalla slide 3, inserisci tempo, ore e argomenti: ottieni un piano settimana per settimana, con ripasso. Se il tempo non basta, l'AI ti dice cosa tagliare.\n\nIn concreto: copia il piano nel calendario e aggiornalo dopo una settimana.\n\nTu come ti organizzi prima di un esame?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#studio",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Hai un esame vicino? L'AI ti prepara il piano di studio in un minuto.",
+    "Senza un piano, si rimanda e si studia a caso.",
+    "Dille quante settimane hai, quante ore al giorno puoi studiare e quali argomenti coprire.",
+    "Funziona perché il piano tiene conto del tempo vero, con un ripasso a metà percorso.",
+    "In concreto: copia il piano nel calendario e aggiornalo dopo una settimana."
+  ]
+}
