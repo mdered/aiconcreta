@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-12-gpt-63-astra",
+  "kind": "news",
+  "created": "2026-12-12T06:40:00+01:00",
+  "story_key": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "sources": [
+    {"name": "9to5Mac", "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"},
+    {"name": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"}
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "GPT-6.3 Astra *capisce audio e video*",
+      "sub": "Il nuovo modello di OpenAI arriva in ChatGPT.",
+      "image_prompt": "A concrete sound wave and a film strip carved into one dark slab, lit by a single thin lime light."
+    },
+    {
+      "type": "point",
+      "title": "Cosa cambia",
+      "body": "Il modello, cioè il \"cervello\" dietro ChatGPT, ora percepisce direttamente movimento e suoni. OpenAI lo chiama \"il nostro nuovo modello di punta per il lavoro più difficile\"."
+    },
+    {
+      "type": "list",
+      "title": "Le novità",
+      "items": [
+        "Audio e video in ingresso, senza passare prima da una trascrizione",
+        "Modalità persistente: lavora a una richiesta per ore, a volte oltre un giorno",
+        "Più bravo con codice e design, secondo OpenAI",
+        "Usi 3 volte più ampi per Plus, Pro e Business rispetto a GPT-6.2 Astra"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Chi lo riceve",
+      "body": "Da ieri, 11 dicembre, il lancio è graduale in ChatGPT e Codex per gli utenti Plus, Pro, Business, Enterprise ed Edu. La modalità persistente è in Codex e nell'API per sviluppatori."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se hai un piano a pagamento, cerca Astra nel selettore dei modelli",
+        "Prova a dargli un audio o un video da riassumere",
+        "I risultati dei test sono dichiarati da OpenAI: valuta tu sui tuoi compiti"
+      ]
+    }
+  ],
+  "caption": "GPT-6.3 Astra, il nuovo modello di OpenAI, capisce audio e video direttamente.\n\nDa ieri è in arrivo in ChatGPT e Codex per Plus, Pro, Business, Enterprise ed Edu. Plus, Pro e Business hanno 3 volte più utilizzo rispetto a GPT-6.2 Astra. C'è anche una modalità persistente: lavora a un compito per ore.\n\nIn concreto: con un piano a pagamento, prova a fargli riassumere un audio o un video.\n\nCosa gli faresti analizzare per primo?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#openai", "#tecnologia", "#produttività"],
+  "voiceover": [
+    "ChatGPT ha un nuovo modello, GPT-6.3 Astra, che capisce audio e video direttamente.",
+    "È il nuovo modello di punta di OpenAI, pensato per il lavoro più difficile.",
+    "Può lavorare a una richiesta per ore, a volte anche più di un giorno.",
+    "Il lancio è graduale, per chi ha un piano Plus, Pro, Business, Enterprise o Edu.",
+    "In concreto: se hai un piano a pagamento, prova a dargli un audio da riassumere."
+  ]
+}

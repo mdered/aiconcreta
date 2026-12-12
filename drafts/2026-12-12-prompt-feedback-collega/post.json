@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-12-prompt-feedback-collega",
+  "kind": "prompt",
+  "created": "2026-12-12T06:42:00+01:00",
+  "story_key": "evergreen:prompt-feedback-collega",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Un feedback scomodo? *Dillo senza litigare*",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "Two concrete blocks joined by a thin lime bridge across a small gap, on a dark floor."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Devi dire a un collega che qualcosa non va. Rimandi, o lo dici male e l'altro si chiude."
+    },
+    {
+      "type": "prompt",
+      "title": "Scrivi i dati tra [ ], poi incolla:",
+      "prompt": "Devo dare un feedback a un collega. Situazione: [COSA È SUCCESSO, FATTI]. Effetto sul lavoro: [CONSEGUENZA]. Cosa vorrei che cambiasse: [RICHIESTA]. Scrivi un messaggio breve, rispettoso e diretto: prima i fatti, poi l'effetto, poi la richiesta. Niente giudizi sulla persona. Non aggiungere dettagli che non ti ho dato."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Fatti, effetto, richiesta: una struttura chiara",
+        "\"Niente giudizi\" toglie il tono accusatorio",
+        "Hai un testo da cui partire, non il foglio bianco"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Scrivi solo fatti che puoi dimostrare",
+        "Riscrivi il messaggio con le tue parole",
+        "Meglio dirlo a voce: usa il testo come traccia"
+      ]
+    }
+  ],
+  "caption": "Un feedback scomodo da dare a un collega?\n\nCopia il prompt dalla slide 3, inserisci fatti, effetto e richiesta: ottieni un messaggio breve, rispettoso e diretto.\n\nIn concreto: usa solo fatti dimostrabili e riscrivi il testo con le tue parole.\n\nTu come dai un feedback difficile?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#prompt", "#lavoro", "#smartworking"],
+  "voiceover": [
+    "Devi dare un feedback scomodo a un collega? L'AI ti aiuta a dirlo bene.",
+    "Il rischio è rimandare, o dirlo male e far chiudere l'altro.",
+    "Dille i fatti, l'effetto sul lavoro e cosa vorresti che cambiasse.",
+    "Ti scrive un messaggio breve e rispettoso, senza giudizi sulla persona.",
+    "In concreto: usa solo fatti che puoi dimostrare e riscrivilo con le tue parole."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-12-italia-60-milioni-pmi",
+  "kind": "italia",
+  "created": "2026-12-12T06:41:00+01:00",
+  "story_key": "https://www.ai4business.it/intelligenza-artificiale/manovra-2027-la-proposta-60-mln-per-ai-e-cybersecurity-nelle-pmi/",
+  "sources": [
+    {"name": "AI4Business", "url": "https://www.ai4business.it/intelligenza-artificiale/manovra-2027-la-proposta-60-mln-per-ai-e-cybersecurity-nelle-pmi/"},
+    {"name": "Innovation Post", "url": "https://www.innovationpost.it/attualita/incentivi/legge-di-bilancio-gli-emendamenti-del-mimit-60-milioni-per-ai-e-cybersecurity-e-50-per-il-credito-dimposta-per-il-design/"}
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "60 milioni alle PMI per *AI e cybersecurity*",
+      "sub": "È una proposta: serve il via libera del Parlamento.",
+      "image_prompt": "A small concrete shop-front model with a lime-lit padlock above its door, on a dark pedestal."
+    },
+    {
+      "type": "point",
+      "title": "Cosa è successo",
+      "body": "Il Governo ha presentato un emendamento alla legge di bilancio 2027, preparato dal Ministero delle Imprese e del Made in Italy. Prevede 60 milioni di euro per il 2027."
+    },
+    {
+      "type": "list",
+      "title": "I punti fermi",
+      "items": [
+        "Contributi a fondo perduto: non vanno restituiti",
+        "Per micro, piccole e medie imprese",
+        "Per comprare sistemi di AI e di cybersecurity",
+        "Fa parte di un pacchetto Mimit da 115 milioni per il 2027"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Cosa non c'è ancora",
+      "body": "Mancano percentuale coperta, tetto per impresa, spese ammesse e date per fare domanda. L'emendamento deve essere approvato e il testo può cambiare."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se hai una PMI, non serve fare nulla oggi: non c'è nessun bando aperto",
+        "Segui il passaggio in Parlamento e il decreto attuativo",
+        "Il voucher Cloud & Cybersecurity è un'altra misura, già attiva"
+      ]
+    }
+  ],
+  "caption": "Il Governo propone 60 milioni di euro per le PMI che comprano sistemi di AI e cybersecurity.\n\nÈ un emendamento alla legge di bilancio 2027: contributi a fondo perduto, per il 2027. Non ci sono ancora spese ammesse, tetti o date per la domanda, e serve l'approvazione del Parlamento.\n\nIn concreto: se hai una PMI, non c'è nessun bando aperto. Segui l'iter.\n\nUseresti un contributo così nella tua azienda?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#pmi", "#cybersecurity", "#manovra", "#italia"],
+  "voiceover": [
+    "Il Governo propone sessanta milioni di euro per le PMI che comprano AI e cybersecurity.",
+    "È un emendamento alla legge di bilancio per il 2027, preparato dal Ministero delle Imprese.",
+    "Sono contributi a fondo perduto, quindi non vanno restituiti.",
+    "Mancano ancora spese ammesse, tetti e date. Il Parlamento deve approvarlo.",
+    "In concreto: per ora non c'è nessun bando aperto."
+  ]
+}
