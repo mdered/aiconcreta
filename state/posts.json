@@ -1720,7 +1720,10 @@
       "media/2026-11-29-prompt-imparare-argomento/06.jpg"
     ],
     "kind": "prompt",
+    "media_id": "18130137688935139",
     "msg_id": 495,
+    "permalink": "https://www.instagram.com/p/Dg2NqKPDOIy/",
+    "published_at": "2026-12-12T11:37:56+00:00",
     "reel": {
       "msg_id": 506,
       "status": "scheduled",
@@ -1728,7 +1731,7 @@
       "when": "2026-12-12T13:00:00+01:00"
     },
     "sent_at": "2026-11-29T05:34:02+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-12T12:30:00+01:00"
   },
   "2026-11-29-prompt-sollecito": {
