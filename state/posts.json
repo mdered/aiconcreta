@@ -1687,8 +1687,11 @@
     "permalink": "https://www.instagram.com/p/Dg0SFd9j708/",
     "published_at": "2026-12-11T17:38:10+00:00",
     "reel": {
+      "media_id": "18106869641368505",
       "msg_id": 505,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/Dg1kCjhKTnA/",
+      "published_at": "2026-12-12T05:34:36+00:00",
+      "status": "published",
       "video": "media/2026-11-29-italia-data-center/reel.mp4",
       "when": "2026-12-11T21:00:00+01:00"
     },
@@ -2690,7 +2693,7 @@
     "kind": "news",
     "msg_id": 789,
     "sent_at": "2026-12-10T05:34:38+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-10-gemini-agent-minis-lavoro": {
     "album": [
@@ -2714,7 +2717,7 @@
     "kind": "news",
     "msg_id": 796,
     "sent_at": "2026-12-10T05:34:40+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-10-prompt-followup-incontro": {
     "album": [
@@ -2738,7 +2741,7 @@
     "kind": "prompt",
     "msg_id": 803,
     "sent_at": "2026-12-10T05:34:42+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-11-chrome-gemini-skill-auto": {
     "album": [
@@ -2814,6 +2817,78 @@
     "kind": "prompt",
     "msg_id": 831,
     "sent_at": "2026-12-11T05:33:39+00:00",
+    "status": "sent"
+  },
+  "2026-12-12-gpt-63-astra": {
+    "album": [
+      835,
+      836,
+      837,
+      838,
+      839,
+      840
+    ],
+    "created": "2026-12-12T06:40:00+01:00",
+    "hash": "0b10f7704c56343921c85e5a585941d3c762f15de5e1d7409a41aa882c1917fb",
+    "images": [
+      "media/2026-12-12-gpt-63-astra/01.jpg",
+      "media/2026-12-12-gpt-63-astra/02.jpg",
+      "media/2026-12-12-gpt-63-astra/03.jpg",
+      "media/2026-12-12-gpt-63-astra/04.jpg",
+      "media/2026-12-12-gpt-63-astra/05.jpg",
+      "media/2026-12-12-gpt-63-astra/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 841,
+    "sent_at": "2026-12-12T05:33:45+00:00",
+    "status": "sent"
+  },
+  "2026-12-12-italia-60-milioni-pmi": {
+    "album": [
+      842,
+      843,
+      844,
+      845,
+      846,
+      847
+    ],
+    "created": "2026-12-12T06:41:00+01:00",
+    "hash": "cc501c56750461471019b0e114aa99ea50aa3b9171e21fb14bf6930d15292cd1",
+    "images": [
+      "media/2026-12-12-italia-60-milioni-pmi/01.jpg",
+      "media/2026-12-12-italia-60-milioni-pmi/02.jpg",
+      "media/2026-12-12-italia-60-milioni-pmi/03.jpg",
+      "media/2026-12-12-italia-60-milioni-pmi/04.jpg",
+      "media/2026-12-12-italia-60-milioni-pmi/05.jpg",
+      "media/2026-12-12-italia-60-milioni-pmi/06.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 848,
+    "sent_at": "2026-12-12T05:33:48+00:00",
+    "status": "sent"
+  },
+  "2026-12-12-prompt-feedback-collega": {
+    "album": [
+      849,
+      850,
+      851,
+      852,
+      853,
+      854
+    ],
+    "created": "2026-12-12T06:42:00+01:00",
+    "hash": "fb2eeb434ff935652d2b284528cb5e6d81282f7a314cfeee0f114241f3275a16",
+    "images": [
+      "media/2026-12-12-prompt-feedback-collega/01.jpg",
+      "media/2026-12-12-prompt-feedback-collega/02.jpg",
+      "media/2026-12-12-prompt-feedback-collega/03.jpg",
+      "media/2026-12-12-prompt-feedback-collega/04.jpg",
+      "media/2026-12-12-prompt-feedback-collega/05.jpg",
+      "media/2026-12-12-prompt-feedback-collega/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 855,
+    "sent_at": "2026-12-12T05:33:50+00:00",
     "status": "sent"
   }
 }
