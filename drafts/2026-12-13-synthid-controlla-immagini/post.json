@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-13-synthid-controlla-immagini",
+  "kind": "tool",
+  "created": "2026-12-13T06:40:00+01:00",
+  "story_key": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+      "name": "i10X",
+      "url": "https://i10x.ai/news/synthid-detector-c2pa-content-credentials-verify-ai-api-what-it-proves"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Quella foto è fatta con l'AI? *Ora puoi controllare*",
+      "sub": "SynthID Detector di Google legge anche le Content Credentials.",
+      "image_prompt": "A magnifying glass over a dark concrete slab, with a single lime light revealing a faint hidden pattern."
+    },
+    {
+      "type": "point",
+      "title": "Cosa fa",
+      "body": "Carichi un'immagine, un video o un audio su synthid.com. Lo strumento cerca la filigrana SynthID e le Content Credentials (C2PA), cioè dati firmati su chi ha creato il file."
+    },
+    {
+      "type": "point",
+      "title": "Chi mette la filigrana",
+      "body": "SynthID è la filigrana invisibile di Google. La usano anche OpenAI, NVIDIA, Kakao, Apple e HeyGen, nuovo partner."
+    },
+    {
+      "type": "list",
+      "title": "I limiti",
+      "items": [
+        "Re-encoding e screenshot possono cancellare le credenziali",
+        "Nessun risultato non prova che l'ha fatto una persona",
+        "Un file di un altro strumento può non avere la filigrana"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se un'immagine ti insospettisce, caricala su synthid.com",
+        "Un risultato positivo è un indizio forte, uno negativo non chiude la questione"
+      ]
+    }
+  ],
+  "caption": "Controllare se un file è fatto con l'AI, ora si può provare.\n\nIl 10 dicembre Google ha aggiornato SynthID Detector: oltre alla filigrana, legge le Content Credentials C2PA in immagini, video e audio. Si usa da synthid.com.\n\nLimiti: screenshot e ricodifiche possono cancellare le credenziali. Se non trova nulla, non vuol dire che l'abbia fatto una persona.\n\nIn concreto: usalo come indizio, non come verdetto.\n\nTi è mai capitato di non sapere se una foto fosse vera?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#google",
+    "#sicurezza",
+    "#tecnologia",
+    "#fakenews"
+  ],
+  "voiceover": [
+    "Quella foto è fatta con l'AI? Google ora ti aiuta a controllare.",
+    "Su synthid.com carichi un'immagine, un video o un audio.",
+    "Lo strumento cerca la filigrana di Google e dei suoi partner, come OpenAI e Apple.",
+    "Legge anche le credenziali C2PA, ma uno screenshot può cancellarle.",
+    "In concreto: usalo come indizio. Un risultato negativo non prova che l'abbia fatto una persona."
+  ]
+}

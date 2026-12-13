@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-13-openai-energia-acqua",
+  "kind": "news",
+  "created": "2026-12-13T06:40:00+01:00",
+  "story_key": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    },
+    {
+      "name": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/openai-publishes-per-query-chatgpt-and-codex-energy-and-wate-24687bf9"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Una domanda a ChatGPT consuma *0,33 Wh*",
+      "sub": "OpenAI ha pubblicato i numeri su energia e acqua.",
+      "image_prompt": "A single lime-lit light bulb and a drop of water resting on a dark concrete slab."
+    },
+    {
+      "type": "point",
+      "title": "Il dato",
+      "body": "Per una richiesta mediana a ChatGPT o Codex, a luglio 2026, OpenAI indica 0,33 wattora di elettricità. Come una TV accesa per circa 15 secondi."
+    },
+    {
+      "type": "list",
+      "title": "Altri numeri, sempre mediani",
+      "items": [
+        "Acqua nel data center: 0,002 ml, un seme di sesamo",
+        "Acqua per produrre l'elettricità: 0,91 ml, solo siti USA",
+        "Emissioni: 0,15 g di CO₂ equivalente, solo siti USA"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Cosa è escluso",
+      "body": "I dati coprono poco più di un quarto della capacità di OpenAI. Non includono addestramento dei modelli, API, costruzione dei data center e produzione dei chip."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Una domanda singola pesa poco: 51 richieste valgono un minuto di microonde",
+        "Il quadro completo resta aperto: mancano i totali dell'azienda"
+      ]
+    }
+  ],
+  "caption": "Una richiesta a ChatGPT consuma 0,33 Wh. Lo dice OpenAI.\n\nÈ il valore mediano di luglio 2026: circa una TV accesa per 15 secondi. L'acqua usata nel data center è 0,002 ml. Per OpenAI, 51 richieste equivalgono a un minuto di microonde.\n\nAttenzione: i dati coprono poco più di un quarto della capacità e non includono addestramento, API, costruzione dei data center e chip.\n\nIn concreto: una domanda pesa poco, il conto vero sta nei totali. Quelli non ci sono ancora.\n\nTi cambia qualcosa sapere questi numeri?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#openai",
+    "#tecnologia",
+    "#ambiente"
+  ],
+  "voiceover": [
+    "Una domanda a ChatGPT consuma 0,33 wattora di elettricità. Lo dice OpenAI.",
+    "È il valore mediano di luglio 2026, come una TV accesa per quindici secondi.",
+    "L'acqua usata nel data center è 0,002 millilitri, un seme di sesamo.",
+    "I dati coprono poco più di un quarto della capacità e non includono addestramento e chip.",
+    "In concreto: una domanda pesa poco, ma i totali dell'azienda non ci sono ancora."
+  ]
+}

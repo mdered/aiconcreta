@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-13-italia-gemini-app-store",
+  "kind": "italia",
+  "created": "2026-12-13T06:40:00+01:00",
+  "story_key": "https://www.macitynet.it/le-app-iphone-e-ipad-piu-scaricate-del-2026-in-italia-gemini-batte-chatgpt-su-iphone-e-ipad/",
+  "sources": [
+    {
+      "name": "Macitynet",
+      "url": "https://www.macitynet.it/le-app-iphone-e-ipad-piu-scaricate-del-2026-in-italia-gemini-batte-chatgpt-su-iphone-e-ipad/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "In Italia Gemini *batte ChatGPT* sull'iPhone",
+      "sub": "Le app gratuite più scaricate del 2026.",
+      "image_prompt": "Two concrete podium blocks on a dark floor, the tallest lit by a single lime light, the other left in shadow."
+    },
+    {
+      "type": "list",
+      "title": "Top 3 app gratuite iPhone, Italia 2026",
+      "items": [
+        "1. Google Gemini",
+        "2. CieID, l'app per entrare nei servizi pubblici",
+        "3. ChatGPT"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "E su iPad",
+      "body": "Gemini è prima anche su iPad. ChatGPT è ottava. Su iPhone, Meta AI è settima."
+    },
+    {
+      "type": "point",
+      "title": "Attenzione",
+      "body": "La classifica conta i download dell'anno, non quante persone usano l'app ogni giorno o chi paga un abbonamento."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se usi solo ChatGPT, prova Gemini sullo stesso compito",
+        "Confronta le risposte: la scelta migliore dipende da cosa devi fare"
+      ]
+    }
+  ],
+  "caption": "In Italia, per le app gratuite più scaricate su iPhone nel 2026, Gemini è davanti a ChatGPT.\n\nSecondo le classifiche annuali di Apple riportate da Macitynet: 1° Gemini, 2° CieID, 3° ChatGPT. Meta AI è settima. Su iPad Gemini è prima, ChatGPT ottava.\n\nÈ una classifica di download, non di uso.\n\nIn concreto: prova Gemini e ChatGPT sullo stesso compito e confronta.\n\nTu quale usi più spesso?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#gemini",
+    "#chatgpt",
+    "#iphone",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "In Italia, su iPhone, Gemini ha battuto ChatGPT tra le app gratuite più scaricate del 2026.",
+    "Gemini è prima, CieID seconda, ChatGPT terza.",
+    "Su iPad Gemini è prima e ChatGPT ottava.",
+    "Sono download, non uso quotidiano o abbonamenti.",
+    "In concreto: prova entrambe sullo stesso compito e scegli quella che ti serve."
+  ]
+}
