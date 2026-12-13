@@ -1763,8 +1763,11 @@
     "permalink": "https://www.instagram.com/p/Dg22-9YGDad/",
     "published_at": "2026-12-12T17:39:04+00:00",
     "reel": {
+      "media_id": "17957338434324063",
       "msg_id": 507,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/Dg3kV5zObNQ/",
+      "published_at": "2026-12-13T00:15:44+00:00",
+      "status": "published",
       "video": "media/2026-11-29-prompt-sollecito/reel.mp4",
       "when": "2026-12-12T21:00:00+01:00"
     },
@@ -2776,7 +2779,7 @@
     "kind": "news",
     "msg_id": 816,
     "sent_at": "2026-12-11T05:33:35+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-11-italia-rossmobile-ross": {
     "album": [
@@ -2802,7 +2805,7 @@
     "kind": "italia",
     "msg_id": 824,
     "sent_at": "2026-12-11T05:33:37+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-11-prompt-piano-studio": {
     "album": [
@@ -2826,7 +2829,7 @@
     "kind": "prompt",
     "msg_id": 831,
     "sent_at": "2026-12-11T05:33:39+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-12-gpt-63-astra": {
     "album": [
