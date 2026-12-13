@@ -2902,5 +2902,77 @@
     "msg_id": 855,
     "sent_at": "2026-12-12T05:33:50+00:00",
     "status": "sent"
+  },
+  "2026-12-13-italia-gemini-app-store": {
+    "album": [
+      861,
+      862,
+      863,
+      864,
+      865,
+      866
+    ],
+    "created": "2026-12-13T06:40:00+01:00",
+    "hash": "e0e223ffde163ba218a954e8bfb29d3566c569310be95866ca15569b876ebe05",
+    "images": [
+      "media/2026-12-13-italia-gemini-app-store/01.jpg",
+      "media/2026-12-13-italia-gemini-app-store/02.jpg",
+      "media/2026-12-13-italia-gemini-app-store/03.jpg",
+      "media/2026-12-13-italia-gemini-app-store/04.jpg",
+      "media/2026-12-13-italia-gemini-app-store/05.jpg",
+      "media/2026-12-13-italia-gemini-app-store/06.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 867,
+    "sent_at": "2026-12-13T05:34:18+00:00",
+    "status": "sent"
+  },
+  "2026-12-13-openai-energia-acqua": {
+    "album": [
+      868,
+      869,
+      870,
+      871,
+      872,
+      873
+    ],
+    "created": "2026-12-13T06:40:00+01:00",
+    "hash": "3194eda1a68e18a783c37e4d9094e6fc6d537dcda1b21cdc78de6e052a6c9379",
+    "images": [
+      "media/2026-12-13-openai-energia-acqua/01.jpg",
+      "media/2026-12-13-openai-energia-acqua/02.jpg",
+      "media/2026-12-13-openai-energia-acqua/03.jpg",
+      "media/2026-12-13-openai-energia-acqua/04.jpg",
+      "media/2026-12-13-openai-energia-acqua/05.jpg",
+      "media/2026-12-13-openai-energia-acqua/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 874,
+    "sent_at": "2026-12-13T05:34:20+00:00",
+    "status": "sent"
+  },
+  "2026-12-13-synthid-controlla-immagini": {
+    "album": [
+      875,
+      876,
+      877,
+      878,
+      879,
+      880
+    ],
+    "created": "2026-12-13T06:40:00+01:00",
+    "hash": "d4fc4bd3eb5b68dc26c6a26813ef3d0e7d3c513ce19c905dd86b696474234f80",
+    "images": [
+      "media/2026-12-13-synthid-controlla-immagini/01.jpg",
+      "media/2026-12-13-synthid-controlla-immagini/02.jpg",
+      "media/2026-12-13-synthid-controlla-immagini/03.jpg",
+      "media/2026-12-13-synthid-controlla-immagini/04.jpg",
+      "media/2026-12-13-synthid-controlla-immagini/05.jpg",
+      "media/2026-12-13-synthid-controlla-immagini/06.jpg"
+    ],
+    "kind": "tool",
+    "msg_id": 881,
+    "sent_at": "2026-12-13T05:34:21+00:00",
+    "status": "sent"
   }
 }
