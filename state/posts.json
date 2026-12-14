@@ -1842,7 +1842,7 @@
       "attempts": 2,
       "error": "POST 17841466726060736/media: An unexpected error has occurred. Please retry your request later.",
       "msg_id": 531,
-      "status": "scheduled",
+      "status": "missed",
       "video": "media/2026-11-30-gpt-personalizzati-ritiro/reel.mp4",
       "when": "2026-12-13T21:00:00+01:00"
     },
@@ -1871,7 +1871,10 @@
       "media/2026-11-30-prompt-regalo-budget/06.jpg"
     ],
     "kind": "prompt",
+    "media_id": "17916934083575718",
     "msg_id": 529,
+    "permalink": "https://www.instagram.com/p/Dg7XQMKDsQ7/",
+    "published_at": "2026-12-14T11:38:00+00:00",
     "reel": {
       "msg_id": 532,
       "status": "scheduled",
@@ -1879,7 +1882,7 @@
       "when": "2026-12-14T13:00:00+01:00"
     },
     "sent_at": "2026-11-30T05:35:06+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-14T12:30:00+01:00"
   },
   "2026-12-01-amazon-quick-office": {
