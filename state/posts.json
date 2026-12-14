@@ -1914,8 +1914,11 @@
     "permalink": "https://www.instagram.com/p/Dg8AjeXjgXV/",
     "published_at": "2026-12-14T17:38:58+00:00",
     "reel": {
+      "media_id": "17962288191290825",
       "msg_id": 557,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/Dg8bjQpvvdz/",
+      "published_at": "2026-12-14T21:35:04+00:00",
+      "status": "published",
       "video": "media/2026-12-01-amazon-quick-office/reel.mp4",
       "when": "2026-12-14T21:00:00+01:00"
     },
@@ -2945,7 +2948,7 @@
     "kind": "italia",
     "msg_id": 867,
     "sent_at": "2026-12-13T05:34:18+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-13-openai-energia-acqua": {
     "album": [
@@ -2969,7 +2972,7 @@
     "kind": "news",
     "msg_id": 874,
     "sent_at": "2026-12-13T05:34:20+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-13-synthid-controlla-immagini": {
     "album": [
@@ -2993,7 +2996,7 @@
     "kind": "tool",
     "msg_id": 881,
     "sent_at": "2026-12-13T05:34:21+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-14-gemini-plugin": {
     "album": [
