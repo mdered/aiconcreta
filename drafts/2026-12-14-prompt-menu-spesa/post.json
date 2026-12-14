@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-14-prompt-menu-spesa",
+  "kind": "prompt",
+  "created": "2026-12-14T06:30:00+01:00",
+  "story_key": "evergreen:prompt-menu-spesa",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Cosa cucino? *Menu e spesa* in un minuto",
+      "sub": "Un prompt per la settimana, partendo da ciò che hai.",
+      "image_prompt": "An open empty fridge on a dark concrete floor, a single lime light inside it."
+    },
+    {
+      "type": "point",
+      "title": "Perché funziona",
+      "body": "Gli dai vincoli veri: cosa hai in casa, il tempo, il budget. Così il menu è fattibile e la lista della spesa corta."
+    },
+    {
+      "type": "prompt",
+      "title": "Copia e incolla",
+      "prompt": "Fammi un menu per cena da lunedì a venerdì per [numero] persone. Ho già: [elenca]. Non mangiamo: [esclusioni]. Massimo 30 minuti a sera, budget [cifra] euro. Poi fai la lista della spesa, divisa per reparto, solo con ciò che manca.",
+      "note": "Compila le parti tra parentesi quadre."
+    },
+    {
+      "type": "point",
+      "title": "Dopo la prima risposta",
+      "body": "Chiedi di cambiare un piatto che non ti convince, o di riusare gli avanzi il giorno dopo. Puoi anche chiedere le dosi per più persone."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Controlla le quantità e le allergie: l'AI può sbagliare",
+        "Salva il prompt: lo riusi ogni domenica sera"
+      ]
+    }
+  ],
+  "caption": "Domenica sera: cosa mangiamo questa settimana?\n\nDai al chatbot quello che hai in casa, il tempo che hai e il budget. Ti risponde con un menu per cinque sere e una lista della spesa con solo ciò che manca.\n\nIn concreto: controlla sempre quantità e allergie, l'AI può sbagliare.\n\nChi decide il menu a casa tua?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#prompt",
+    "#chatgpt",
+    "#gemini",
+    "#quotidiano",
+    "#tempo"
+  ],
+  "voiceover": [
+    "Cosa cucino questa settimana? Fatti fare menu e spesa in un minuto.",
+    "Dai al chatbot quello che hai in casa, il tempo e il budget.",
+    "Ti risponde con un menu per cinque sere.",
+    "Poi ti scrive la lista della spesa, solo con ciò che manca.",
+    "In concreto: controlla quantità e allergie. L'AI può sbagliare."
+  ]
+}

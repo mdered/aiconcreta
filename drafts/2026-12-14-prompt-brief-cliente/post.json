@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-14-prompt-brief-cliente",
+  "kind": "prompt",
+  "created": "2026-12-14T06:30:00+01:00",
+  "story_key": "evergreen:prompt-brief-cliente",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Un cliente vago? *Le domande giuste* prima di partire",
+      "sub": "Un prompt per chiarire un lavoro prima di iniziarlo.",
+      "image_prompt": "A single lime-lit question mark carved into a concrete slab on a dark table."
+    },
+    {
+      "type": "point",
+      "title": "Perché funziona",
+      "body": "I lavori vanno storti quando manca un dettaglio chiave. Chiedere prima costa due minuti. Rifare tutto costa ore."
+    },
+    {
+      "type": "prompt",
+      "title": "Copia e incolla",
+      "prompt": "Un cliente mi ha scritto questo: [incolla il messaggio]. Il lavoro è: [descrivi]. Dimmi cosa non è chiaro. Poi scrivi 5 domande brevi da fargli, in ordine di importanza, con un tono cordiale. Non inventare dettagli.",
+      "note": "Sostituisci le parti tra parentesi quadre."
+    },
+    {
+      "type": "point",
+      "title": "Poi cosa fai",
+      "body": "Manda le domande per mail o messaggio. Quando arrivano le risposte, incollale nella stessa chat e chiedi un riepilogo del lavoro da confermare."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Usalo con ogni richiesta che ti lascia dubbi",
+        "Controlla le domande: tieni solo quelle che servono davvero"
+      ]
+    }
+  ],
+  "caption": "Il cliente scrive: 'Mi serve una cosa semplice'. Ecco come capire cosa vuole davvero.\n\nIncolla il suo messaggio in un chatbot con un prompt chiaro: ti dice cosa manca e ti scrive 5 domande da fargli, in ordine di importanza.\n\nDue minuti prima, ore risparmiate dopo.\n\nIn concreto: tieni solo le domande che servono davvero.\n\nQual è il messaggio più vago che hai mai ricevuto?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#prompt",
+    "#chatgpt",
+    "#lavoro",
+    "#freelance",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Il cliente è vago? Fatti scrivere le domande giuste prima di iniziare.",
+    "Un lavoro va storto quando manca un dettaglio chiave.",
+    "Incolla il suo messaggio nel chatbot e chiedi cosa non è chiaro.",
+    "Ti scrive cinque domande brevi, in ordine di importanza.",
+    "In concreto: manda le domande e tieni solo quelle che servono."
+  ]
+}

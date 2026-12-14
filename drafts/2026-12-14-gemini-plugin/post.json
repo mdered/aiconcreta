@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-14-gemini-plugin",
+  "kind": "news",
+  "created": "2026-12-14T06:30:00+01:00",
+  "story_key": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+  "sources": [
+    {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+    },
+    {
+      "name": "Android Authority",
+      "url": "https://www.androidauthority.com/gemini-connected-apps-december-rollout-3745334/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Gemini ha i *plugin*: basta una @ in chat",
+      "sub": "Tre pacchetti pronti: produttività, viaggi e business.",
+      "image_prompt": "Three matte concrete blocks plugged together on a dark surface, one glowing lime seam between them."
+    },
+    {
+      "type": "point",
+      "title": "Cosa sono",
+      "body": "Un plugin raggruppa app collegate e istruzioni già pronte su un tema. Lo attivi tu, poi lo chiami in chat scrivendo @ e il nome."
+    },
+    {
+      "type": "list",
+      "title": "I tre di partenza",
+      "items": [
+        "Produttività: riassunto mattutino di riunioni, compiti e mail perse",
+        "Viaggi: voli, hotel, itinerari, prezzi e controllo dei visti",
+        "Business: confronto prezzi e recensioni, bozze di post"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Chi li ha, e i limiti",
+      "body": "Per account Google personali e Workspace, solo dai 18 anni. Non partono da soli e per ora non si modificano. Google non ha pubblicato un prezzo."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Apri Customize, scheda Discover, e premi Aggiungi",
+        "Prova con @ e il nome del plugin, e consenti solo le app che ti servono"
+      ]
+    }
+  ],
+  "caption": "Gemini ora ha i plugin: li chiami in chat con una @.\n\nIl 10 dicembre Google ha lanciato tre pacchetti di app e istruzioni pronte: produttività, viaggi (anche controllo dei visti) e business.\n\nVanno attivati da te e valgono dai 18 anni. Non si modificano, per ora. Un prezzo non è stato pubblicato.\n\nIn concreto: apri Customize, scheda Discover, e aggiungi quello che ti serve.\n\nQuale proveresti per primo, produttività o viaggi?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#gemini",
+    "#google",
+    "#produttività",
+    "#viaggi",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "Gemini ora ha i plugin: li chiami in chat scrivendo una chiocciola.",
+    "Un plugin è un pacchetto di app collegate e istruzioni pronte su un tema.",
+    "Ce ne sono tre: produttività, viaggi e business.",
+    "Servono un account Google e almeno 18 anni. Non si modificano, per ora.",
+    "In concreto: apri Customize, scheda Discover, e aggiungi quello che ti serve."
+  ]
+}
