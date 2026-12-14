@@ -1839,6 +1839,8 @@
     "permalink": "https://www.instagram.com/p/Dg5brQyjPPl/",
     "published_at": "2026-12-13T17:38:09+00:00",
     "reel": {
+      "attempts": 1,
+      "error": "POST 17841466726060736/media: An unexpected error has occurred. Please retry your request later.",
       "msg_id": 531,
       "status": "scheduled",
       "video": "media/2026-11-30-gpt-personalizzati-ritiro/reel.mp4",
@@ -2862,7 +2864,7 @@
     "kind": "news",
     "msg_id": 841,
     "sent_at": "2026-12-12T05:33:45+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-12-italia-60-milioni-pmi": {
     "album": [
@@ -2886,7 +2888,7 @@
     "kind": "italia",
     "msg_id": 848,
     "sent_at": "2026-12-12T05:33:48+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-12-prompt-feedback-collega": {
     "album": [
@@ -2910,7 +2912,7 @@
     "kind": "prompt",
     "msg_id": 855,
     "sent_at": "2026-12-12T05:33:50+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-13-italia-gemini-app-store": {
     "album": [
