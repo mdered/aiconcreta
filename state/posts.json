@@ -1839,7 +1839,7 @@
     "permalink": "https://www.instagram.com/p/Dg5brQyjPPl/",
     "published_at": "2026-12-13T17:38:09+00:00",
     "reel": {
-      "attempts": 1,
+      "attempts": 2,
       "error": "POST 17841466726060736/media: An unexpected error has occurred. Please retry your request later.",
       "msg_id": 531,
       "status": "scheduled",
@@ -2984,6 +2984,78 @@
     "kind": "tool",
     "msg_id": 881,
     "sent_at": "2026-12-13T05:34:21+00:00",
+    "status": "sent"
+  },
+  "2026-12-14-gemini-plugin": {
+    "album": [
+      885,
+      886,
+      887,
+      888,
+      889,
+      890
+    ],
+    "created": "2026-12-14T06:30:00+01:00",
+    "hash": "efa22dbb2a536cdda09a12a88b9bacb5eaac27e9ba2f5d161db0781c9933c6b9",
+    "images": [
+      "media/2026-12-14-gemini-plugin/01.jpg",
+      "media/2026-12-14-gemini-plugin/02.jpg",
+      "media/2026-12-14-gemini-plugin/03.jpg",
+      "media/2026-12-14-gemini-plugin/04.jpg",
+      "media/2026-12-14-gemini-plugin/05.jpg",
+      "media/2026-12-14-gemini-plugin/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 891,
+    "sent_at": "2026-12-14T05:34:22+00:00",
+    "status": "sent"
+  },
+  "2026-12-14-prompt-brief-cliente": {
+    "album": [
+      892,
+      893,
+      894,
+      895,
+      896,
+      897
+    ],
+    "created": "2026-12-14T06:30:00+01:00",
+    "hash": "a12cf5d0f6b78daf339f2b07265e231b72b38a0464632fa8229d069104383816",
+    "images": [
+      "media/2026-12-14-prompt-brief-cliente/01.jpg",
+      "media/2026-12-14-prompt-brief-cliente/02.jpg",
+      "media/2026-12-14-prompt-brief-cliente/03.jpg",
+      "media/2026-12-14-prompt-brief-cliente/04.jpg",
+      "media/2026-12-14-prompt-brief-cliente/05.jpg",
+      "media/2026-12-14-prompt-brief-cliente/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 898,
+    "sent_at": "2026-12-14T05:34:24+00:00",
+    "status": "sent"
+  },
+  "2026-12-14-prompt-menu-spesa": {
+    "album": [
+      899,
+      900,
+      901,
+      902,
+      903,
+      904
+    ],
+    "created": "2026-12-14T06:30:00+01:00",
+    "hash": "9ab7779e95ad2ab9e89eab56968d09ca494bfc6bd8bc98bd97524c7f877c93a1",
+    "images": [
+      "media/2026-12-14-prompt-menu-spesa/01.jpg",
+      "media/2026-12-14-prompt-menu-spesa/02.jpg",
+      "media/2026-12-14-prompt-menu-spesa/03.jpg",
+      "media/2026-12-14-prompt-menu-spesa/04.jpg",
+      "media/2026-12-14-prompt-menu-spesa/05.jpg",
+      "media/2026-12-14-prompt-menu-spesa/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 905,
+    "sent_at": "2026-12-14T05:34:26+00:00",
     "status": "sent"
   }
 }
