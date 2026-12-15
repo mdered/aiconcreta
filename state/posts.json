@@ -3069,5 +3069,79 @@
     "msg_id": 905,
     "sent_at": "2026-12-14T05:34:26+00:00",
     "status": "sent"
+  },
+  "2026-12-15-chatgpt-skydive-mac": {
+    "album": [
+      910,
+      911,
+      912,
+      913,
+      914,
+      915,
+      916
+    ],
+    "created": "2026-12-15T06:30:00+01:00",
+    "hash": "9dc2146c9c45058a888188fa379cb4505668f586e3806447984805fe6a8214db",
+    "images": [
+      "media/2026-12-15-chatgpt-skydive-mac/01.jpg",
+      "media/2026-12-15-chatgpt-skydive-mac/02.jpg",
+      "media/2026-12-15-chatgpt-skydive-mac/03.jpg",
+      "media/2026-12-15-chatgpt-skydive-mac/04.jpg",
+      "media/2026-12-15-chatgpt-skydive-mac/05.jpg",
+      "media/2026-12-15-chatgpt-skydive-mac/06.jpg",
+      "media/2026-12-15-chatgpt-skydive-mac/07.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 917,
+    "sent_at": "2026-12-15T05:33:30+00:00",
+    "status": "sent"
+  },
+  "2026-12-15-gemini-agente-gratis": {
+    "album": [
+      918,
+      919,
+      920,
+      921,
+      922,
+      923
+    ],
+    "created": "2026-12-15T06:30:00+01:00",
+    "hash": "35cf1272e9b1281de5131852a52b5a7efc8d168addc6300bdb27c0e95f37a54a",
+    "images": [
+      "media/2026-12-15-gemini-agente-gratis/01.jpg",
+      "media/2026-12-15-gemini-agente-gratis/02.jpg",
+      "media/2026-12-15-gemini-agente-gratis/03.jpg",
+      "media/2026-12-15-gemini-agente-gratis/04.jpg",
+      "media/2026-12-15-gemini-agente-gratis/05.jpg",
+      "media/2026-12-15-gemini-agente-gratis/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 924,
+    "sent_at": "2026-12-15T05:33:31+00:00",
+    "status": "sent"
+  },
+  "2026-12-15-prompt-scaletta-presentazione": {
+    "album": [
+      925,
+      926,
+      927,
+      928,
+      929,
+      930
+    ],
+    "created": "2026-12-15T06:30:00+01:00",
+    "hash": "c4a7f89d782e12041f95adcef1bf7bb464a103a476e20eb68596d76c68fcb58a",
+    "images": [
+      "media/2026-12-15-prompt-scaletta-presentazione/01.jpg",
+      "media/2026-12-15-prompt-scaletta-presentazione/02.jpg",
+      "media/2026-12-15-prompt-scaletta-presentazione/03.jpg",
+      "media/2026-12-15-prompt-scaletta-presentazione/04.jpg",
+      "media/2026-12-15-prompt-scaletta-presentazione/05.jpg",
+      "media/2026-12-15-prompt-scaletta-presentazione/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 931,
+    "sent_at": "2026-12-15T05:33:32+00:00",
+    "status": "sent"
   }
 }
