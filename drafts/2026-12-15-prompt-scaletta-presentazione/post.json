@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-15-prompt-scaletta-presentazione",
+  "kind": "prompt",
+  "created": "2026-12-15T06:30:00+01:00",
+  "story_key": "evergreen:prompt-scaletta-presentazione",
+  "sources": [],
+  "slides": [
+    {"type": "cover", "title": "Una presentazione da fare? *La scaletta* in un minuto", "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.", "image_prompt": "Five matte concrete steps rising in a line, the top step lit by a single lime light."},
+    {"type": "point", "title": "Il problema", "body": "Davanti alla slide vuota non sai da dove partire. Il contenuto c'è, manca l'ordine."},
+    {"type": "prompt", "title": "Compila le parentesi, poi incolla:", "prompt": "Devo presentare [argomento] a [pubblico] in [minuti] minuti. Obiettivo: [cosa devono decidere o capire]. Proponi una scaletta di massimo 6 slide: per ognuna un titolo e un'idea in una riga. Chiedimi prima i dati che ti mancano. Non inventare numeri."},
+    {"type": "list", "title": "Perché funziona", "items": ["Pubblico e tempo definiscono il livello di dettaglio", "L'obiettivo guida l'ordine delle slide", "\"Chiedimi prima\" evita risposte generiche"]},
+    {"type": "concreto", "items": ["Parti dalla scaletta, poi scrivi tu i contenuti", "Controlla ogni dato prima di metterlo in una slide"]}
+  ],
+  "caption": "Slide vuota e nessuna idea? Parti dalla scaletta.\n\nCopia il prompt dalla slide 3: indichi argomento, pubblico, minuti e obiettivo, e ottieni massimo 6 slide con titolo e idea. Prima ti fa le domande che servono.\n\nIn concreto: la scaletta è la base, i contenuti e i numeri li metti e controlli tu.\n\nQual è la parte che ti blocca di più, iniziare o finire?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#prompt", "#lavoro", "#produttività"],
+  "voiceover": [
+    "Una presentazione da fare? La scaletta in un minuto.",
+    "Davanti alla slide vuota, il contenuto c'è. Manca l'ordine.",
+    "Scrivi argomento, pubblico, minuti e obiettivo. Chiedi massimo sei slide, e che ti faccia prima le domande.",
+    "Funziona perché pubblico e tempo decidono il livello di dettaglio.",
+    "In concreto: parti dalla scaletta, poi scrivi tu i contenuti."
+  ]
+}

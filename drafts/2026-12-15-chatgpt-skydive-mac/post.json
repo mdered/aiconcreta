@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-15-chatgpt-skydive-mac",
+  "kind": "news",
+  "created": "2026-12-15T06:30:00+01:00",
+  "story_key": "https://openai.com/index/meet-skydive",
+  "sources": [
+    {"name": "OpenAI", "url": "https://openai.com/index/meet-skydive"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"}
+  ],
+  "slides": [
+    {"type": "cover", "title": "ChatGPT usa il tuo Mac *a voce*. In Italia, non ancora", "sub": "Si chiama Skydive. Per ora esclusi Spazio economico europeo, UK e Svizzera.", "image_prompt": "A single lime-lit cursor arrow hovering over a flat concrete slab, as if about to press it."},
+    {"type": "point", "title": "Cos'è Skydive", "body": "Una modalità dell'app ChatGPT per Mac. Vede lo schermo, clicca, scrive e naviga tra le app. Gli dai istruzioni scritte o a voce, e puoi guidarlo mentre lavora."},
+    {"type": "list", "title": "Chi lo ha, per ora", "items": ["Utenti Pro fuori da SEE, Regno Unito e Svizzera", "Business Premium, in tutto il mondo", "Pro nelle zone escluse e Windows: in arrivo, senza data"]},
+    {"type": "point", "title": "Tu hai sempre il controllo", "body": "Muovi il mouse e riprendi il comando. Premi due volte Esc per fermarlo. Prima di inviare un messaggio o cancellare file definitivamente, si ferma qualche secondo."},
+    {"type": "point", "title": "Quanto puoi usarlo", "body": "Usa i limiti già inclusi nel tuo piano. Se li spendessi tutti su Skydive: 5 ore a settimana con Pro 100, 10 con Pro 200, 5 con Business Premium."},
+    {"type": "concreto", "items": ["Se hai un account Pro europeo, per ora non lo vedrai: nessuna data annunciata", "Se lo provi, tieni a portata di mano Esc: due volte e si ferma"]}
+  ],
+  "caption": "ChatGPT ora può usare il tuo Mac a voce. In Italia, per ora, no.\n\nSi chiama Skydive: vede lo schermo, clicca e scrive al posto tuo. Arriva agli utenti Pro fuori da Spazio economico europeo, Regno Unito e Svizzera, e a Business Premium in tutto il mondo. Per gli altri: in arrivo, senza data.\n\nSi usa solo su Mac. Si ferma con Esc premuto due volte, e prima di inviare messaggi o cancellare file per sempre fa una pausa.\n\nIn concreto: se sei in Italia, per ora non lo trovi nel piano Pro. Occhio al tasto Esc se lo provi.\n\nLasceresti a ChatGPT il controllo del tuo computer?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#openai", "#tecnologia", "#produttività", "#mac"],
+  "voiceover": [
+    "ChatGPT può usare il tuo Mac a voce. Ma in Italia, per ora, no.",
+    "Si chiama Skydive. Vede lo schermo, clicca e scrive al posto tuo.",
+    "Arriva agli utenti Pro fuori da Spazio economico europeo, Regno Unito e Svizzera. Business Premium, in tutto il mondo.",
+    "Se muovi il mouse, riprendi il comando. Due volte Esc, e si ferma.",
+    "Usa i limiti del tuo piano. Con Pro cento, cinque ore a settimana.",
+    "In concreto: se sei in Italia, per ora non lo trovi. Nessuna data annunciata."
+  ]
+}

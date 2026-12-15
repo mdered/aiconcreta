@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-15-gemini-agente-gratis",
+  "kind": "news",
+  "created": "2026-12-15T06:30:00+01:00",
+  "story_key": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  "sources": [
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"}
+  ],
+  "slides": [
+    {"type": "cover", "title": "Gemini ha un *agente* che chiama i negozi per te", "sub": "Una chat unica con Gmail, Calendar e Drive. Per ora in 4 paesi.", "image_prompt": "A matte black rotary telephone on a concrete block, a lime light glowing from its handset."},
+    {"type": "point", "title": "Cosa cambia", "body": "Nell'app Gemini c'è una nuova scheda Agent: una sola conversazione che si ricorda i messaggi precedenti e si collega a Gmail, Calendar e Drive."},
+    {"type": "list", "title": "Cosa sa fare", "items": ["Cercare e tenere d'occhio i prodotti, e fare ordini", "Chiamare le attività per chiedere disponibilità e prezzi", "Prenotare appuntamenti e riassumerti il risultato", "Lavorare anche a telefono bloccato, poi avvisarti"]},
+    {"type": "point", "title": "Dove è disponibile", "body": "Per tutti gli utenti di Stati Uniti, Canada, Australia e Corea del Sud, su Android, iOS, web, Mac e Windows. Altri paesi l'anno prossimo, senza elenco. Italia: non ancora annunciata."},
+    {"type": "concreto", "items": ["Per ora non è in Italia: i prossimi paesi non sono stati nominati", "Intanto prova Gemini con Gmail e Calendar per organizzarti meglio"]}
+  ],
+  "caption": "Gemini ora ha un agente che chiama i negozi al posto tuo. Per ora, in 4 paesi.\n\nÈ la nuova scheda Agent nell'app: una sola chat collegata a Gmail, Calendar e Drive. Cerca prodotti, fa ordini, chiama le attività per prezzi e disponibilità, prenota appuntamenti.\n\nArriva negli Stati Uniti, in Canada, in Australia e in Corea del Sud. Altri paesi l'anno prossimo; disponibilità in Italia non ancora annunciata.\n\nIn concreto: per ora non lo trovi in Italia. Aspetta l'annuncio.\n\nChe commissione gli affideresti per prima?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#gemini", "#google", "#produttività", "#tecnologia"],
+  "voiceover": [
+    "Gemini ha un agente che chiama i negozi per te. Ma per ora solo in quattro paesi.",
+    "Una chat unica, collegata a Gmail, Calendar e Drive.",
+    "Cerca prodotti, fa ordini, chiama le attività per chiedere prezzi e disponibilità.",
+    "Arriva negli Stati Uniti, in Canada, in Australia e in Corea del Sud.",
+    "In concreto: disponibilità in Italia non ancora annunciata."
+  ]
+}
