@@ -1947,7 +1947,10 @@
       "media/2026-12-01-google-storico-addestramento/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18003526326015239",
     "msg_id": 549,
+    "permalink": "https://www.instagram.com/p/Dg98C4HDgXF/",
+    "published_at": "2026-12-15T11:38:00+00:00",
     "reel": {
       "msg_id": 558,
       "status": "scheduled",
@@ -1955,7 +1958,7 @@
       "when": "2026-12-15T13:00:00+01:00"
     },
     "sent_at": "2026-12-01T05:33:44+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-15T12:30:00+01:00"
   },
   "2026-12-01-prompt-verbale-riunione": {
