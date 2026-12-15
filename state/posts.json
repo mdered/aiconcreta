@@ -1952,8 +1952,11 @@
     "permalink": "https://www.instagram.com/p/Dg98C4HDgXF/",
     "published_at": "2026-12-15T11:38:00+00:00",
     "reel": {
+      "media_id": "17897827002685490",
       "msg_id": 558,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/Dg-X_xRi2Nk/",
+      "published_at": "2026-12-15T15:42:29+00:00",
+      "status": "published",
       "video": "media/2026-12-01-google-storico-addestramento/reel.mp4",
       "when": "2026-12-15T13:00:00+01:00"
     },
