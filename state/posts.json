@@ -2059,7 +2059,10 @@
       "media/2026-12-02-italia-lavoro-piattaforme/06.jpg"
     ],
     "kind": "italia",
+    "media_id": "18005780525851901",
     "msg_id": 576,
+    "permalink": "https://www.instagram.com/p/DhBKD51F5mN/",
+    "published_at": "2026-12-16T17:38:10+00:00",
     "reel": {
       "msg_id": 585,
       "status": "scheduled",
@@ -2067,7 +2070,7 @@
       "when": "2026-12-16T21:00:00+01:00"
     },
     "sent_at": "2026-12-02T05:35:00+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-16T18:30:00+01:00"
   },
   "2026-12-02-tool-claude-watch": {
@@ -3109,7 +3112,7 @@
     "kind": "news",
     "msg_id": 917,
     "sent_at": "2026-12-15T05:33:30+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-15-gemini-agente-gratis": {
     "album": [
@@ -3133,7 +3136,7 @@
     "kind": "news",
     "msg_id": 924,
     "sent_at": "2026-12-15T05:33:31+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-15-prompt-scaletta-presentazione": {
     "album": [
@@ -3157,7 +3160,7 @@
     "kind": "prompt",
     "msg_id": 931,
     "sent_at": "2026-12-15T05:33:32+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-16-claude-widget-home": {
     "album": [
