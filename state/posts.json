@@ -1990,8 +1990,11 @@
     "permalink": "https://www.instagram.com/p/Dg-lP67CV34/",
     "published_at": "2026-12-15T17:38:00+00:00",
     "reel": {
+      "media_id": "18287951926290352",
       "msg_id": 559,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/Dg_3NkAKra4/",
+      "published_at": "2026-12-16T05:34:31+00:00",
+      "status": "published",
       "video": "media/2026-12-01-prompt-verbale-riunione/reel.mp4",
       "when": "2026-12-15T21:00:00+01:00"
     },
@@ -3151,6 +3154,84 @@
     "kind": "prompt",
     "msg_id": 931,
     "sent_at": "2026-12-15T05:33:32+00:00",
+    "status": "sent"
+  },
+  "2026-12-16-claude-widget-home": {
+    "album": [
+      935,
+      936,
+      937,
+      938,
+      939,
+      940,
+      941
+    ],
+    "created": "2026-12-16T06:30:00+01:00",
+    "hash": "669c0decd0b78e7c87559f5845be96f1662ce882b3d7205f5ff08df086666666",
+    "images": [
+      "media/2026-12-16-claude-widget-home/01.jpg",
+      "media/2026-12-16-claude-widget-home/02.jpg",
+      "media/2026-12-16-claude-widget-home/03.jpg",
+      "media/2026-12-16-claude-widget-home/04.jpg",
+      "media/2026-12-16-claude-widget-home/05.jpg",
+      "media/2026-12-16-claude-widget-home/06.jpg",
+      "media/2026-12-16-claude-widget-home/07.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 942,
+    "sent_at": "2026-12-16T05:33:44+00:00",
+    "status": "sent"
+  },
+  "2026-12-16-lyria-4-musica-google": {
+    "album": [
+      943,
+      944,
+      945,
+      946,
+      947,
+      948,
+      949,
+      950
+    ],
+    "created": "2026-12-16T06:30:00+01:00",
+    "hash": "2cba5d0508e74acbfc58ec3ee7e57ea7c463b29ac19b5d8be7d25ac74255718f",
+    "images": [
+      "media/2026-12-16-lyria-4-musica-google/01.jpg",
+      "media/2026-12-16-lyria-4-musica-google/02.jpg",
+      "media/2026-12-16-lyria-4-musica-google/03.jpg",
+      "media/2026-12-16-lyria-4-musica-google/04.jpg",
+      "media/2026-12-16-lyria-4-musica-google/05.jpg",
+      "media/2026-12-16-lyria-4-musica-google/06.jpg",
+      "media/2026-12-16-lyria-4-musica-google/07.jpg",
+      "media/2026-12-16-lyria-4-musica-google/08.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 951,
+    "sent_at": "2026-12-16T05:33:46+00:00",
+    "status": "sent"
+  },
+  "2026-12-16-prompt-premortem-progetto": {
+    "album": [
+      952,
+      953,
+      954,
+      955,
+      956,
+      957
+    ],
+    "created": "2026-12-16T06:30:00+01:00",
+    "hash": "b73d9309e3ba2a8fb4af469a469c3e16d4d9ba26b8a260bd65008fcd3fb42aa2",
+    "images": [
+      "media/2026-12-16-prompt-premortem-progetto/01.jpg",
+      "media/2026-12-16-prompt-premortem-progetto/02.jpg",
+      "media/2026-12-16-prompt-premortem-progetto/03.jpg",
+      "media/2026-12-16-prompt-premortem-progetto/04.jpg",
+      "media/2026-12-16-prompt-premortem-progetto/05.jpg",
+      "media/2026-12-16-prompt-premortem-progetto/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 958,
+    "sent_at": "2026-12-16T05:33:48+00:00",
     "status": "sent"
   }
 }
