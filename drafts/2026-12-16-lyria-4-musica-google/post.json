@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-16-lyria-4-musica-google",
+  "kind": "news",
+  "created": "2026-12-16T06:30:00+01:00",
+  "story_key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+  "sources": [
+    {
+      "name": "Google DeepMind",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Lyria 4 *pianifica la canzone* prima di crearla",
+      "sub": "Il nuovo modello musicale di Google parte da una scaletta.",
+      "image_prompt": "A matte concrete mixing console with one lime-lit slider pushed up, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa fa",
+      "body": "Prima di generare l'audio, Lyria 4 prepara un piano con sezioni, BPM (il ritmo), strumenti e testo. Le canzoni durano da 45 secondi a cinque minuti."
+    },
+    {
+      "type": "list",
+      "title": "Come guidarla",
+      "items": [
+        "Carica una base, come un beat o una voce",
+        "Oppure una melodia canticchiata",
+        "Oppure una clip di stile di 5-20 secondi"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Modifiche e testi",
+      "body": "Puoi riscrivere una sola sezione o cambiare genere al brano. I testi si traducono anche in italiano."
+    },
+    {
+      "type": "list",
+      "title": "Dove si prova",
+      "items": [
+        "Flow Music: disponibile ora",
+        "Gemini app: anteprima per gli abbonati AI Ultra",
+        "YouTube Shorts (Dream Track): in arrivo graduale"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Marchio e limiti",
+      "body": "Ogni brano ha una filigrana invisibile SynthID, verificabile nella app Gemini. Google non indica prezzi né paesi nel suo annuncio."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se fai musica o video, prova Flow Music",
+        "Se pubblichi un brano creato con l'AI, dichiaralo"
+      ]
+    }
+  ],
+  "caption": "Lyria 4 di Google scrive prima la scaletta della canzone, poi la crea.\n\nOutline con sezioni, BPM, strumenti e testo. Brani da 45 secondi a cinque minuti. Puoi partire da una voce o da una melodia canticchiata.\nOra in Flow Music; su Gemini è un'anteprima per gli abbonati AI Ultra. Ogni brano ha la filigrana SynthID.\n\nIn concreto: se la usi per un video o un progetto, dichiara che la musica è fatta con l'AI.\n\nLa useresti per una colonna sonora o per un jingle?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#gemini",
+    "#musica",
+    "#google",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "Lyria 4 di Google scrive prima la scaletta della canzone, poi la crea.",
+    "Prepara un piano con sezioni, ritmo, strumenti e testo. I brani vanno da quarantacinque secondi a cinque minuti.",
+    "Puoi partire da una base, da una melodia canticchiata o da una clip di stile.",
+    "Puoi riscrivere una sola sezione. I testi si traducono anche in italiano.",
+    "Si prova in Flow Music. Su Gemini è un'anteprima per gli abbonati Ultra.",
+    "Ogni brano ha una filigrana invisibile.",
+    "In concreto: se la usi per un progetto, dichiara che la musica è fatta con l'AI."
+  ]
+}

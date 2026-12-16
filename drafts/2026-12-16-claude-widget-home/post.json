@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-16-claude-widget-home",
+  "kind": "news",
+  "created": "2026-12-16T06:30:00+01:00",
+  "story_key": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Claude ora ti crea *un widget* su misura",
+      "sub": "Lo descrivi in chat, lui lo costruisce per la schermata Home.",
+      "image_prompt": "A small matte black square tile resting on a concrete slab, a single lime light glowing along one edge."
+    },
+    {
+      "type": "point",
+      "title": "Cosa cambia",
+      "body": "Descrivi a Claude il widget che vuoi, e lui lo prepara. Secondo TechCrunch sono \"mini-app\" che girano sul telefono e non vanno approvate da uno store."
+    },
+    {
+      "type": "point",
+      "title": "Come lo aggiungi",
+      "body": "I widget creati compaiono tra quelli disponibili quando aggiungi un widget alla Home. Puoi anche aggiungerlo direttamente dalla chat."
+    },
+    {
+      "type": "list",
+      "title": "Cosa serve",
+      "items": [
+        "Abbonamento Claude Pro, Max o Ultra",
+        "Android 12 o successivo",
+        "iPhone con iOS 26.4 o iPad con iPadOS 26.4"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Con i tuoi dati",
+      "body": "Un widget può usare come fonte un'app o un sito collegati a Claude, oltre a Claude stesso."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se hai un abbonamento, descrivi a Claude un widget che ti serve ogni giorno",
+        "Il piano gratuito non è tra quelli indicati da TechCrunch"
+      ]
+    }
+  ],
+  "caption": "Claude ora crea widget per la tua schermata Home.\n\nLo descrivi in chat e Claude lo costruisce. Poi lo aggiungi alla Home, anche direttamente dalla chat.\nServe un abbonamento Pro, Max o Ultra. Su Android 12 o successivo, su iPhone con iOS 26.4.\n\nIn concreto: pensa a un'informazione che controlli ogni giorno e prova a descriverla.\n\nChe widget ti farebbe risparmiare più tempo?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#claude",
+    "#produttività",
+    "#tecnologia",
+    "#smartphone"
+  ],
+  "voiceover": [
+    "Claude ora crea widget per la tua schermata Home. Basta descriverli.",
+    "Dici a Claude cosa vuoi vedere, e lui prepara una piccola app sul telefono.",
+    "Lo aggiungi alla Home, anche direttamente dalla chat.",
+    "Serve un abbonamento Pro, Max o Ultra. Su Android dodici o successivo, su iPhone iOS ventisei punto quattro.",
+    "Può usare come fonte un'app o un sito collegati a Claude.",
+    "In concreto: pensa a un'informazione che controlli ogni giorno, e prova a descriverla."
+  ]
+}

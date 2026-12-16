@@ -1,0 +1,57 @@
+{
+  "id": "2026-12-16-prompt-premortem-progetto",
+  "kind": "prompt",
+  "created": "2026-12-16T06:30:00+01:00",
+  "story_key": "evergreen:prompt-premortem-progetto",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Un progetto in partenza? Scopri *cosa può andare storto*",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A concrete bridge with one lime-lit crack running through a single pillar, seen from below."
+    },
+    {
+      "type": "point",
+      "title": "L'idea",
+      "body": "Si chiama pre-mortem: immagini che il progetto sia già fallito e ti chiedi perché. Meglio scoprirlo prima di iniziare."
+    },
+    {
+      "type": "prompt",
+      "title": "Compila le parentesi, poi incolla:",
+      "prompt": "Sto per iniziare [progetto] con [persone coinvolte], da finire entro [data]. Immagina che tra tre mesi sia fallito. Elenca le 5 cause più probabili, dalla più alla meno probabile. Per ognuna: un segnale d'allarme e cosa fare adesso per evitarla. Chiedimi prima i dati che ti mancano."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "\"È già fallito\" fa emergere i dubbi che di solito taci",
+        "Il segnale d'allarme ti dice cosa tenere d'occhio",
+        "\"Cosa fare adesso\" trasforma i rischi in azioni"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Scegli le 2 cause più realistiche e scrivi chi se ne occupa",
+        "Rileggi la lista tra due settimane: i rischi cambiano"
+      ]
+    }
+  ],
+  "caption": "Prima di partire con un progetto, immagina che sia già fallito.\n\nCopia il prompt dalla slide 3: indichi progetto, persone e data, e ottieni le 5 cause di fallimento più probabili, con segnale d'allarme e rimedio.\n\nIn concreto: scegli le 2 cause più realistiche e assegna a qualcuno il compito di tenerle d'occhio.\n\nQual è il rischio che sottovaluti di più nei tuoi progetti?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#lavoro",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Un progetto in partenza? Scopri cosa può andare storto.",
+    "Si chiama pre-mortem. Immagini che il progetto sia già fallito, e ti chiedi perché.",
+    "Scrivi progetto, persone e data. Chiedi le cinque cause più probabili, con segnale d'allarme e rimedio.",
+    "Funziona perché fa emergere i dubbi che di solito taci.",
+    "In concreto: scegli le due cause più realistiche e dai a qualcuno il compito di controllarle."
+  ]
+}
