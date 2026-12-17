@@ -2097,7 +2097,10 @@
       "media/2026-12-02-tool-claude-watch/06.jpg"
     ],
     "kind": "tool",
+    "media_id": "18617321422066076",
     "msg_id": 583,
+    "permalink": "https://www.instagram.com/p/DhDFrKzFrXF/",
+    "published_at": "2026-12-17T11:38:18+00:00",
     "reel": {
       "msg_id": 586,
       "status": "scheduled",
@@ -2105,7 +2108,7 @@
       "when": "2026-12-17T13:00:00+01:00"
     },
     "sent_at": "2026-12-02T05:35:02+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-17T12:30:00+01:00"
   },
   "2026-12-03-instagram-etichetta-ai": {
