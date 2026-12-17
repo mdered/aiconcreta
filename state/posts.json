@@ -3242,5 +3242,81 @@
     "msg_id": 958,
     "sent_at": "2026-12-16T05:33:48+00:00",
     "status": "sent"
+  },
+  "2026-12-17-adobe-spegni-ai-generativa": {
+    "album": [
+      963,
+      964,
+      965,
+      966,
+      967,
+      968,
+      969
+    ],
+    "created": "2026-12-17T06:30:00+01:00",
+    "hash": "09b7c27c7ad12906d3bd4ba7bb678e9e6b3037b13c1795048f3bc32ca7041e94",
+    "images": [
+      "media/2026-12-17-adobe-spegni-ai-generativa/01.jpg",
+      "media/2026-12-17-adobe-spegni-ai-generativa/02.jpg",
+      "media/2026-12-17-adobe-spegni-ai-generativa/03.jpg",
+      "media/2026-12-17-adobe-spegni-ai-generativa/04.jpg",
+      "media/2026-12-17-adobe-spegni-ai-generativa/05.jpg",
+      "media/2026-12-17-adobe-spegni-ai-generativa/06.jpg",
+      "media/2026-12-17-adobe-spegni-ai-generativa/07.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 970,
+    "sent_at": "2026-12-17T05:33:48+00:00",
+    "status": "sent"
+  },
+  "2026-12-17-italia-istat-imprese-ai": {
+    "album": [
+      971,
+      972,
+      973,
+      974,
+      975,
+      976,
+      977
+    ],
+    "created": "2026-12-17T06:30:00+01:00",
+    "hash": "ed591330a4fe599dea0ca55b845bf07899b513285253e83828fb5bc08e989f6f",
+    "images": [
+      "media/2026-12-17-italia-istat-imprese-ai/01.jpg",
+      "media/2026-12-17-italia-istat-imprese-ai/02.jpg",
+      "media/2026-12-17-italia-istat-imprese-ai/03.jpg",
+      "media/2026-12-17-italia-istat-imprese-ai/04.jpg",
+      "media/2026-12-17-italia-istat-imprese-ai/05.jpg",
+      "media/2026-12-17-italia-istat-imprese-ai/06.jpg",
+      "media/2026-12-17-italia-istat-imprese-ai/07.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 978,
+    "sent_at": "2026-12-17T05:33:49+00:00",
+    "status": "sent"
+  },
+  "2026-12-17-prompt-chiarisci-idea": {
+    "album": [
+      979,
+      980,
+      981,
+      982,
+      983,
+      984
+    ],
+    "created": "2026-12-17T06:30:00+01:00",
+    "hash": "f335c7b51f772f78fd2d332edc3a6c32c47fbdbeb1bf95ed9c22c2e77f536097",
+    "images": [
+      "media/2026-12-17-prompt-chiarisci-idea/01.jpg",
+      "media/2026-12-17-prompt-chiarisci-idea/02.jpg",
+      "media/2026-12-17-prompt-chiarisci-idea/03.jpg",
+      "media/2026-12-17-prompt-chiarisci-idea/04.jpg",
+      "media/2026-12-17-prompt-chiarisci-idea/05.jpg",
+      "media/2026-12-17-prompt-chiarisci-idea/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 985,
+    "sent_at": "2026-12-17T05:33:51+00:00",
+    "status": "sent"
   }
 }
