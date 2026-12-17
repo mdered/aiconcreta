@@ -2102,8 +2102,11 @@
     "permalink": "https://www.instagram.com/p/DhDFrKzFrXF/",
     "published_at": "2026-12-17T11:38:18+00:00",
     "reel": {
+      "media_id": "17966473758000596",
       "msg_id": 586,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhDOVyShajA/",
+      "published_at": "2026-12-17T12:54:22+00:00",
+      "status": "published",
       "video": "media/2026-12-02-tool-claude-watch/reel.mp4",
       "when": "2026-12-17T13:00:00+01:00"
     },
