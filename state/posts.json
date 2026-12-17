@@ -2142,8 +2142,11 @@
     "permalink": "https://www.instagram.com/p/DhDu3BqmXru/",
     "published_at": "2026-12-17T17:38:13+00:00",
     "reel": {
+      "media_id": "18123496292081810",
       "msg_id": 615,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhEOmRtIXhC/",
+      "published_at": "2026-12-17T22:16:00+00:00",
+      "status": "published",
       "video": "media/2026-12-03-instagram-etichetta-ai/reel.mp4",
       "when": "2026-12-17T21:00:00+01:00"
     },
