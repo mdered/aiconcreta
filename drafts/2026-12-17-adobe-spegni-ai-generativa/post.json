@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-17-adobe-spegni-ai-generativa",
+  "kind": "news",
+  "created": "2026-12-17T06:30:00+01:00",
+  "story_key": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    },
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Photoshop ora ha *l'interruttore* per l'AI",
+      "sub": "In Photoshop e Lightroom puoi spegnere tutte le funzioni generative.",
+      "image_prompt": "A single heavy black toggle switch set into a concrete wall, switched off, with a thin lime light glowing around its edge."
+    },
+    {
+      "type": "point",
+      "title": "Cosa cambia",
+      "body": "Adobe aggiunge un'impostazione che spegne le funzioni di AI generativa in Photoshop e Lightroom. Disattivi Generative Fill, Generative Remove e Generative Expand."
+    },
+    {
+      "type": "point",
+      "title": "Dove si trova",
+      "body": "Apri le impostazioni, cerca il menu Generative AI e togli la spunta da \"Enable generative AI features\". Le funzioni restano visibili ma grigie."
+    },
+    {
+      "type": "list",
+      "title": "Cosa serve",
+      "items": [
+        "Photoshop 28.1 (web e desktop)",
+        "Lightroom Classic 16.1",
+        "Lightroom 10.1"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Cosa resta attivo",
+      "body": "Gli strumenti che non generano contenuti, come Subject Select e Masking, funzionano ancora. Adobe prevede di estendere l'interruttore anche ad altre app."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se lavori con foto o grafica, aggiorna e controlla l'impostazione",
+        "Serve un cliente o un'azienda senza AI generativa? Ora puoi spegnerla"
+      ]
+    }
+  ],
+  "caption": "Photoshop e Lightroom ora hanno un interruttore per spegnere l'AI generativa.\n\nDisattivi Generative Fill, Generative Remove e Generative Expand con una sola impostazione. Gli strumenti non generativi, come Subject Select e Masking, restano attivi.\nServono Photoshop 28.1, Lightroom Classic 16.1 o Lightroom 10.1.\n\nIn concreto: aggiorna e guarda nel menu Generative AI delle impostazioni.\n\nLo spegneresti o lo useresti ogni giorno?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#adobe",
+    "#photoshop",
+    "#lightroom",
+    "#fotografia",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "Photoshop e Lightroom ora hanno un interruttore per spegnere l'AI generativa.",
+    "Con una sola impostazione disattivi Generative Fill, Generative Remove e Generative Expand.",
+    "Apri le impostazioni, vai al menu Generative AI e togli la spunta.",
+    "Servono Photoshop ventotto punto uno, Lightroom Classic sedici punto uno o Lightroom dieci punto uno.",
+    "Gli strumenti che non generano contenuti, come Subject Select e Masking, continuano a funzionare.",
+    "In concreto: aggiorna l'app e controlla le impostazioni."
+  ]
+}

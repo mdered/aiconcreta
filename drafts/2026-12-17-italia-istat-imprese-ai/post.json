@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-17-italia-istat-imprese-ai",
+  "kind": "italia",
+  "created": "2026-12-17T06:30:00+01:00",
+  "story_key": "https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2026/",
+  "sources": [
+    {
+      "name": "Istat",
+      "url": "https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2026/"
+    },
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/istat-lintelligenza-artificiale-entra-in-quasi-unimpresa-su-tre/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Quasi *un'impresa su tre* in Italia usa l'AI",
+      "sub": "Il nuovo rapporto Istat: 29,5% nel 2026, era 16,4% nel 2025.",
+      "image_prompt": "A row of identical matte black office doors on a concrete wall, three of ten slightly open with lime light spilling out."
+    },
+    {
+      "type": "point",
+      "title": "I numeri",
+      "body": "Secondo l'Istat, nel 2026 il 29,5% delle imprese italiane con almeno 10 addetti usa almeno una tecnologia di AI. Nel 2025 era il 16,4%."
+    },
+    {
+      "type": "point",
+      "title": "E in Europa?",
+      "body": "La media dei 27 Paesi UE è il 32,5%. L'Italia è sotto, ma il divario si è ridotto."
+    },
+    {
+      "type": "list",
+      "title": "Piccole contro grandi",
+      "items": [
+        "Piccole e medie imprese: 28,7%",
+        "Imprese con almeno 250 addetti: 68,0%"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Cosa vuol dire per te",
+      "body": "Se lavori in una piccola azienda, è probabile che l'AI sia già in uso in qualche forma o che arrivi presto. Chi sa usarla bene ha un vantaggio concreto."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Chiedi in azienda quali strumenti AI sono già usati",
+        "Scegli un compito ripetitivo e prova a farlo con l'AI"
+      ]
+    }
+  ],
+  "caption": "Quasi un'impresa italiana su tre usa l'AI.\n\nL'Istat dice che nel 2026 il 29,5% delle imprese con almeno 10 addetti usa almeno una tecnologia di AI. Nel 2025 era il 16,4%.\nMedia UE: 32,5%. Nelle PMI è il 28,7%, nelle imprese con almeno 250 addetti il 68,0%.\n\nIn concreto: scopri cosa usa già la tua azienda e prova su un compito ripetitivo.\n\nNella tua azienda si usa l'AI?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#istat",
+    "#imprese",
+    "#pmi",
+    "#lavoro",
+    "#italia"
+  ],
+  "voiceover": [
+    "Quasi un'impresa italiana su tre usa l'AI. Lo dice l'Istat.",
+    "Nel 2026 è il 29,5% delle imprese con almeno dieci addetti. Nel 2025 era il 16,4%.",
+    "La media europea è il 32,5%. L'Italia è sotto, ma il divario si è ridotto.",
+    "Nelle piccole e medie imprese è il 28,7%. In quelle con almeno 250 addetti, il 68%.",
+    "Se lavori in una piccola azienda, l'AI potrebbe essere già lì o arrivare presto.",
+    "In concreto: scopri cosa usa già la tua azienda e prova l'AI su un compito ripetitivo."
+  ]
+}

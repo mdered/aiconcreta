@@ -1,0 +1,57 @@
+{
+  "id": "2026-12-17-prompt-chiarisci-idea",
+  "kind": "prompt",
+  "created": "2026-12-17T06:30:00+01:00",
+  "story_key": "evergreen:prompt-chiarisci-idea",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Un'idea confusa? *Falla chiarire* all'AI",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A tangled lime-colored cord on a concrete table, one end pulled straight into a clean line."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "A volte hai un'idea in testa ma non riesci a metterla in ordine. Se chiedi subito un testo, l'AI inventa i pezzi mancanti."
+    },
+    {
+      "type": "prompt",
+      "title": "Scrivi l'idea, poi aggiungi:",
+      "prompt": "Ti racconto un'idea ancora confusa. Prima di rispondere, fammi al massimo 5 domande, una alla volta. Quando hai abbastanza informazioni, riassumi l'idea in 3 righe: obiettivo, a chi serve, primo passo. Non inventare dettagli che non ti ho dato."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Le domande fanno emergere ciò che non avevi detto",
+        "Una domanda alla volta: rispondi con calma",
+        "\"Non inventare\" tiene il riassunto fedele"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Provalo con un progetto o un'idea di lavoro che rimandi",
+        "Rileggi il riassunto: se qualcosa non è tuo, correggilo"
+      ]
+    }
+  ],
+  "caption": "Hai un'idea confusa? Fatti fare le domande giuste.\n\nIncolla il prompt dalla slide 3 dopo la tua idea: l'AI ti fa fino a 5 domande e poi riassume obiettivo, destinatari e primo passo.\n\nIn concreto: provalo su un progetto che rimandi da giorni.\n\nQual è l'idea che vuoi mettere in ordine?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#produttività",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "Hai un'idea confusa? Fatti fare le domande giuste dall'AI.",
+    "Se chiedi subito un testo, l'AI inventa i pezzi mancanti.",
+    "Scrivi l'idea e chiedi al massimo cinque domande, una alla volta. Poi un riassunto in tre righe.",
+    "Funziona perché le domande fanno emergere ciò che non avevi detto.",
+    "In concreto: provalo su un progetto che rimandi da giorni."
+  ]
+}
