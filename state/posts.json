@@ -2177,7 +2177,10 @@
       "media/2026-12-03-openai-dots-plus-europa/07.jpg"
     ],
     "kind": "news",
+    "media_id": "18087591776549917",
     "msg_id": 607,
+    "permalink": "https://www.instagram.com/p/DhFqhbTDYeS/",
+    "published_at": "2026-12-18T11:38:47+00:00",
     "reel": {
       "msg_id": 616,
       "status": "scheduled",
@@ -2185,7 +2188,7 @@
       "when": "2026-12-18T13:00:00+01:00"
     },
     "sent_at": "2026-12-03T05:34:05+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-18T12:30:00+01:00"
   },
   "2026-12-03-prompt-richiesta-aumento": {
