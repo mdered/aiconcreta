@@ -2182,8 +2182,11 @@
     "permalink": "https://www.instagram.com/p/DhFqhbTDYeS/",
     "published_at": "2026-12-18T11:38:47+00:00",
     "reel": {
+      "media_id": "18351418042254113",
       "msg_id": 616,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhF5TBSAf4i/",
+      "published_at": "2026-12-18T13:48:30+00:00",
+      "status": "published",
       "video": "media/2026-12-03-openai-dots-plus-europa/reel.mp4",
       "when": "2026-12-18T13:00:00+01:00"
     },
