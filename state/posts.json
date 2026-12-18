@@ -2215,7 +2215,10 @@
       "media/2026-12-03-prompt-richiesta-aumento/06.jpg"
     ],
     "kind": "prompt",
+    "media_id": "18116425256623471",
     "msg_id": 614,
+    "permalink": "https://www.instagram.com/p/DhGTp72moDG/",
+    "published_at": "2026-12-18T17:38:12+00:00",
     "reel": {
       "msg_id": 617,
       "status": "scheduled",
@@ -2223,7 +2226,7 @@
       "when": "2026-12-18T21:00:00+01:00"
     },
     "sent_at": "2026-12-03T05:34:07+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-18T18:30:00+01:00"
   },
   "2026-12-04-gemini-4-live-traduzione": {
@@ -3285,7 +3288,7 @@
     "kind": "news",
     "msg_id": 970,
     "sent_at": "2026-12-17T05:33:48+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-17-italia-istat-imprese-ai": {
     "album": [
@@ -3311,7 +3314,7 @@
     "kind": "italia",
     "msg_id": 978,
     "sent_at": "2026-12-17T05:33:49+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-17-prompt-chiarisci-idea": {
     "album": [
@@ -3335,7 +3338,7 @@
     "kind": "prompt",
     "msg_id": 985,
     "sent_at": "2026-12-17T05:33:51+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-18-claude-dettatura-voce": {
     "album": [
