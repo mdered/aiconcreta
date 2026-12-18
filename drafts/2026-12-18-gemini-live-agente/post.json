@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-18-gemini-live-agente",
+  "kind": "news",
+  "created": "2026-12-18T06:30:00+01:00",
+  "story_key": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+  "sources": [
+    {"name": "Google", "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"}
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Gemini Live ora *lavora anche dopo* la chiamata",
+      "sub": "Parli, chiudi, e le attività vanno avanti.",
+      "image_prompt": "A single lime light glowing on a concrete desk where an old telephone handset rests, a stack of neatly sorted papers growing beside it."
+    },
+    {
+      "type": "point",
+      "title": "Più richieste insieme",
+      "body": "Gemini Live può gestire più richieste mentre continui a parlare e ti aggiorna durante la conversazione. Può anche agire su ciò che vede da fotocamera o schermo, per esempio mettere degli elementi in una lista su Google Sheets."
+    },
+    {
+      "type": "point",
+      "title": "Va avanti anche a telefono bloccato",
+      "body": "Le attività continuano dopo che riattacchi o blocchi il telefono. Quando finiscono, Gemini ti avvisa. Lavora con Gmail, Calendar, Drive, Docs e Sheets."
+    },
+    {
+      "type": "list",
+      "title": "I limiti da conoscere",
+      "items": [
+        "Chiede il tuo permesso prima di inviare una mail, modificare un documento condiviso o aggiornare un invito",
+        "Serve l'app Gemini su Android o iOS",
+        "Per ricordare dove eri rimasto, la Memoria deve essere attiva",
+        "Google consiglia di controllarlo da vicino"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Apri l'app Gemini e tocca Live",
+        "Prova con un compito piccolo, come mettere in ordine una lista in Sheets",
+        "Controlla sempre il risultato prima di condividerlo"
+      ]
+    }
+  ],
+  "caption": "Gemini Live non si ferma quando chiudi la chiamata.\n\nSecondo Google, ora gestisce più richieste insieme e continua a lavorare anche dopo che riattacchi o blocchi il telefono. Poi ti avvisa.\nUsa Gmail, Calendar, Drive, Docs e Sheets, e chiede permesso prima di inviare mail o modificare documenti condivisi.\nÈ gratis, in oltre 70 lingue e dialetti, su Android e iOS.\n\nIn concreto: apri Live e prova con un compito piccolo.\n\nAffideresti a Gemini un compito mentre sei in giro?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#gemini", "#google", "#produttività", "#tecnologia"],
+  "voiceover": [
+    "Gemini Live ora lavora anche dopo che hai riattaccato.",
+    "Gestisce più richieste insieme, mentre continui a parlare.",
+    "Le attività vanno avanti anche a telefono bloccato. Quando finiscono, ti avvisa.",
+    "Prima di inviare una mail o modificare un documento condiviso, chiede il tuo permesso.",
+    "In concreto: apri Live e prova con un compito piccolo. Poi controlla il risultato."
+  ]
+}

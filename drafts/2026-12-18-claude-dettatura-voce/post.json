@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-18-claude-dettatura-voce",
+  "kind": "news",
+  "created": "2026-12-18T06:30:00+01:00",
+  "story_key": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  "sources": [
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"}
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Claude ora *scrive per te* mentre parli",
+      "sub": "Dettatura in qualsiasi app e compiti a voce.",
+      "image_prompt": "A concrete microphone stand with a thin lime ribbon of light unrolling from it into a neat line of writing-like marks."
+    },
+    {
+      "type": "point",
+      "title": "Quick write: detti, lui scrive",
+      "body": "Nell'app desktop di Claude detti un comando e Claude prepara il messaggio, per esempio la risposta a una mail. Poi puoi chiedere uno stile diverso o una versione più corta. Funziona su Mac, Windows e Linux."
+    },
+    {
+      "type": "point",
+      "title": "Compiti a voce",
+      "body": "A voce puoi chiedere una presentazione, un documento o l'aggiornamento di un foglio di calcolo, e continuare a parlare mentre Claude lavora. C'è anche la traduzione dal vivo di una conversazione, in beta."
+    },
+    {
+      "type": "list",
+      "title": "Chi può usarlo",
+      "items": [
+        "Dettatura: piani Free, Pro, Max e Ultra",
+        "Compiti a voce: Pro, Max, Ultra e Team",
+        "Traduzione dal vivo: beta su Android e iOS, per Pro, Max e Ultra"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "La privacy",
+      "body": "Secondo Anthropic, Claude non fa screenshot per questa funzione e chiede il permesso prima di leggere il testo sullo schermo. L'audio non viene salvato e i dati non servono ad addestrare i modelli."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se usi l'app desktop, cerca Quick write nelle impostazioni",
+        "Provalo su una risposta breve, come un sì a un appuntamento",
+        "Rileggi sempre la bozza prima di inviarla"
+      ]
+    }
+  ],
+  "caption": "Claude ora può scrivere al posto tuo mentre parli.\n\nCon Quick write, nell'app desktop detti un comando e Claude prepara il messaggio, per esempio la risposta a una mail. Su Mac, Windows e Linux.\nA voce puoi anche chiedere una presentazione o un documento. La traduzione dal vivo è in beta.\nLa dettatura è anche nel piano Free.\n\nIn concreto: prova Quick write su una risposta breve e rileggi la bozza.\n\nDetteresti le tue mail di lavoro?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#claude", "#anthropic", "#produttività", "#lavoro"],
+  "voiceover": [
+    "Claude ora scrive per te mentre parli, in qualsiasi app.",
+    "Detti un comando e Claude prepara il messaggio, per esempio la risposta a una mail.",
+    "A voce puoi anche chiedere una presentazione o un documento.",
+    "La dettatura c'è anche nel piano gratuito. I compiti a voce no: servono i piani a pagamento.",
+    "Secondo Anthropic, l'audio non viene salvato.",
+    "In concreto: prova su una risposta breve e rileggi sempre la bozza."
+  ]
+}

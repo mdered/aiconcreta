@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-18-notebook-audio-immersivo",
+  "kind": "tool",
+  "created": "2026-12-18T06:30:00+01:00",
+  "story_key": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
+  "sources": [
+    {"name": "9to5Google", "url": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/"}
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Gemini Notebook trasforma i tuoi appunti in *audio con musica*",
+      "sub": "Nuovo formato Immersive, in beta.",
+      "image_prompt": "A stack of concrete slabs with a single lime sound wave rising from the top slab into the empty dark space above."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è",
+      "body": "In Gemini Notebook carichi le tue fonti e ottieni un riepilogo audio. Ai formati Deep Dive, una conversazione tra due voci, e Brief, una sintesi breve, si aggiunge Immersive, con musica e suoni di sottofondo."
+    },
+    {
+      "type": "list",
+      "title": "Cosa puoi personalizzare",
+      "items": [
+        "Musica ed effetti sonori",
+        "Fino a 10 voci",
+        "Oltre 80 lingue e accenti diversi",
+        "Un prompt tuo, scegliendo Custom"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Come funziona",
+      "body": "In base al contenuto del quaderno, Google ti propone due formati con un'anteprima. Se vuoi, scrivi tu le istruzioni."
+    },
+    {
+      "type": "point",
+      "title": "Disponibilità",
+      "body": "È in beta e arriva \"nelle prossime settimane\" su mobile e web, per gli account consumer, Workspace e Education idonei. Quindi potresti non vederlo ancora."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Apri un quaderno e cerca il formato Immersive nello Studio",
+        "Provalo su appunti di studio o su un documento lungo",
+        "Per le cose importanti, controlla il testo: l'audio non sostituisce la lettura"
+      ]
+    }
+  ],
+  "caption": "Gli appunti diventano un audio con musica e più voci.\n\nGemini Notebook aggiunge il formato Immersive agli audio overview: musica, suoni di sottofondo, fino a 10 voci e oltre 80 lingue e accenti. È in beta.\nArriva nelle prossime settimane su mobile e web, per gli account idonei.\n\nIn concreto: provalo su appunti di studio o su un documento lungo.\n\nTi piacerebbe ascoltare i tuoi appunti in viaggio?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#gemini", "#google", "#studio", "#produttività"],
+  "voiceover": [
+    "Gemini Notebook trasforma i tuoi appunti in un audio con musica.",
+    "Il nuovo formato si chiama Immersive. Aggiunge musica e suoni di sottofondo.",
+    "Puoi avere fino a dieci voci, in oltre ottanta lingue e accenti.",
+    "Google ti propone due formati con un'anteprima. Oppure scrivi tu le istruzioni.",
+    "È in beta. Arriva nelle prossime settimane, quindi potresti non vederlo ancora.",
+    "In concreto: provalo su appunti di studio o su un documento lungo."
+  ]
+}
