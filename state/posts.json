@@ -3330,5 +3330,81 @@
     "msg_id": 985,
     "sent_at": "2026-12-17T05:33:51+00:00",
     "status": "sent"
+  },
+  "2026-12-18-claude-dettatura-voce": {
+    "album": [
+      990,
+      991,
+      992,
+      993,
+      994,
+      995,
+      996
+    ],
+    "created": "2026-12-18T06:30:00+01:00",
+    "hash": "393cbce70d0edf57e27f91c43e92c1af9e5272c79294702c0895dcda8aea6a93",
+    "images": [
+      "media/2026-12-18-claude-dettatura-voce/01.jpg",
+      "media/2026-12-18-claude-dettatura-voce/02.jpg",
+      "media/2026-12-18-claude-dettatura-voce/03.jpg",
+      "media/2026-12-18-claude-dettatura-voce/04.jpg",
+      "media/2026-12-18-claude-dettatura-voce/05.jpg",
+      "media/2026-12-18-claude-dettatura-voce/06.jpg",
+      "media/2026-12-18-claude-dettatura-voce/07.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 997,
+    "sent_at": "2026-12-18T05:33:36+00:00",
+    "status": "sent"
+  },
+  "2026-12-18-gemini-live-agente": {
+    "album": [
+      998,
+      999,
+      1000,
+      1001,
+      1002,
+      1003
+    ],
+    "created": "2026-12-18T06:30:00+01:00",
+    "hash": "b8eb3166118a94819cad1716da7c05fc1a882ace05d7b5488edc30e8c1aff099",
+    "images": [
+      "media/2026-12-18-gemini-live-agente/01.jpg",
+      "media/2026-12-18-gemini-live-agente/02.jpg",
+      "media/2026-12-18-gemini-live-agente/03.jpg",
+      "media/2026-12-18-gemini-live-agente/04.jpg",
+      "media/2026-12-18-gemini-live-agente/05.jpg",
+      "media/2026-12-18-gemini-live-agente/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1004,
+    "sent_at": "2026-12-18T05:33:38+00:00",
+    "status": "sent"
+  },
+  "2026-12-18-notebook-audio-immersivo": {
+    "album": [
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011
+    ],
+    "created": "2026-12-18T06:30:00+01:00",
+    "hash": "948df12eee2b615f0d7d795df2a7a7c1fe36a4a1ecbd398e88c7e031a41b265f",
+    "images": [
+      "media/2026-12-18-notebook-audio-immersivo/01.jpg",
+      "media/2026-12-18-notebook-audio-immersivo/02.jpg",
+      "media/2026-12-18-notebook-audio-immersivo/03.jpg",
+      "media/2026-12-18-notebook-audio-immersivo/04.jpg",
+      "media/2026-12-18-notebook-audio-immersivo/05.jpg",
+      "media/2026-12-18-notebook-audio-immersivo/06.jpg",
+      "media/2026-12-18-notebook-audio-immersivo/07.jpg"
+    ],
+    "kind": "tool",
+    "msg_id": 1012,
+    "sent_at": "2026-12-18T05:33:40+00:00",
+    "status": "sent"
   }
 }
