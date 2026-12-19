@@ -2324,8 +2324,11 @@
     "permalink": "https://www.instagram.com/p/DhIPO5rDU1t/",
     "published_at": "2026-12-19T11:38:01+00:00",
     "reel": {
+      "media_id": "18105757100420498",
       "msg_id": 643,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhIXbpHNGTB/",
+      "published_at": "2026-12-19T12:49:59+00:00",
+      "status": "published",
       "video": "media/2026-12-04-prompt-comunica-ritardo/reel.mp4",
       "when": "2026-12-19T13:00:00+01:00"
     },
