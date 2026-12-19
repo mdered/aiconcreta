@@ -2287,7 +2287,10 @@
       "media/2026-12-04-italia-efai-ricerca-ue/07.jpg"
     ],
     "kind": "italia",
+    "media_id": "18513581965097787",
     "msg_id": 635,
+    "permalink": "https://www.instagram.com/p/DhI4cUvjUcS/",
+    "published_at": "2026-12-19T17:38:09+00:00",
     "reel": {
       "msg_id": 644,
       "status": "scheduled",
@@ -2295,7 +2298,7 @@
       "when": "2026-12-19T21:00:00+01:00"
     },
     "sent_at": "2026-12-04T05:33:39+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-19T18:30:00+01:00"
   },
   "2026-12-04-prompt-comunica-ritardo": {
@@ -3373,7 +3376,7 @@
     "kind": "news",
     "msg_id": 997,
     "sent_at": "2026-12-18T05:33:36+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-18-gemini-live-agente": {
     "album": [
@@ -3397,7 +3400,7 @@
     "kind": "news",
     "msg_id": 1004,
     "sent_at": "2026-12-18T05:33:38+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-18-notebook-audio-immersivo": {
     "album": [
@@ -3423,7 +3426,7 @@
     "kind": "tool",
     "msg_id": 1012,
     "sent_at": "2026-12-18T05:33:40+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-19-chatgpt-video-live": {
     "album": [
