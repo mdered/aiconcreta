@@ -2292,8 +2292,11 @@
     "permalink": "https://www.instagram.com/p/DhI4cUvjUcS/",
     "published_at": "2026-12-19T17:38:09+00:00",
     "reel": {
+      "media_id": "17928240732224854",
       "msg_id": 644,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhJLRFVtSV3/",
+      "published_at": "2026-12-19T20:22:58+00:00",
+      "status": "published",
       "video": "media/2026-12-04-italia-efai-ricerca-ue/reel.mp4",
       "when": "2026-12-19T21:00:00+01:00"
     },
