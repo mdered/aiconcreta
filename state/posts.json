@@ -3418,5 +3418,77 @@
     "msg_id": 1012,
     "sent_at": "2026-12-18T05:33:40+00:00",
     "status": "sent"
+  },
+  "2026-12-19-chatgpt-video-live": {
+    "album": [
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022
+    ],
+    "created": "2026-12-19T06:30:00+01:00",
+    "hash": "46cfb1a8c717f1cc912934888483aebd6fb437a896ccba58ac7f81411c6f3107",
+    "images": [
+      "media/2026-12-19-chatgpt-video-live/01.jpg",
+      "media/2026-12-19-chatgpt-video-live/02.jpg",
+      "media/2026-12-19-chatgpt-video-live/03.jpg",
+      "media/2026-12-19-chatgpt-video-live/04.jpg",
+      "media/2026-12-19-chatgpt-video-live/05.jpg",
+      "media/2026-12-19-chatgpt-video-live/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1023,
+    "sent_at": "2026-12-19T05:33:31+00:00",
+    "status": "sent"
+  },
+  "2026-12-19-eff-just-the-links": {
+    "album": [
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029
+    ],
+    "created": "2026-12-19T06:30:00+01:00",
+    "hash": "a3bbbdfbf62a87b79ce5e791d31cb3ae7150cebb8b4d8e9efbaa229ab693db02",
+    "images": [
+      "media/2026-12-19-eff-just-the-links/01.jpg",
+      "media/2026-12-19-eff-just-the-links/02.jpg",
+      "media/2026-12-19-eff-just-the-links/03.jpg",
+      "media/2026-12-19-eff-just-the-links/04.jpg",
+      "media/2026-12-19-eff-just-the-links/05.jpg",
+      "media/2026-12-19-eff-just-the-links/06.jpg"
+    ],
+    "kind": "tool",
+    "msg_id": 1030,
+    "sent_at": "2026-12-19T05:33:32+00:00",
+    "status": "sent"
+  },
+  "2026-12-19-prompt-documento-difficile": {
+    "album": [
+      1031,
+      1032,
+      1033,
+      1034,
+      1035,
+      1036
+    ],
+    "created": "2026-12-19T06:30:00+01:00",
+    "hash": "2a60a0b2479cf585ff57a47ee9f9ae2a8d6fe9c319d6c9e04a4cea71b6516c2a",
+    "images": [
+      "media/2026-12-19-prompt-documento-difficile/01.jpg",
+      "media/2026-12-19-prompt-documento-difficile/02.jpg",
+      "media/2026-12-19-prompt-documento-difficile/03.jpg",
+      "media/2026-12-19-prompt-documento-difficile/04.jpg",
+      "media/2026-12-19-prompt-documento-difficile/05.jpg",
+      "media/2026-12-19-prompt-documento-difficile/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 1037,
+    "sent_at": "2026-12-19T05:33:34+00:00",
+    "status": "sent"
   }
 }
