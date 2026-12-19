@@ -2319,7 +2319,10 @@
       "media/2026-12-04-prompt-comunica-ritardo/06.jpg"
     ],
     "kind": "prompt",
+    "media_id": "18439175002147479",
     "msg_id": 642,
+    "permalink": "https://www.instagram.com/p/DhIPO5rDU1t/",
+    "published_at": "2026-12-19T11:38:01+00:00",
     "reel": {
       "msg_id": 643,
       "status": "scheduled",
@@ -2327,7 +2330,7 @@
       "when": "2026-12-19T13:00:00+01:00"
     },
     "sent_at": "2026-12-04T05:33:40+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-19T12:30:00+01:00"
   },
   "2026-12-05-google-pillowfort-giochi": {
