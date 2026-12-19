@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-19-eff-just-the-links",
+  "kind": "tool",
+  "created": "2026-12-19T06:30:00+01:00",
+  "story_key": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
+  "sources": [
+    {"name": "EFF", "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"}
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Non vuoi i riassunti AI su Google? *C'è un'estensione*",
+      "sub": "Si chiama Just the Links ed è gratis.",
+      "image_prompt": "A concrete wall with a rectangular panel cleanly cut out, a single lime line of light running through the opening."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è",
+      "body": "Just the Links è un'estensione gratuita per il browser, lanciata dall'EFF, un'organizzazione per i diritti digitali. Toglie i riassunti AI da Google e Bing."
+    },
+    {
+      "type": "point",
+      "title": "Come funziona",
+      "body": "Secondo l'EFF, cambia l'indirizzo della ricerca di Google o Bing, così i riassunti AI non compaiono. Il resto della pagina resta com'è. Il codice è open source."
+    },
+    {
+      "type": "list",
+      "title": "Dove la usi",
+      "items": [
+        "Computer: Chrome, Safari, Firefox, Edge",
+        "Anche Brave e Vivaldi, che usano la stessa base di Chrome",
+        "Telefono: Firefox e Safari"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se i riassunti AI ti disturbano, installala dallo store del tuo browser",
+        "Su Safari va attivata anche nelle impostazioni",
+        "L'EFF stessa la chiama una soluzione tampone"
+      ]
+    }
+  ],
+  "caption": "Google ti mostra un riassunto AI sopra i risultati? Si può togliere.\n\nL'EFF, organizzazione per i diritti digitali, ha lanciato Just the Links: un'estensione gratuita che toglie i riassunti AI da Google e Bing, lasciando il resto della pagina.\nFunziona su Chrome, Safari, Firefox ed Edge. Il codice è open source.\nPer l'EFF è una soluzione tampone: chiede a Google di far spegnere l'AI nella Ricerca a tutti.\n\nIn concreto: se ti disturbano, installala dallo store del browser.\n\nI riassunti AI di Google ti servono o ti intralciano?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#google", "#tecnologia", "#privacy", "#browser"],
+  "voiceover": [
+    "Non vuoi i riassunti AI sopra i risultati di Google? C'è un'estensione gratuita.",
+    "Si chiama Just the Links e l'ha lanciata l'EFF, un'organizzazione per i diritti digitali.",
+    "Cambia l'indirizzo della ricerca, così i riassunti AI su Google e Bing non compaiono.",
+    "Funziona su Chrome, Safari, Firefox ed Edge. Il codice è aperto.",
+    "In concreto: se ti disturbano, installala dallo store del tuo browser."
+  ]
+}

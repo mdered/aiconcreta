@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-19-prompt-documento-difficile",
+  "kind": "prompt",
+  "created": "2026-12-19T06:30:00+01:00",
+  "story_key": "evergreen:prompt-documento-difficile",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Un documento incomprensibile? *Fattelo spiegare* in 5 righe",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A thick stack of concrete slabs with one lime-lit slab sliding out neatly from the top, on a bare floor."
+    },
+    {
+      "type": "point",
+      "title": "L'idea",
+      "body": "Lettere, comunicazioni, moduli: spesso il difficile è il linguaggio. L'AI può tradurlo in parole semplici e dirti cosa devi fare, e entro quando."
+    },
+    {
+      "type": "prompt",
+      "title": "Incolla il testo dopo il prompt:",
+      "prompt": "Spiegami questo documento come a una persona che non ne sa nulla. Rispondi in 5 righe: 1) cos'è, 2) cosa mi chiede, 3) scadenze e importi, 4) cosa devo fare adesso, 5) cosa non è chiaro e a chi chiedere. Non inventare nulla che non sia nel testo.",
+      "note": "Togli prima nomi, codici fiscali e IBAN."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Le 5 domande ti danno una risposta ordinata",
+        "\"Non inventare\" riduce le risposte di fantasia",
+        "\"Cosa non è chiaro\" ti dice dove chiedere aiuto"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Controlla date e importi direttamente sul documento",
+        "Per questioni legali o fiscali, chiedi a un professionista"
+      ]
+    }
+  ],
+  "caption": "Una lettera che sembra scritta in un'altra lingua? Fattela spiegare.\n\nCopia il prompt dalla slide 3 e incolla il testo: ottieni in 5 righe cos'è, cosa chiede, scadenze, cosa fare e cosa non è chiaro.\nTogli prima nomi, codici fiscali e IBAN.\n\nIn concreto: ricontrolla date e importi sul documento originale.\n\nQual è l'ultimo documento che non hai capito al primo colpo?",
+  "hashtags": ["#intelligenzaartificiale", "#ai", "#chatgpt", "#prompt", "#produttività", "#lavoro"],
+  "voiceover": [
+    "Un documento incomprensibile? Fattelo spiegare in cinque righe.",
+    "Il difficile, spesso, è il linguaggio. L'AI lo traduce in parole semplici.",
+    "Incolla il testo e chiedi: cos'è, cosa mi chiede, scadenze, cosa fare, cosa non è chiaro.",
+    "Togli prima nomi, codici fiscali e IBAN.",
+    "In concreto: ricontrolla date e importi sul documento originale."
+  ]
+}

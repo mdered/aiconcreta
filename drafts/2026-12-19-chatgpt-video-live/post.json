@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-19-chatgpt-video-live",
+  "kind": "news",
+  "created": "2026-12-19T06:30:00+01:00",
+  "story_key": "https://openai.com/index/introducing-gpt-live-1-2",
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "ChatGPT ora *vede quello che inquadri* mentre parli",
+      "sub": "Video in diretta e condivisione dello schermo, su iPhone e Android.",
+      "image_prompt": "A single lens of dark glass on a concrete pedestal, a thin lime beam of light pointing out of it toward an unseen object."
+    },
+    {
+      "type": "point",
+      "title": "Cosa cambia",
+      "body": "Nella conversazione vocale puoi accendere la fotocamera e chiedere di ciò che hai davanti. Con il nuovo modello GPT-Live-1.2 voce e video funzionano insieme."
+    },
+    {
+      "type": "list",
+      "title": "Come usarlo",
+      "items": [
+        "Avvia una conversazione vocale",
+        "Tocca l'icona video in alto a destra",
+        "Per lo schermo: menu + e \"Condividi schermo\"",
+        "La fotocamera si accende solo quando lo decidi tu"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Per chi, e i limiti",
+      "body": "Video e schermo sono nelle app iOS e Android per Plus, Pro, Business ed Enterprise. Può perdere movimenti rapidi, leggere male il testo piccolo o credere che tu abbia fatto un passaggio che hai saltato."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Provalo con un menu in lingua straniera o un mobile da montare",
+        "Con testo piccolo, avvicinati o rileggi tu",
+        "Controlla sempre i passaggi importanti, non fidarti a occhi chiusi"
+      ]
+    }
+  ],
+  "caption": "ChatGPT ora può vedere quello che inquadri mentre ci parli.\n\nIn una conversazione vocale accendi la fotocamera, oppure condividi lo schermo del telefono. Secondo TechCrunch, gli esempi sono tradurre un menu o farsi guidare nel montare un mobile.\nÈ nelle app iOS e Android per Plus, Pro, Business ed Enterprise. Per i piani Free e Go il modello vocale predefinito è un altro: GPT-Live-1.2 Quip.\nOpenAI avverte: può perdere movimenti rapidi e leggere male il testo piccolo.\n\nIn concreto: provalo su un menu o su un montaggio, e ricontrolla i passaggi importanti.\n\nPer cosa lo useresti per primo?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#openai",
+    "#tecnologia",
+    "#produttività"
+  ],
+  "voiceover": [
+    "ChatGPT ora vede quello che inquadri, mentre ci parli.",
+    "Accendi la fotocamera durante una conversazione vocale e chiedi di ciò che hai davanti. Tocca l'icona video in alto a destra.",
+    "Per lo schermo, usa il menu più. Serve un piano Plus, Pro, Business o Enterprise, sull'app per iPhone o Android.",
+    "Può perdere i movimenti veloci o leggere male il testo piccolo.",
+    "In concreto: provalo con un menu o un mobile da montare, e ricontrolla i passaggi importanti."
+  ]
+}
