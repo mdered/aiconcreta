@@ -2253,7 +2253,10 @@
       "media/2026-12-04-gemini-4-live-traduzione/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18226717564344762",
     "msg_id": 627,
+    "permalink": "https://www.instagram.com/p/DhK0BURFV-n/",
+    "published_at": "2026-12-20T11:37:59+00:00",
     "reel": {
       "msg_id": 645,
       "status": "scheduled",
@@ -2261,7 +2264,7 @@
       "when": "2026-12-20T13:00:00+01:00"
     },
     "sent_at": "2026-12-04T05:33:38+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-20T12:30:00+01:00"
   },
   "2026-12-04-italia-efai-ricerca-ue": {
