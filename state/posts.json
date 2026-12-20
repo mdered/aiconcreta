@@ -3502,5 +3502,77 @@
     "msg_id": 1037,
     "sent_at": "2026-12-19T05:33:34+00:00",
     "status": "sent"
+  },
+  "2026-12-20-gemini-helium": {
+    "album": [
+      1042,
+      1043,
+      1044,
+      1045,
+      1046,
+      1047
+    ],
+    "created": "2026-12-20T06:30:00+01:00",
+    "hash": "a69268a6ce533c68d877223b281f48839f3e2f5d76dac1702acb782946f6dab8",
+    "images": [
+      "media/2026-12-20-gemini-helium/01.jpg",
+      "media/2026-12-20-gemini-helium/02.jpg",
+      "media/2026-12-20-gemini-helium/03.jpg",
+      "media/2026-12-20-gemini-helium/04.jpg",
+      "media/2026-12-20-gemini-helium/05.jpg",
+      "media/2026-12-20-gemini-helium/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1048,
+    "sent_at": "2026-12-20T05:33:58+00:00",
+    "status": "sent"
+  },
+  "2026-12-20-prompt-presentati-30-secondi": {
+    "album": [
+      1049,
+      1050,
+      1051,
+      1052,
+      1053,
+      1054
+    ],
+    "created": "2026-12-20T06:30:00+01:00",
+    "hash": "65b7e22940b667818a4d1d932ff0fb78380c7b84f445e6f915486f1702ff29f6",
+    "images": [
+      "media/2026-12-20-prompt-presentati-30-secondi/01.jpg",
+      "media/2026-12-20-prompt-presentati-30-secondi/02.jpg",
+      "media/2026-12-20-prompt-presentati-30-secondi/03.jpg",
+      "media/2026-12-20-prompt-presentati-30-secondi/04.jpg",
+      "media/2026-12-20-prompt-presentati-30-secondi/05.jpg",
+      "media/2026-12-20-prompt-presentati-30-secondi/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 1055,
+    "sent_at": "2026-12-20T05:34:00+00:00",
+    "status": "sent"
+  },
+  "2026-12-20-youtube-music-etichette-ai": {
+    "album": [
+      1056,
+      1057,
+      1058,
+      1059,
+      1060,
+      1061
+    ],
+    "created": "2026-12-20T06:30:00+01:00",
+    "hash": "bb7adf49963003e80f0489f89eb0de037c987a927312565ef586a6a715a3c55f",
+    "images": [
+      "media/2026-12-20-youtube-music-etichette-ai/01.jpg",
+      "media/2026-12-20-youtube-music-etichette-ai/02.jpg",
+      "media/2026-12-20-youtube-music-etichette-ai/03.jpg",
+      "media/2026-12-20-youtube-music-etichette-ai/04.jpg",
+      "media/2026-12-20-youtube-music-etichette-ai/05.jpg",
+      "media/2026-12-20-youtube-music-etichette-ai/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1062,
+    "sent_at": "2026-12-20T05:34:01+00:00",
+    "status": "sent"
   }
 }
