@@ -2371,14 +2371,17 @@
       "media/2026-12-05-google-pillowfort-giochi/07.jpg"
     ],
     "kind": "news",
+    "media_id": "17918607759285876",
     "msg_id": 655,
+    "permalink": "https://www.instagram.com/p/DhLdQIhl5GB/",
+    "published_at": "2026-12-20T17:38:16+00:00",
     "reel": {
       "attempts": 3,
       "error": "Gemini TTS HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
       "status": "make_failed"
     },
     "sent_at": "2026-12-05T05:33:54+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-20T18:30:00+01:00"
   },
   "2026-12-05-italia-ai-lavoro-strategia": {
@@ -3459,7 +3462,7 @@
     "kind": "news",
     "msg_id": 1023,
     "sent_at": "2026-12-19T05:33:31+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-19-eff-just-the-links": {
     "album": [
@@ -3483,7 +3486,7 @@
     "kind": "tool",
     "msg_id": 1030,
     "sent_at": "2026-12-19T05:33:32+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-19-prompt-documento-difficile": {
     "album": [
@@ -3507,7 +3510,7 @@
     "kind": "prompt",
     "msg_id": 1037,
     "sent_at": "2026-12-19T05:33:34+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-20-gemini-helium": {
     "album": [
