@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-20-gemini-helium",
+  "kind": "news",
+  "created": "2026-12-20T06:30:00+01:00",
+  "story_key": "https://9to5google.com/2026/12/18/gemini-helium/",
+  "sources": [
+    {
+      "name": "9to5Google",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+    },
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/gemini-helium-stessi-prezzi-di-hydrogen-ma-meno-token-per-i-compiti/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Gemini cambia modello: arriva *Helium*",
+      "sub": "Più sobrio e più veloce, dice Google. Free incluso, via Auto.",
+      "image_prompt": "A small matte black sphere resting on a concrete slab, a thin lime ring of light around it, a lighter shadow beside it."
+    },
+    {
+      "type": "point",
+      "title": "Cosa cambia",
+      "body": "Il 18 dicembre Google ha presentato Gemini Helium. Sostituisce Hydrogen, uscito poco più di un mese fa. Il modello è il \"cervello\" dietro Gemini."
+    },
+    {
+      "type": "list",
+      "title": "Dove lo trovi",
+      "items": [
+        "App Gemini: per AI Pro e AI Ultra",
+        "Piano gratis: tramite la selezione Auto",
+        "È il modello predefinito dell'agente di Gemini",
+        "AI Mode e app Workspace: in arrivo per Pro e Ultra"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "I numeri, secondo Google",
+      "body": "Al livello predefinito raggiunge il punteggio migliore di Hydrogen usando oltre il 40% di token in meno in risposta. Nel codice completa i passaggi fino a 2 volte più veloce al livello massimo. Sono dati dichiarati da Google."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Non devi fare niente: il modello cambia da solo",
+        "Se hai il piano gratis, lascia la selezione su Auto",
+        "Prova un compito lungo, come riassumere un documento"
+      ]
+    }
+  ],
+  "caption": "Gemini ha un nuovo modello: si chiama Helium.\n\nGoogle l'ha presentato il 18 dicembre al posto di Hydrogen. Nell'app è per gli abbonati AI Pro e AI Ultra; con il piano gratis lo raggiungi con la selezione Auto. È anche il modello predefinito dell'agente di Gemini.\nSecondo Google, al livello predefinito eguaglia il punteggio migliore di Hydrogen con oltre il 40% di token in meno in risposta.\n\nIn concreto: non devi fare nulla. Se sei gratis, tieni Auto attivo.\n\nHai notato differenze nelle risposte di Gemini?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#gemini",
+    "#google",
+    "#tecnologia",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Gemini ha un nuovo modello. Si chiama Helium.",
+    "Google l'ha presentato il diciotto dicembre e sostituisce Hydrogen.",
+    "Nell'app c'è per chi ha AI Pro o AI Ultra. Con il piano gratis lo raggiungi con la selezione Auto.",
+    "Secondo Google, usa oltre il quaranta per cento di token in meno a parità di punteggio.",
+    "In concreto: non devi fare niente. Se sei gratis, lascia la selezione su Auto."
+  ]
+}

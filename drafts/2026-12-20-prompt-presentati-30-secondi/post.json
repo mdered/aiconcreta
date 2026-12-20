@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-20-prompt-presentati-30-secondi",
+  "kind": "prompt",
+  "created": "2026-12-20T06:30:00+01:00",
+  "story_key": "evergreen:prompt-presentati-30-secondi",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Presentati in *30 secondi*, senza balbettare",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A small brass stopwatch standing on a concrete pedestal, one thin lime light on its face, empty dark background."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "A una cena di lavoro o a un evento ti chiedono \"di cosa ti occupi?\". Rispondi a lungo o in modo vago. Serve una frase chiara, da dire a voce."
+    },
+    {
+      "type": "prompt",
+      "title": "Compila le parentesi e incolla:",
+      "prompt": "Aiutami a preparare una presentazione di me di 30 secondi, da dire a voce.\nChi sono: [ruolo ed esperienza]\nA chi parlo: [persona o contesto]\nCosa voglio ottenere: [un contatto, un incarico, un consiglio]\nScrivi 3 versioni: diretta, cordiale, con una piccola storia. Massimo 60 parole ciascuna, frasi brevi, senza paroloni. Poi dimmi cosa manca per migliorarle."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Dici a chi parli e cosa vuoi ottenere",
+        "Tre versioni: scegli il tono che ti somiglia",
+        "Il limite di parole tiene il testo breve",
+        "L'AI ti dice cosa manca invece di inventarlo"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Leggi la versione scelta ad alta voce e cronometrala",
+        "Togli ciò che non diresti mai",
+        "Aggiungi tu i dettagli veri, come numeri e clienti"
+      ]
+    }
+  ],
+  "caption": "\"Di cosa ti occupi?\" Rispondere in 30 secondi si può preparare.\n\nCopia il prompt dalla slide 3, compila le parentesi e ottieni tre versioni da dire a voce: diretta, cordiale, con una piccola storia.\n\nIn concreto: scegli la versione più tua, leggila ad alta voce e aggiungi i dettagli veri.\n\nTu come ti presenti a un evento?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#prompt",
+    "#chatgpt",
+    "#lavoro",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Come rispondi a \"di cosa ti occupi?\" in trenta secondi? Con un prompt.",
+    "Spesso si risponde troppo a lungo o in modo vago. Serve una frase chiara da dire a voce.",
+    "Copia il prompt: scrivi chi sei, a chi parli e cosa vuoi ottenere. Ti dà tre versioni.",
+    "Funziona perché dai un contesto e un limite di parole.",
+    "In concreto: leggi la versione scelta ad alta voce e aggiungi tu i dettagli veri."
+  ]
+}

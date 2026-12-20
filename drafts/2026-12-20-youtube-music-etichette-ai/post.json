@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-20-youtube-music-etichette-ai",
+  "kind": "news",
+  "created": "2026-12-20T06:30:00+01:00",
+  "story_key": "https://blog.youtube/news-and-events/youtube-music-ai-labels/",
+  "sources": [
+    {
+      "name": "YouTube Blog",
+      "url": "https://blog.youtube/news-and-events/youtube-music-ai-labels/"
+    },
+    {
+      "name": "The Bay Area Brief",
+      "url": "https://thebayareabrief.com/articles/youtube-music-ai-generated-song-labels-tags-rollout-music-partners-detection-no-filter-explained-dec-17-2026"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "YouTube Music ora *segnala i brani fatti con l'AI*",
+      "sub": "Ma per ora non puoi nasconderli.",
+      "image_prompt": "A vinyl record made of dark concrete on a pedestal, one groove glowing lime, the rest of the surface plain."
+    },
+    {
+      "type": "point",
+      "title": "Cosa vedi",
+      "body": "Accanto al nome dell'artista, nella schermata di riproduzione, compare un'etichetta \"AI\". Toccandola leggi che l'audio è stato modificato o generato con l'AI."
+    },
+    {
+      "type": "list",
+      "title": "Chi decide cosa è AI",
+      "items": [
+        "Le etichette discografiche dichiarano le proprie uscite",
+        "YouTube usa anche strumenti di rilevamento",
+        "L'etichetta è per i brani creati principalmente con AI generativa"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "I limiti",
+      "body": "L'etichetta compare in modo non uniforme: alcuni brani dello stesso artista l'hanno, altri no. E non c'è un filtro per escludere i brani AI da ricerche, playlist o consigli."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Tocca l'etichetta \"AI\" se un brano ti insospettisce",
+        "Niente etichetta non vuol dire per forza brano umano",
+        "Se vuoi evitarli, per ora devi saltarli a mano"
+      ]
+    }
+  ],
+  "caption": "YouTube Music ora mette l'etichetta \"AI\" sui brani fatti con l'AI.\n\nCompare accanto al nome dell'artista nella schermata di riproduzione. YouTube l'aveva annunciata il 14 ottobre; da metà dicembre si vede più spesso.\nLe segnalazioni arrivano dalle etichette discografiche e dagli strumenti di rilevamento di YouTube. Ma non è uniforme, e non c'è un filtro per nascondere questi brani.\n\nIn concreto: tocca l'etichetta per saperne di più, ma non fidarti ciecamente dell'assenza.\n\nVorresti un filtro per escluderli?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#youtubemusic",
+    "#musica",
+    "#google",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "YouTube Music ora segnala i brani fatti con l'AI.",
+    "Accanto al nome dell'artista compare un'etichetta AI. Toccandola leggi cosa significa.",
+    "La segnalazione arriva dalle etichette discografiche e dagli strumenti di YouTube.",
+    "Non è uniforme, e non puoi nascondere questi brani.",
+    "In concreto: tocca l'etichetta, ma senza etichetta non è detto che sia musica umana."
+  ]
+}
