@@ -2441,14 +2441,17 @@
       "media/2026-12-05-prompt-cv-annuncio/06.jpg"
     ],
     "kind": "prompt",
+    "media_id": "18106889657545907",
     "msg_id": 670,
+    "permalink": "https://www.instagram.com/p/DhOCBdKmsW9/",
+    "published_at": "2026-12-21T17:38:02+00:00",
     "reel": {
       "attempts": 3,
       "error": "Gemini TTS HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
       "status": "make_failed"
     },
     "sent_at": "2026-12-05T05:33:58+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-21T18:30:00+01:00"
   },
   "2026-12-06-crittografia-openai-anthropic": {
@@ -3537,7 +3540,7 @@
     "kind": "news",
     "msg_id": 1048,
     "sent_at": "2026-12-20T05:33:58+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-20-prompt-presentati-30-secondi": {
     "album": [
@@ -3561,7 +3564,7 @@
     "kind": "prompt",
     "msg_id": 1055,
     "sent_at": "2026-12-20T05:34:00+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-20-youtube-music-etichette-ai": {
     "album": [
@@ -3585,7 +3588,7 @@
     "kind": "news",
     "msg_id": 1062,
     "sent_at": "2026-12-20T05:34:01+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-21-miodottore-noa-nova": {
     "album": [
