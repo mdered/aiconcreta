@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-21-muse-video-2",
+  "kind": "tool",
+  "created": "2026-12-21T06:30:00+01:00",
+  "story_key": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+  "sources": [
+    {
+      "name": "Meta",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Muse crea *video di 30 secondi* con l'audio già dentro",
+      "sub": "Nuovo Muse Video 2 di Meta: cosa fa e dove si usa.",
+      "image_prompt": "A strip of film frames unrolling across a bare concrete floor, one frame glowing lime, empty space at the bottom."
+    },
+    {
+      "type": "point",
+      "title": "Cosa fa Muse Video 2",
+      "body": "Crea clip fino a 30 secondi con l'audio sincronizzato alle immagini. Da una sola richiesta può costruire un video con più scene."
+    },
+    {
+      "type": "list",
+      "title": "Cosa puoi chiedere",
+      "items": [
+        "Allungare una clip, mantenendo movimento, luce e audio",
+        "Usare un'immagine o un video come riferimento per lo stile",
+        "Scegliere un fotogramma e chiedere modifiche in quel punto"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Dove si usa",
+      "body": "Il posto principale è Muse, oltre a Meta AI. Su Instagram una foto diventa un breve video per le Stories. Muse Image 2, per le immagini, funziona anche nella chat di Meta AI su WhatsApp e Messenger."
+    },
+    {
+      "type": "point",
+      "title": "Etichetta e limiti",
+      "body": "Video e immagini hanno Content Seal, una filigrana invisibile che li segnala come fatti con l'AI quando li condividi sulle app Meta. Meta non indica prezzo né paesi."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Provalo in Muse: descrivi la scena, poi parti da un'immagine se vuoi un certo stile",
+        "Condividi solo video che dichiari fatti con l'AI",
+        "Controlla in app cosa è disponibile per te: Meta non indica i paesi"
+      ]
+    }
+  ],
+  "caption": "Meta ha lanciato Muse Video 2: clip fino a 30 secondi, con l'audio già dentro.\n\nDa una richiesta può costruire un video con più scene. Puoi allungare una clip, usare un'immagine come riferimento o cambiare un singolo fotogramma.\n\nSi usa in Muse e Meta AI. Su Instagram una foto diventa un video per le Stories. Tutto porta un'etichetta invisibile (Content Seal) che lo segnala come AI.\n\nIn concreto: provalo in Muse e controlla in app cosa è disponibile per te.\n\nPer cosa useresti un video di 30 secondi fatto con l'AI?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#meta",
+    "#muse",
+    "#video",
+    "#instagram"
+  ],
+  "voiceover": [
+    "Meta ha lanciato Muse Video 2: clip fino a trenta secondi, con l'audio già dentro.",
+    "Da una sola richiesta crea un video con più scene.",
+    "Puoi allungare una clip, o usare un'immagine come riferimento per lo stile.",
+    "Si usa in Muse e Meta AI. Su Instagram una foto diventa un breve video per le Stories.",
+    "Ogni video porta una filigrana invisibile che lo segnala come fatto con l'AI.",
+    "In concreto: provalo in Muse e controlla in app cosa è disponibile per te."
+  ]
+}

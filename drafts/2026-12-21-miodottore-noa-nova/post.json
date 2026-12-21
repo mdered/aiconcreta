@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-21-miodottore-noa-nova",
+  "kind": "italia",
+  "created": "2026-12-21T06:30:00+01:00",
+  "story_key": "https://www.01health.it/tecnologie/intelligenza-artificiale/miodottore-noa-evidence-nova-ai-sanita/",
+  "sources": [
+    {
+      "name": "01Health",
+      "url": "https://www.01health.it/tecnologie/intelligenza-artificiale/miodottore-noa-evidence-nova-ai-sanita/"
+    },
+    {
+      "name": "Panorama",
+      "url": "https://www.panorama.it/lifestyle/salute/miodottore-porta-lai-nello-studio-medico-noa-cerca-il-medico-decide"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "MioDottore porta l'*AI nello studio* del medico",
+      "sub": "NOA per i medici oggi, NOVA per i pazienti nel 2027.",
+      "image_prompt": "A white coat hanging next to a glowing lime lamp on a bare concrete wall, a small empty wooden desk below."
+    },
+    {
+      "type": "point",
+      "title": "NOA Evidence, per i medici",
+      "body": "Il medico fa una domanda in italiano e l'AI cerca studi e linee guida cliniche. Ogni risposta rimanda alle fonti originali. La decisione resta del medico."
+    },
+    {
+      "type": "list",
+      "title": "Gli altri servizi NOA",
+      "items": [
+        "NOA Notes (dal 2024): trascrive la visita e prepara il riepilogo",
+        "NOA Booking (dal 2025): risponde al telefono e gestisce le prenotazioni",
+        "Il medico deve controllare il riepilogo prima di usarlo"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "NOVA, per i pazienti (2027)",
+      "body": "Sarà dentro l'app MioDottore: prenotare visite, tenere in ordine referti e controlli, anche per i familiari. Spiegherà gli esami in modo semplice. Non fa diagnosi."
+    },
+    {
+      "type": "point",
+      "title": "I numeri dichiarati",
+      "body": "Con NOA Booking, i medici di famiglia clienti gestiscono oltre il 50% delle prenotazioni col sistema: 70.000 chiamate al mese. Evidence riceve quasi 1.000 domande a settimana."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se il medico usa NOA Notes, la registrazione parte solo con il tuo consenso",
+        "NOVA arriva nel 2027: per ora l'app serve per prenotare e ricevere promemoria",
+        "Un'AI sanitaria organizza e spiega: la diagnosi resta del medico"
+      ]
+    }
+  ],
+  "caption": "MioDottore porta l'AI nello studio del medico, e nel 2027 anche sul tuo telefono.\n\nPer i medici c'è NOA: Evidence cerca studi e linee guida citando le fonti, Notes riassume la visita, Booking risponde al telefono.\n\nPer i pazienti arriva NOVA nel 2027: prenotazioni, referti in ordine, anche per i familiari. Non fa diagnosi.\n\nIn concreto: la registrazione della visita parte solo con il tuo consenso, e la decisione resta al medico.\n\nUseresti un'app con l'AI per tenere in ordine i referti di casa?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#sanità",
+    "#miodottore",
+    "#salute",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "MioDottore porta l'AI nello studio del medico. E nel 2027 anche sul tuo telefono.",
+    "Per i medici c'è NOA Evidence: cerca studi e linee guida e indica sempre le fonti.",
+    "Ci sono anche NOA Notes, che prepara il riepilogo della visita, e NOA Booking, che risponde al telefono.",
+    "Per i pazienti arriva NOVA nel 2027. Ti aiuta a tenere in ordine referti e controlli, anche per i familiari.",
+    "Non fa diagnosi: quella resta al medico.",
+    "In concreto: la registrazione della visita parte solo con il tuo consenso."
+  ]
+}
