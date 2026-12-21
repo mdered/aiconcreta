@@ -3583,5 +3583,83 @@
     "msg_id": 1062,
     "sent_at": "2026-12-20T05:34:01+00:00",
     "status": "sent"
+  },
+  "2026-12-21-miodottore-noa-nova": {
+    "album": [
+      1066,
+      1067,
+      1068,
+      1069,
+      1070,
+      1071,
+      1072
+    ],
+    "created": "2026-12-21T06:30:00+01:00",
+    "hash": "1343e4887c66085e176f29ed1e5d2a5dcaf4c535c9daffb98377962f8fc88a8d",
+    "images": [
+      "media/2026-12-21-miodottore-noa-nova/01.jpg",
+      "media/2026-12-21-miodottore-noa-nova/02.jpg",
+      "media/2026-12-21-miodottore-noa-nova/03.jpg",
+      "media/2026-12-21-miodottore-noa-nova/04.jpg",
+      "media/2026-12-21-miodottore-noa-nova/05.jpg",
+      "media/2026-12-21-miodottore-noa-nova/06.jpg",
+      "media/2026-12-21-miodottore-noa-nova/07.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 1073,
+    "sent_at": "2026-12-21T05:34:21+00:00",
+    "status": "sent"
+  },
+  "2026-12-21-muse-video-2": {
+    "album": [
+      1074,
+      1075,
+      1076,
+      1077,
+      1078,
+      1079,
+      1080
+    ],
+    "created": "2026-12-21T06:30:00+01:00",
+    "hash": "7cd74e74a471596ea29f5e0e7f6b2ae563681d43a284cbedc0f4c1dc67326d59",
+    "images": [
+      "media/2026-12-21-muse-video-2/01.jpg",
+      "media/2026-12-21-muse-video-2/02.jpg",
+      "media/2026-12-21-muse-video-2/03.jpg",
+      "media/2026-12-21-muse-video-2/04.jpg",
+      "media/2026-12-21-muse-video-2/05.jpg",
+      "media/2026-12-21-muse-video-2/06.jpg",
+      "media/2026-12-21-muse-video-2/07.jpg"
+    ],
+    "kind": "tool",
+    "msg_id": 1081,
+    "sent_at": "2026-12-21T05:34:23+00:00",
+    "status": "sent"
+  },
+  "2026-12-21-openai-eim1-agenti": {
+    "album": [
+      1082,
+      1083,
+      1084,
+      1085,
+      1086,
+      1087,
+      1088
+    ],
+    "created": "2026-12-21T06:30:00+01:00",
+    "hash": "e7a307def2fe502fa2062f50581169fd8098bf4e89ece4197b2f55da62cdb08c",
+    "images": [
+      "media/2026-12-21-openai-eim1-agenti/01.jpg",
+      "media/2026-12-21-openai-eim1-agenti/02.jpg",
+      "media/2026-12-21-openai-eim1-agenti/03.jpg",
+      "media/2026-12-21-openai-eim1-agenti/04.jpg",
+      "media/2026-12-21-openai-eim1-agenti/05.jpg",
+      "media/2026-12-21-openai-eim1-agenti/06.jpg",
+      "media/2026-12-21-openai-eim1-agenti/07.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1089,
+    "sent_at": "2026-12-21T05:34:25+00:00",
+    "status": "sent"
   }
 }
