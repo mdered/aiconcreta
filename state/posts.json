@@ -3667,5 +3667,77 @@
     "msg_id": 1089,
     "sent_at": "2026-12-21T05:34:25+00:00",
     "status": "sent"
+  },
+  "2026-12-22-claude-5-6-3d": {
+    "album": [
+      1092,
+      1093,
+      1094,
+      1095,
+      1096,
+      1097
+    ],
+    "created": "2026-12-22T06:30:00+01:00",
+    "hash": "7e4084a11d023abe175578de5d868fcc64dafd00c884dd955e0f11657d98fdcd",
+    "images": [
+      "media/2026-12-22-claude-5-6-3d/01.jpg",
+      "media/2026-12-22-claude-5-6-3d/02.jpg",
+      "media/2026-12-22-claude-5-6-3d/03.jpg",
+      "media/2026-12-22-claude-5-6-3d/04.jpg",
+      "media/2026-12-22-claude-5-6-3d/05.jpg",
+      "media/2026-12-22-claude-5-6-3d/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1098,
+    "sent_at": "2026-12-22T05:33:47+00:00",
+    "status": "sent"
+  },
+  "2026-12-22-prompt-recensione-negativa": {
+    "album": [
+      1099,
+      1100,
+      1101,
+      1102,
+      1103,
+      1104
+    ],
+    "created": "2026-12-22T06:30:00+01:00",
+    "hash": "06d6336a6567e6b3eae3f9ea1b2e1dd4a84ccd106b0afb79445336fb47b9c25c",
+    "images": [
+      "media/2026-12-22-prompt-recensione-negativa/01.jpg",
+      "media/2026-12-22-prompt-recensione-negativa/02.jpg",
+      "media/2026-12-22-prompt-recensione-negativa/03.jpg",
+      "media/2026-12-22-prompt-recensione-negativa/04.jpg",
+      "media/2026-12-22-prompt-recensione-negativa/05.jpg",
+      "media/2026-12-22-prompt-recensione-negativa/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 1105,
+    "sent_at": "2026-12-22T05:33:48+00:00",
+    "status": "sent"
+  },
+  "2026-12-22-proton-translate": {
+    "album": [
+      1106,
+      1107,
+      1108,
+      1109,
+      1110,
+      1111
+    ],
+    "created": "2026-12-22T06:30:00+01:00",
+    "hash": "9e8698f519da0426ec46db1f566cd7e00a399a4ebeff2ea081158e992eaa3156",
+    "images": [
+      "media/2026-12-22-proton-translate/01.jpg",
+      "media/2026-12-22-proton-translate/02.jpg",
+      "media/2026-12-22-proton-translate/03.jpg",
+      "media/2026-12-22-proton-translate/04.jpg",
+      "media/2026-12-22-proton-translate/05.jpg",
+      "media/2026-12-22-proton-translate/06.jpg"
+    ],
+    "kind": "tool",
+    "msg_id": 1112,
+    "sent_at": "2026-12-22T05:33:50+00:00",
+    "status": "sent"
   }
 }
