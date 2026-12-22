@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-22-prompt-recensione-negativa",
+  "kind": "prompt",
+  "created": "2026-12-22T06:30:00+01:00",
+  "story_key": "evergreen:prompt-recensione-negativa",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Una recensione negativa? *Rispondi con calma*",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A single crumpled paper ball on a concrete table next to a smooth folded paper, lime light from the side."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Una recensione ingiusta fa arrabbiare. Rispondere di getto peggiora le cose. La risposta la leggono anche i futuri clienti."
+    },
+    {
+      "type": "prompt",
+      "title": "Incolla la recensione, poi questo:",
+      "prompt": "Sei il responsabile della comunicazione di un'attività. Qui sopra c'è una recensione negativa.\nScrivi una risposta pubblica di massimo 80 parole:\n1. Ringrazia e riconosci il disagio\n2. Non dare colpe e non essere sulla difensiva\n3. Proponi un passo concreto per risolvere\nTono calmo e cordiale, in italiano. Non inventare fatti che non ho scritto."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Fissi lunghezza e struttura",
+        "Il tono è definito: calmo, senza difese",
+        "\"Non inventare fatti\" evita promesse false"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Aspetta un'ora prima di pubblicare e rileggi",
+        "Controlla che ogni fatto e ogni promessa sia vero",
+        "Offri di continuare in privato"
+      ]
+    }
+  ],
+  "caption": "Una recensione negativa ti ha rovinato la giornata?\n\nCopia il prompt dalla slide 3 e incollalo dopo il testo della recensione: ottieni una risposta calma, breve e con un passo concreto.\n\nIn concreto: rileggi sempre i fatti prima di pubblicare.\n\nCome rispondi tu alle critiche online?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#lavoro",
+    "#pmi"
+  ],
+  "voiceover": [
+    "Una recensione negativa ti ha fatto arrabbiare? Fatti aiutare a rispondere con calma.",
+    "Rispondere di getto peggiora le cose, e la risposta la leggono anche i futuri clienti.",
+    "Incolla la recensione e chiedi una risposta di massimo ottanta parole, che ringrazi e proponga un passo concreto.",
+    "Funziona perché fissi lunghezza, struttura e tono.",
+    "In concreto: controlla ogni fatto prima di pubblicare, e offri di continuare in privato."
+  ]
+}

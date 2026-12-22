@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-22-claude-5-6-3d",
+  "kind": "news",
+  "created": "2026-12-22T06:30:00+01:00",
+  "story_key": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "sources": [
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Claude crea *modelli 3D* e Sonnet 5.6 è gratis",
+      "sub": "Anthropic ha lanciato Opus 5.6 e Sonnet 5.6.",
+      "image_prompt": "A small matte black 3D-printed winged figurine on a concrete workbench, a single lime light tracing its outline."
+    },
+    {
+      "type": "point",
+      "title": "Sonnet 5.6 è il modello base gratuito",
+      "body": "Sonnet 5.6 è ora il modello predefinito sul piano Free di claude.ai. Opus 5.6, il modello più potente, è nei piani a pagamento."
+    },
+    {
+      "type": "point",
+      "title": "Nuovo: le 3D Builds",
+      "body": "Descrivi un oggetto e Claude costruisce un modello 3D. Poi lo affini a parole e lo esporti per costruirlo o stamparlo in 3D."
+    },
+    {
+      "type": "list",
+      "title": "Cosa non cambia",
+      "items": [
+        "I prezzi per sviluppatori restano uguali ai modelli 5.5",
+        "Fino al 3 gennaio limiti d'uso fino a 2x sui piani a pagamento idonei",
+        "Alcune richieste sensibili passano a un modello precedente"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se usi Claude gratis, ora hai Sonnet 5.6 senza fare nulla",
+        "Prova una 3D Build: descrivi un oggetto semplice e guarda cosa esce",
+        "Con un piano a pagamento, approfitta dei limiti raddoppiati fino al 3 gennaio"
+      ]
+    }
+  ],
+  "caption": "Claude ora crea modelli 3D, e Sonnet 5.6 è il modello gratuito.\n\nAnthropic ha lanciato Opus 5.6 e Sonnet 5.6 a prezzi invariati. Sonnet 5.6 è il modello predefinito sul piano Free.\n\nLe nuove 3D Builds ti fanno descrivere un oggetto, affinarlo e poi esportarlo per costruirlo o stamparlo in 3D.\n\nIn concreto: se hai un piano a pagamento, fino al 3 gennaio i limiti d'uso arrivano fino al doppio.\n\nQuale oggetto faresti stampare in 3D?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#claude",
+    "#anthropic",
+    "#stampa3d",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "Claude adesso crea modelli 3D. E Sonnet 5.6 è il modello gratuito.",
+    "Sonnet 5.6 è il nuovo modello predefinito del piano Free. Opus 5.6 è nei piani a pagamento.",
+    "Con le 3D Builds descrivi un oggetto, lo affini a parole e lo esporti per stamparlo in 3D.",
+    "I prezzi per gli sviluppatori restano uguali. Fino al 3 gennaio, i limiti d'uso sono fino al doppio sui piani a pagamento idonei.",
+    "In concreto: se usi Claude gratis, hai già Sonnet 5.6. Prova a descrivere un oggetto semplice."
+  ]
+}
