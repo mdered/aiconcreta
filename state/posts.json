@@ -3729,6 +3729,7 @@
       1111
     ],
     "created": "2026-12-22T06:30:00+01:00",
+    "decided_at": "2026-12-22T11:36:32+00:00",
     "hash": "9e8698f519da0426ec46db1f566cd7e00a399a4ebeff2ea081158e992eaa3156",
     "images": [
       "media/2026-12-22-proton-translate/01.jpg",
@@ -3740,7 +3741,14 @@
     ],
     "kind": "tool",
     "msg_id": 1112,
+    "reel": {
+      "msg_id": 1116,
+      "status": "scheduled",
+      "video": "media/2026-12-22-proton-translate/reel.mp4",
+      "when": "2026-12-24T13:00:00+01:00"
+    },
     "sent_at": "2026-12-22T05:33:50+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-24T12:30:00+01:00"
   }
 }
