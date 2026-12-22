@@ -3604,6 +3604,7 @@
       1072
     ],
     "created": "2026-12-21T06:30:00+01:00",
+    "decided_at": "2026-12-22T12:01:19+00:00",
     "hash": "1343e4887c66085e176f29ed1e5d2a5dcaf4c535c9daffb98377962f8fc88a8d",
     "images": [
       "media/2026-12-21-miodottore-noa-nova/01.jpg",
@@ -3616,8 +3617,15 @@
     ],
     "kind": "italia",
     "msg_id": 1073,
+    "reel": {
+      "msg_id": 1117,
+      "status": "scheduled",
+      "video": "media/2026-12-21-miodottore-noa-nova/reel.mp4",
+      "when": "2026-12-24T21:00:00+01:00"
+    },
     "sent_at": "2026-12-21T05:34:21+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-24T18:30:00+01:00"
   },
   "2026-12-21-muse-video-2": {
     "album": [
@@ -3630,6 +3638,7 @@
       1080
     ],
     "created": "2026-12-21T06:30:00+01:00",
+    "decided_at": "2026-12-22T12:01:20+00:00",
     "hash": "7cd74e74a471596ea29f5e0e7f6b2ae563681d43a284cbedc0f4c1dc67326d59",
     "images": [
       "media/2026-12-21-muse-video-2/01.jpg",
@@ -3643,7 +3652,8 @@
     "kind": "tool",
     "msg_id": 1081,
     "sent_at": "2026-12-21T05:34:23+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-25T12:30:00+01:00"
   },
   "2026-12-21-openai-eim1-agenti": {
     "album": [
@@ -3656,6 +3666,7 @@
       1088
     ],
     "created": "2026-12-21T06:30:00+01:00",
+    "decided_at": "2026-12-22T12:01:25+00:00",
     "hash": "e7a307def2fe502fa2062f50581169fd8098bf4e89ece4197b2f55da62cdb08c",
     "images": [
       "media/2026-12-21-openai-eim1-agenti/01.jpg",
@@ -3669,7 +3680,8 @@
     "kind": "news",
     "msg_id": 1089,
     "sent_at": "2026-12-21T05:34:25+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-25T18:30:00+01:00"
   },
   "2026-12-22-claude-5-6-3d": {
     "album": [
@@ -3681,6 +3693,7 @@
       1097
     ],
     "created": "2026-12-22T06:30:00+01:00",
+    "decided_at": "2026-12-22T12:01:26+00:00",
     "hash": "7e4084a11d023abe175578de5d868fcc64dafd00c884dd955e0f11657d98fdcd",
     "images": [
       "media/2026-12-22-claude-5-6-3d/01.jpg",
@@ -3693,7 +3706,8 @@
     "kind": "news",
     "msg_id": 1098,
     "sent_at": "2026-12-22T05:33:47+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-26T12:30:00+01:00"
   },
   "2026-12-22-prompt-recensione-negativa": {
     "album": [
@@ -3705,6 +3719,7 @@
       1104
     ],
     "created": "2026-12-22T06:30:00+01:00",
+    "decided_at": "2026-12-22T12:01:27+00:00",
     "hash": "06d6336a6567e6b3eae3f9ea1b2e1dd4a84ccd106b0afb79445336fb47b9c25c",
     "images": [
       "media/2026-12-22-prompt-recensione-negativa/01.jpg",
@@ -3717,7 +3732,8 @@
     "kind": "prompt",
     "msg_id": 1105,
     "sent_at": "2026-12-22T05:33:48+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-26T18:30:00+01:00"
   },
   "2026-12-22-proton-translate": {
     "album": [
