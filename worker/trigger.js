@@ -3,7 +3,7 @@
 //   - within a minute of a Telegram tap or message (getWebhookInfo only counts pending updates; it never reads or
 //     confirms them, so no tap can be lost here: the pipeline still reads them with getUpdates);
 //   - every 10 minutes anyway (publishing at 12:30 / 18:30, new drafts, expiry).
-// It never starts a second run while one is queued or running.
+// It never starts a second run while one is queued or running (runs older than 30 minutes are ignored as stuck).
 // Secrets: TELEGRAM_TOKEN, GITHUB_TOKEN (fine-grained, this repo only, Actions: read and write).
 
 const REPO = "mdered/aiconcreta";
@@ -29,11 +29,16 @@ async function pendingTaps(env) {
   return (await r.json()).result.pending_update_count || 0;
 }
 
+// A run counts as busy only for 30 minutes: a real run takes 1-3 minutes, and GitHub sometimes leaves a ghost run
+// "queued" forever (one from 7/12 can't be cancelled or deleted); without this limit the trigger would stop for good.
+const STALE_MS = 30 * 60 * 1000;
+
 async function busy(env) {
   for (const status of ["queued", "in_progress"]) {
-    const r = await github(env, `/runs?status=${status}&per_page=1`);
+    const r = await github(env, `/runs?status=${status}&per_page=10`);
     if (!r.ok) throw new Error(`GitHub runs ${r.status}`);
-    if ((await r.json()).total_count > 0) return true;
+    const runs = (await r.json()).workflow_runs || [];
+    if (runs.some((run) => Date.now() - Date.parse(run.created_at) < STALE_MS)) return true;
   }
   return false;
 }
