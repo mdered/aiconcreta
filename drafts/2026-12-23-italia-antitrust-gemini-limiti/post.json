@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-23-italia-antitrust-gemini-limiti",
+  "kind": "italia",
+  "created": "2026-12-23T06:30:00+01:00",
+  "story_key": "https://agcm.it/media/comunicati-stampa/2026/12/PS13224-PS13238",
+  "sources": [
+    {
+      "name": "AGCM",
+      "url": "https://agcm.it/media/comunicati-stampa/2026/12/PS13224-PS13238"
+    },
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/abbonamenti-ai-lantitrust-apre-un-fronte-sui-limiti-dei-chatbot/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "L'Antitrust indaga sui *limiti di Gemini* a pagamento",
+      "sub": "Istruttoria su Google per gli abbonamenti AI.",
+      "image_prompt": "A measuring tape stretched along a concrete slab, one lime light on the numbers, an empty dark floor below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa ha fatto l'AGCM",
+      "body": "Il 21 dicembre 2026 l'Autorità garante della concorrenza e del mercato ha avviato un'istruttoria su Google Ireland. Riguarda gli abbonamenti AI che includono Gemini."
+    },
+    {
+      "type": "list",
+      "title": "Cosa contesta",
+      "items": [
+        "Le informazioni sui limiti d'uso non sarebbero complete né chiare",
+        "Non si capirebbero bene le differenze tra i piani",
+        "Un nuovo calcolo dei limiti, basato sulle risorse per richiesta, avrebbe ridotto l'uso",
+        "Nessun preavviso adeguato, né diritto di recesso o di restare alle condizioni originali"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Non è ancora una condanna",
+      "body": "È l'apertura di un procedimento: l'Autorità parla di possibili pratiche commerciali scorrette, che non sono ancora accertate."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se paghi Gemini, rileggi le condizioni del tuo piano e la pagina dei limiti",
+        "Conserva le email con cui Google ti comunica le modifiche",
+        "Vuoi segnalare un problema? Il sito dell'AGCM ha la pagina \"Segnalare pratiche scorrette\""
+      ]
+    }
+  ],
+  "caption": "L'Antitrust ha aperto un'istruttoria sui limiti d'uso di Gemini a pagamento.\n\nIl 21 dicembre l'AGCM ha avviato il procedimento su Google Ireland: secondo l'Autorità, le informazioni sui limiti non sarebbero chiare e un nuovo sistema di calcolo avrebbe ridotto l'uso del servizio senza preavviso adeguato né diritto di recesso.\n\nÈ solo l'apertura del procedimento: nulla è ancora accertato.\n\nIn concreto: se hai un piano a pagamento, rileggi le condizioni e conserva le comunicazioni di Google.\n\nSai davvero quanti messaggi ti spettano nel tuo abbonamento AI?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#gemini",
+    "#google",
+    "#antitrust",
+    "#consumatori"
+  ],
+  "voiceover": [
+    "L'Antitrust italiana ha aperto un'istruttoria su Google per i limiti di Gemini a pagamento.",
+    "Il ventuno dicembre l'Autorità ha avviato il procedimento su Google Ireland, per gli abbonamenti AI con Gemini.",
+    "Contesta informazioni poco chiare sui limiti e un nuovo calcolo che avrebbe ridotto l'uso, senza preavviso adeguato.",
+    "Non è ancora una condanna: sono possibili pratiche scorrette, non accertate.",
+    "In concreto: se paghi Gemini, rileggi le condizioni e conserva le email di Google."
+  ]
+}

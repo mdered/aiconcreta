@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-23-muse-network-agenti",
+  "kind": "news",
+  "created": "2026-12-23T06:30:00+01:00",
+  "story_key": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+    },
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Il tuo Muse può *accordarsi col Muse* dei tuoi amici",
+      "sub": "Meta lancia Muse Network.",
+      "image_prompt": "Two small lime lamps on a concrete table connected by a thin glowing wire, dark empty space below."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è Muse Network",
+      "body": "Muse è l'agente AI di Meta. Con Muse Network lo colleghi ai Muse di persone di cui ti fidi: partner, amici, familiari. Gli agenti si parlano al posto vostri."
+    },
+    {
+      "type": "list",
+      "title": "Cosa possono fare",
+      "items": [
+        "Confrontare i calendari",
+        "Fare piani in base agli interessi comuni",
+        "Organizzare un passaggio o cambiare un viaggio",
+        "Condividere \"spazi\": liste della spesa, planner di viaggio, bacheche"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Come ti controlli",
+      "items": [
+        "Il canale tra gli agenti è cifrato, dice Meta",
+        "Muse decide cosa condividere in base al rapporto: più con un partner, meno con un collega",
+        "Per andare oltre i limiti, Muse ti chiede l'ok",
+        "Puoi seguire la conversazione in tempo reale"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Lo trovi nel menu laterale dell'app Muse, oppure chiedi a Muse di invitare qualcuno",
+        "Prima di collegare un collega, controlla cosa Muse può condividere",
+        "Meta dice che arriverà ovunque sia disponibile Muse"
+      ]
+    }
+  ],
+  "caption": "Il tuo agente AI può ora accordarsi con quello dei tuoi amici.\n\nMeta ha lanciato Muse Network: colleghi il tuo Muse a quelli di persone di cui ti fidi, e loro confrontano calendari, fanno piani e organizzano passaggi.\n\nIl canale è cifrato, secondo Meta. Muse ti chiede l'ok per condividere di più e puoi seguire la conversazione in tempo reale.\n\nIn concreto: prima di collegare un collega, controlla cosa Muse può condividere.\n\nLasceresti che un agente organizzi la cena con gli amici al posto tuo?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#meta",
+    "#muse",
+    "#agentiai",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "Il tuo agente AI può ora accordarsi con quello dei tuoi amici. Lo ha lanciato Meta.",
+    "Si chiama Muse Network: colleghi il tuo Muse a quelli di persone di cui ti fidi.",
+    "Gli agenti confrontano i calendari e fanno piani in base agli interessi comuni.",
+    "Meta dice che il canale è cifrato. Per condividere di più, Muse chiede il tuo ok.",
+    "In concreto: prima di collegare un collega, controlla cosa Muse può condividere."
+  ]
+}

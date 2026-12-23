@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-23-prompt-auguri-natale",
+  "kind": "prompt",
+  "created": "2026-12-23T06:30:00+01:00",
+  "story_key": "evergreen:prompt-auguri-natale",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Auguri di Natale *che non sembrano copiati*",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A blank folded card standing on a concrete shelf, a single lime light beside it, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "I messaggi di auguri \"fotocopia\" si notano. Un messaggio breve, con un dettaglio vero, vale molto di più."
+    },
+    {
+      "type": "prompt",
+      "title": "Compila le parentesi, poi incolla:",
+      "prompt": "Scrivi un messaggio di auguri di Natale per [nome], che è [cliente / collega / amica / zio].\nUn dettaglio vero da citare: [es. mi ha aiutato con il trasloco].\nMassimo 40 parole, tono [caldo / professionale], in italiano.\nNiente frasi fatte come \"serene feste\". Non inventare altri fatti.\nDammi 3 versioni diverse."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Il dettaglio vero rende il messaggio personale",
+        "Il limite di parole evita testi pomposi",
+        "Vietando le frasi fatte, eviti il copia e incolla",
+        "Tre versioni: scegli e ritocca"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Cambia le parentesi per ogni persona: ci vuole un minuto",
+        "Rileggi e aggiungi una parola tua prima di inviare",
+        "Evita di mettere dati riservati: basta un nome di battesimo"
+      ]
+    }
+  ],
+  "caption": "Auguri di Natale che sembrano scritti da te, non copiati.\n\nCopia il prompt dalla slide 3, compila le parentesi con il nome e un dettaglio vero, e ricevi tre versioni brevi tra cui scegliere.\n\nIn concreto: rileggi e aggiungi una parola tua prima di inviare.\n\nA chi scriverai l'augurio più difficile quest'anno?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#natale",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "Auguri di Natale che non sembrano copiati? Si può fare in un minuto.",
+    "I messaggi fotocopia si notano. Ne basta uno breve, con un dettaglio vero.",
+    "Scrivi all'AI per chi è il messaggio, un fatto vero da citare, e il limite di quaranta parole.",
+    "Funziona perché vieti le frasi fatte e chiedi tre versioni.",
+    "In concreto: aggiungi una parola tua prima di inviare."
+  ]
+}
