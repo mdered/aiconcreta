@@ -3793,5 +3793,77 @@
     "sent_at": "2026-12-22T05:33:50+00:00",
     "status": "scheduled",
     "when": "2026-12-24T12:30:00+01:00"
+  },
+  "2026-12-23-italia-antitrust-gemini-limiti": {
+    "album": [
+      1123,
+      1124,
+      1125,
+      1126,
+      1127,
+      1128
+    ],
+    "created": "2026-12-23T06:30:00+01:00",
+    "hash": "06fd9224269d511d936f0ccff4b3251ab69f4e81ab2fddaf7e399cb8ae0a39ee",
+    "images": [
+      "media/2026-12-23-italia-antitrust-gemini-limiti/01.jpg",
+      "media/2026-12-23-italia-antitrust-gemini-limiti/02.jpg",
+      "media/2026-12-23-italia-antitrust-gemini-limiti/03.jpg",
+      "media/2026-12-23-italia-antitrust-gemini-limiti/04.jpg",
+      "media/2026-12-23-italia-antitrust-gemini-limiti/05.jpg",
+      "media/2026-12-23-italia-antitrust-gemini-limiti/06.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 1129,
+    "sent_at": "2026-12-23T05:34:05+00:00",
+    "status": "sent"
+  },
+  "2026-12-23-muse-network-agenti": {
+    "album": [
+      1130,
+      1131,
+      1132,
+      1133,
+      1134,
+      1135
+    ],
+    "created": "2026-12-23T06:30:00+01:00",
+    "hash": "b0bc1a4777d366b1802b64aebb5eee979e52ba5d63e00cc0192015f255cb87ff",
+    "images": [
+      "media/2026-12-23-muse-network-agenti/01.jpg",
+      "media/2026-12-23-muse-network-agenti/02.jpg",
+      "media/2026-12-23-muse-network-agenti/03.jpg",
+      "media/2026-12-23-muse-network-agenti/04.jpg",
+      "media/2026-12-23-muse-network-agenti/05.jpg",
+      "media/2026-12-23-muse-network-agenti/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1136,
+    "sent_at": "2026-12-23T05:34:06+00:00",
+    "status": "sent"
+  },
+  "2026-12-23-prompt-auguri-natale": {
+    "album": [
+      1137,
+      1138,
+      1139,
+      1140,
+      1141,
+      1142
+    ],
+    "created": "2026-12-23T06:30:00+01:00",
+    "hash": "112359de3c2ba8abc1ae2382c9f3b43ddf68b828c0a4a206c1f4fbce310b2d2f",
+    "images": [
+      "media/2026-12-23-prompt-auguri-natale/01.jpg",
+      "media/2026-12-23-prompt-auguri-natale/02.jpg",
+      "media/2026-12-23-prompt-auguri-natale/03.jpg",
+      "media/2026-12-23-prompt-auguri-natale/04.jpg",
+      "media/2026-12-23-prompt-auguri-natale/05.jpg",
+      "media/2026-12-23-prompt-auguri-natale/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 1143,
+    "sent_at": "2026-12-23T05:34:07+00:00",
+    "status": "sent"
   }
 }
