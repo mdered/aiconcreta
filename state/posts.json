@@ -2543,14 +2543,17 @@
       "media/2026-12-06-youtube-brani-ai-compensi/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18083051954574534",
     "msg_id": 694,
+    "permalink": "https://www.instagram.com/p/DhSiPPiFJx0/",
+    "published_at": "2026-12-23T11:36:29+00:00",
     "reel": {
       "attempts": 3,
       "error": "Gemini HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
       "status": "make_failed"
     },
     "sent_at": "2026-12-06T05:32:27+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-23T12:30:00+01:00"
   },
   "2026-12-07-chatgpt-voce-gpt-live": {
