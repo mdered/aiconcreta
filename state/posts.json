@@ -2607,8 +2607,11 @@
     "permalink": "https://www.instagram.com/p/DhTLZoSCUm8/",
     "published_at": "2026-12-23T17:36:11+00:00",
     "reel": {
+      "media_id": "17872264935695385",
       "msg_id": 728,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhTcZikBlEW/",
+      "published_at": "2026-12-23T20:05:03+00:00",
+      "status": "published",
       "video": "media/2026-12-07-pangram-rilevatore-ai/reel.mp4",
       "when": "2026-12-23T21:00:00+01:00"
     },
