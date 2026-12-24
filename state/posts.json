@@ -3819,6 +3819,7 @@
       1128
     ],
     "created": "2026-12-23T06:30:00+01:00",
+    "decided_at": "2026-12-24T13:09:26+00:00",
     "hash": "06fd9224269d511d936f0ccff4b3251ab69f4e81ab2fddaf7e399cb8ae0a39ee",
     "images": [
       "media/2026-12-23-italia-antitrust-gemini-limiti/01.jpg",
@@ -3830,8 +3831,15 @@
     ],
     "kind": "italia",
     "msg_id": 1129,
+    "reel": {
+      "msg_id": 1170,
+      "status": "scheduled",
+      "video": "media/2026-12-23-italia-antitrust-gemini-limiti/reel.mp4",
+      "when": "2026-12-27T13:00:00+01:00"
+    },
     "sent_at": "2026-12-23T05:34:05+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-27T12:30:00+01:00"
   },
   "2026-12-23-muse-network-agenti": {
     "album": [
@@ -3843,6 +3851,7 @@
       1135
     ],
     "created": "2026-12-23T06:30:00+01:00",
+    "decided_at": "2026-12-24T13:09:28+00:00",
     "hash": "b0bc1a4777d366b1802b64aebb5eee979e52ba5d63e00cc0192015f255cb87ff",
     "images": [
       "media/2026-12-23-muse-network-agenti/01.jpg",
@@ -3855,7 +3864,8 @@
     "kind": "news",
     "msg_id": 1136,
     "sent_at": "2026-12-23T05:34:06+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-27T18:30:00+01:00"
   },
   "2026-12-23-prompt-auguri-natale": {
     "album": [
@@ -3867,6 +3877,7 @@
       1142
     ],
     "created": "2026-12-23T06:30:00+01:00",
+    "decided_at": "2026-12-24T13:09:30+00:00",
     "hash": "112359de3c2ba8abc1ae2382c9f3b43ddf68b828c0a4a206c1f4fbce310b2d2f",
     "images": [
       "media/2026-12-23-prompt-auguri-natale/01.jpg",
@@ -3879,7 +3890,8 @@
     "kind": "prompt",
     "msg_id": 1143,
     "sent_at": "2026-12-23T05:34:07+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-28T12:30:00+01:00"
   },
   "2026-12-24-claude-artifact-webcam": {
     "album": [
