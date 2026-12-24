@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-24-prompt-obiettivi-2027",
+  "kind": "prompt",
+  "created": "2026-12-24T06:30:00+01:00",
+  "story_key": "evergreen:prompt-obiettivi-2027",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Obiettivi per il 2027? *Fatti aiutare* a sceglierne tre",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "Three small concrete blocks in a row on a dark surface, the last one lit by a single lime light, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "A fine anno la lista dei buoni propositi diventa lunga. A febbraio non ne resta nessuno. Meglio pochi obiettivi, con un primo passo piccolo."
+    },
+    {
+      "type": "prompt",
+      "title": "Compila le parentesi, poi incolla:",
+      "prompt": "Aiutami a scegliere 3 obiettivi per il 2027.\nLa mia situazione: [lavoro, famiglia, tempo libero].\nCosa vorrei cambiare: [elenco libero, anche disordinato].\nFammi prima 3 domande per capire cosa conta di più. Poi proponi 3 obiettivi concreti, ciascuno con un primo passo da fare entro gennaio. Non inventare dettagli sulla mia vita."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Le domande iniziali ti fanno riflettere",
+        "Tre obiettivi sono pochi abbastanza da ricordarli",
+        "Il primo passo entro gennaio rende tutto concreto"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Rispondi alle domande con calma, senza fretta",
+        "Scrivi i 3 obiettivi dove li vedi ogni giorno",
+        "Non inserire dati sensibili: bastano indicazioni generali"
+      ]
+    }
+  ],
+  "caption": "Meno propositi, più probabilità di mantenerli.\n\nCopia il prompt dalla slide 3, compila le parentesi e lascia che l'AI ti faccia tre domande prima di proporti tre obiettivi con un primo passo per gennaio.\n\nIn concreto: scrivi i tre obiettivi dove li vedi ogni giorno.\n\nQual è il primo obiettivo che metteresti sulla lista?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#produttività",
+    "#2027"
+  ],
+  "voiceover": [
+    "Obiettivi per il 2027? Fatti aiutare a sceglierne solo tre.",
+    "Le liste lunghe a febbraio sono già dimenticate. Meglio pochi obiettivi, con un primo passo piccolo.",
+    "Scrivi all'AI la tua situazione e cosa vorresti cambiare. Chiedi tre domande e tre obiettivi.",
+    "Funziona perché ogni obiettivo ha un primo passo da fare entro gennaio.",
+    "In concreto: scrivi i tre obiettivi dove li vedi ogni giorno."
+  ]
+}

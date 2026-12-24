@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-24-claude-artifact-webcam",
+  "kind": "news",
+  "created": "2026-12-24T06:30:00+01:00",
+  "story_key": "https://emergent.fm/news/628",
+  "sources": [
+    {
+      "name": "Emergent",
+      "url": "https://emergent.fm/news/628"
+    },
+    {
+      "name": "AlphaSignal",
+      "url": "https://alphasignal.ai/news/anthropic-s-claude-artifacts-now-access-your-camera-and-microphone"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Le app create con Claude ora *usano webcam e microfono*",
+      "sub": "Gli artifact possono vederti e sentirti, ma solo se dai il permesso.",
+      "image_prompt": "A small matte black camera lens on a concrete pedestal, a single lime light reflected in the glass, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa sono gli artifact",
+      "body": "Sono le mini app e i giochi che Claude crea per te direttamente in chat. Finora non potevano accedere a camera e microfono."
+    },
+    {
+      "type": "point",
+      "title": "Cosa cambia",
+      "body": "Ora un artifact può reagire ai tuoi movimenti, alla voce o alla musica. Una demo è un gioco di snowboard controllato con la webcam."
+    },
+    {
+      "type": "list",
+      "title": "I paletti",
+      "items": [
+        "Ogni artifact chiede il permesso prima di accendere camera o microfono",
+        "Disponibile su web e app desktop, con tutti i piani",
+        "Nelle aziende con piano Enterprise va prima abilitato",
+        "Non risulta sulle app mobili"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Chiedi a Claude un gioco o un visualizzatore musicale e prova il permesso",
+        "Se non conosci l'artifact, nega l'accesso a camera e microfono"
+      ]
+    }
+  ],
+  "caption": "Le app create con Claude ora possono usare webcam e microfono.\n\nGli artifact, cioè le mini app che Claude costruisce in chat, reagiscono a movimento, voce o musica. Ogni artifact chiede il permesso prima di attivare camera o microfono. Funziona su web e desktop, con tutti i piani; per i piani Enterprise va abilitato prima. Sulle app mobili non risulta disponibile.\n\nIn concreto: se un artifact chiede la camera e non sai cosa fa, scegli \"nega\".\n\nCosa faresti con un'app che ti vede e ti sente?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#claude",
+    "#anthropic",
+    "#tecnologia",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Le app create con Claude adesso possono usare webcam e microfono.",
+    "Gli artifact sono le mini app che Claude costruisce per te in chat.",
+    "Possono reagire ai tuoi movimenti, alla voce o alla musica.",
+    "Ogni artifact chiede il permesso prima di accendere camera o microfono. Funziona su web e desktop.",
+    "In concreto: se non conosci un artifact, nega l'accesso."
+  ]
+}

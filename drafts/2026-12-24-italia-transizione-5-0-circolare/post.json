@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-24-italia-transizione-5-0-circolare",
+  "kind": "italia",
+  "created": "2026-12-24T06:30:00+01:00",
+  "story_key": "https://www.mimit.gov.it/it/notizie-stampa/nuovo-piano-transizione-5-0-pubblicata-la-circolare-del-mimit",
+  "sources": [
+    {
+      "name": "MIMIT",
+      "url": "https://www.mimit.gov.it/it/notizie-stampa/nuovo-piano-transizione-5-0-pubblicata-la-circolare-del-mimit"
+    },
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/transizione-5-0-la-circolare-mimit-chiarisce-gli-incentivi-per-lai/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Incentivi 5.0: il Mimit *chiarisce* come funzionano",
+      "sub": "Una circolare del 23 dicembre, anche sugli investimenti in AI.",
+      "image_prompt": "A stack of blank documents under a concrete paperweight, a thin lime light along the edge, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa è successo",
+      "body": "Il 23 dicembre 2026 il Ministero delle Imprese ha pubblicato una circolare sul nuovo Piano Transizione 5.0 e sull'iperammortamento. Ha chiesto il parere di Agenzia delle Entrate e GSE."
+    },
+    {
+      "type": "list",
+      "title": "I chiarimenti sulle pratiche",
+      "items": [
+        "Una perizia tecnica può coprire più beni, anche in sedi diverse",
+        "Le verifiche si possono fare da remoto",
+        "In fattura non serve citare l'incentivo",
+        "Beni non elencati nella legge possono rientrare, se simili per funzione"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "E l'AI?",
+      "body": "La circolare porta esempi pratici di applicazioni industriali dell'AI e di investimenti in commercio, logistica e sanità."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se hai un'impresa, passa la circolare al tuo commercialista",
+        "Controlla sul sito del Mimit il testo completo prima di investire"
+      ]
+    }
+  ],
+  "caption": "Incentivi 5.0: il Mimit ha pubblicato la circolare con i chiarimenti.\n\nÈ del 23 dicembre 2026 e riguarda l'iperammortamento del nuovo Piano Transizione 5.0. Una sola perizia può coprire più beni, le verifiche si fanno anche da remoto e in fattura non serve citare l'incentivo. Ci sono esempi su AI, commercio, logistica e sanità.\n\nIn concreto: se hai un'impresa, il testo completo è sul sito del Mimit. Parlane con il tuo commercialista.\n\nNella tua azienda l'AI è già nei piani per il 2027?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#pmi",
+    "#imprese",
+    "#transizione50",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "Incentivi 5.0: il Mimit ha pubblicato la circolare con i chiarimenti.",
+    "Il 23 dicembre il ministero ha chiarito come funziona l'iperammortamento.",
+    "Una sola perizia può coprire più beni, anche in sedi diverse. Le verifiche si fanno da remoto.",
+    "Ci sono esempi pratici sull'AI nell'industria, nel commercio, nella logistica e nella sanità.",
+    "In concreto: se hai un'impresa, parlane con il tuo commercialista."
+  ]
+}
