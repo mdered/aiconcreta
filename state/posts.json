@@ -3792,7 +3792,10 @@
       "media/2026-12-22-proton-translate/06.jpg"
     ],
     "kind": "tool",
+    "media_id": "17962159356276043",
     "msg_id": 1112,
+    "permalink": "https://www.instagram.com/p/DhVHAmHHB5w/",
+    "published_at": "2026-12-24T11:36:18+00:00",
     "reel": {
       "msg_id": 1116,
       "status": "scheduled",
@@ -3800,7 +3803,7 @@
       "when": "2026-12-24T13:00:00+01:00"
     },
     "sent_at": "2026-12-22T05:33:50+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-24T12:30:00+01:00"
   },
   "2026-12-23-italia-antitrust-gemini-limiti": {
