@@ -3633,8 +3633,11 @@
     "permalink": "https://www.instagram.com/p/DhVwNeoifNj/",
     "published_at": "2026-12-24T17:36:18+00:00",
     "reel": {
+      "media_id": "17901506466418703",
       "msg_id": 1117,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhWBMIYtKVD/",
+      "published_at": "2026-12-24T20:04:59+00:00",
+      "status": "published",
       "video": "media/2026-12-21-miodottore-noa-nova/reel.mp4",
       "when": "2026-12-24T21:00:00+01:00"
     },
