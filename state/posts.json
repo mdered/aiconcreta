@@ -3874,5 +3874,77 @@
     "msg_id": 1143,
     "sent_at": "2026-12-23T05:34:07+00:00",
     "status": "sent"
+  },
+  "2026-12-24-claude-artifact-webcam": {
+    "album": [
+      1147,
+      1148,
+      1149,
+      1150,
+      1151,
+      1152
+    ],
+    "created": "2026-12-24T06:30:00+01:00",
+    "hash": "b2949c7073f41458e1a70eef5d95438b706fadf1d008db6cf6566b6e11c5ab37",
+    "images": [
+      "media/2026-12-24-claude-artifact-webcam/01.jpg",
+      "media/2026-12-24-claude-artifact-webcam/02.jpg",
+      "media/2026-12-24-claude-artifact-webcam/03.jpg",
+      "media/2026-12-24-claude-artifact-webcam/04.jpg",
+      "media/2026-12-24-claude-artifact-webcam/05.jpg",
+      "media/2026-12-24-claude-artifact-webcam/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1153,
+    "sent_at": "2026-12-24T05:34:06+00:00",
+    "status": "sent"
+  },
+  "2026-12-24-italia-transizione-5-0-circolare": {
+    "album": [
+      1154,
+      1155,
+      1156,
+      1157,
+      1158,
+      1159
+    ],
+    "created": "2026-12-24T06:30:00+01:00",
+    "hash": "1fe8b226109ee717e22d99d244044122861829da20a3a248fe59e39315b2e386",
+    "images": [
+      "media/2026-12-24-italia-transizione-5-0-circolare/01.jpg",
+      "media/2026-12-24-italia-transizione-5-0-circolare/02.jpg",
+      "media/2026-12-24-italia-transizione-5-0-circolare/03.jpg",
+      "media/2026-12-24-italia-transizione-5-0-circolare/04.jpg",
+      "media/2026-12-24-italia-transizione-5-0-circolare/05.jpg",
+      "media/2026-12-24-italia-transizione-5-0-circolare/06.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 1160,
+    "sent_at": "2026-12-24T05:34:07+00:00",
+    "status": "sent"
+  },
+  "2026-12-24-prompt-obiettivi-2027": {
+    "album": [
+      1161,
+      1162,
+      1163,
+      1164,
+      1165,
+      1166
+    ],
+    "created": "2026-12-24T06:30:00+01:00",
+    "hash": "b0a26548d3f3cb9bd538544c005ecbe6515ad257e35aa0ab31fe0bfeadf9a422",
+    "images": [
+      "media/2026-12-24-prompt-obiettivi-2027/01.jpg",
+      "media/2026-12-24-prompt-obiettivi-2027/02.jpg",
+      "media/2026-12-24-prompt-obiettivi-2027/03.jpg",
+      "media/2026-12-24-prompt-obiettivi-2027/04.jpg",
+      "media/2026-12-24-prompt-obiettivi-2027/05.jpg",
+      "media/2026-12-24-prompt-obiettivi-2027/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 1167,
+    "sent_at": "2026-12-24T05:34:09+00:00",
+    "status": "sent"
   }
 }
