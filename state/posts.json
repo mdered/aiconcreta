@@ -3673,8 +3673,11 @@
     "permalink": "https://www.instagram.com/p/DhXr0cmHsRt/",
     "published_at": "2026-12-25T11:36:27+00:00",
     "reel": {
+      "media_id": "18442732972148793",
       "msg_id": 1118,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhXvFGMs2EH/",
+      "published_at": "2026-12-25T12:05:14+00:00",
+      "status": "published",
       "video": "media/2026-12-21-muse-video-2/reel.mp4",
       "when": "2026-12-25T13:00:00+01:00"
     },
