@@ -4042,6 +4042,12 @@
     ],
     "kind": "prompt",
     "msg_id": 1187,
+    "reel": {
+      "msg_id": 1200,
+      "status": "scheduled",
+      "video": "media/2026-12-25-prompt-verbale-riunione/reel.mp4",
+      "when": "2026-12-29T13:00:00+01:00"
+    },
     "sent_at": "2026-12-25T05:33:44+00:00",
     "status": "scheduled",
     "when": "2026-12-29T12:30:00+01:00"
