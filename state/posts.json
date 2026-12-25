@@ -3668,7 +3668,10 @@
       "media/2026-12-21-muse-video-2/07.jpg"
     ],
     "kind": "tool",
+    "media_id": "17974707813210729",
     "msg_id": 1081,
+    "permalink": "https://www.instagram.com/p/DhXr0cmHsRt/",
+    "published_at": "2026-12-25T11:36:27+00:00",
     "reel": {
       "msg_id": 1118,
       "status": "scheduled",
@@ -3676,7 +3679,7 @@
       "when": "2026-12-25T13:00:00+01:00"
     },
     "sent_at": "2026-12-21T05:34:23+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-25T12:30:00+01:00"
   },
   "2026-12-21-openai-eim1-agenti": {
