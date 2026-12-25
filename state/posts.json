@@ -3708,7 +3708,10 @@
       "media/2026-12-21-openai-eim1-agenti/07.jpg"
     ],
     "kind": "news",
+    "media_id": "18121414646155522",
     "msg_id": 1089,
+    "permalink": "https://www.instagram.com/p/DhYVAiJDHcd/",
+    "published_at": "2026-12-25T17:36:22+00:00",
     "reel": {
       "msg_id": 1119,
       "status": "scheduled",
@@ -3716,7 +3719,7 @@
       "when": "2026-12-25T21:00:00+01:00"
     },
     "sent_at": "2026-12-21T05:34:25+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-25T18:30:00+01:00"
   },
   "2026-12-22-claude-5-6-3d": {
@@ -3938,7 +3941,7 @@
     "kind": "news",
     "msg_id": 1153,
     "sent_at": "2026-12-24T05:34:06+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-24-italia-transizione-5-0-circolare": {
     "album": [
@@ -3962,7 +3965,7 @@
     "kind": "italia",
     "msg_id": 1160,
     "sent_at": "2026-12-24T05:34:07+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-24-prompt-obiettivi-2027": {
     "album": [
@@ -3986,7 +3989,7 @@
     "kind": "prompt",
     "msg_id": 1167,
     "sent_at": "2026-12-24T05:34:09+00:00",
-    "status": "sent"
+    "status": "expired"
   },
   "2026-12-25-italia-cassa-forense-argusone": {
     "album": [
