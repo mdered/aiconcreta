@@ -4016,6 +4016,12 @@
     ],
     "kind": "italia",
     "msg_id": 1180,
+    "reel": {
+      "msg_id": 1201,
+      "status": "scheduled",
+      "video": "media/2026-12-25-italia-cassa-forense-argusone/reel.mp4",
+      "when": "2026-12-29T21:00:00+01:00"
+    },
     "sent_at": "2026-12-25T05:33:42+00:00",
     "status": "scheduled",
     "when": "2026-12-29T18:30:00+01:00"
