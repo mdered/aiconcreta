@@ -1,0 +1,72 @@
+{
+  "kind": "news",
+  "story_key": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    },
+    {
+      "name": "Cultured Code (Things)",
+      "url": "https://culturedcode.com/things/blog/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Things ora *si collega* a ChatGPT e Claude",
+      "sub": "Chiedi all'AI di creare le tue attività, senza aprire l'app.",
+      "image_prompt": "A matte black checklist card on a concrete pedestal, one line lit by a single lime light, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa cambia",
+      "body": "Things, l'app di to-do per Apple, con la versione 3.26 supporta MCP, un sistema che collega le app di AI ad altre app. Ora ChatGPT o Claude possono lavorare sulle tue attività."
+    },
+    {
+      "type": "list",
+      "title": "Cosa possono fare",
+      "items": [
+        "Creare attività e checklist",
+        "Organizzare progetti con titoli e note",
+        "Su Mac, anche leggere e completare le attività"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "I paletti",
+      "items": [
+        "È una beta pubblica: servono alcuni passaggi manuali",
+        "Le connessioni AI sono disattivate finché non le attivi",
+        "La versione cloud, dalle app mobili, non può leggere i tuoi dati",
+        "Su Mac l'AI e il suo fornitore ottengono pieno accesso ai dati di Things"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Aggiorna Things alla 3.26 e segui la guida MCP nel sito di Cultured Code",
+        "Per iniziare scegli la versione cloud: aggiunge attività e non legge nulla",
+        "Attiva la connessione solo se ti fidi del fornitore dell'AI"
+      ]
+    }
+  ],
+  "caption": "Things ora si collega a ChatGPT e Claude.\n\nCon la versione 3.26 l'app di to-do per Apple supporta MCP, che permette alle app di AI di lavorare con altre app. Dalle app mobili puoi chiedere di aggiungere attività o progetti. Su Mac l'AI può anche leggere e completare le attività. È una beta pubblica e le connessioni sono spente finché non le attivi.\n\nIn concreto: per iniziare usa la versione cloud, che non legge i tuoi dati.\n\nTi farebbe comodo dettare le attività a un'AI?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#claude",
+    "#produttività",
+    "#things"
+  ],
+  "voiceover": [
+    "L'app Things adesso si collega a ChatGPT e Claude.",
+    "Con la versione 3.26 le app di AI possono creare attività e organizzare i tuoi progetti.",
+    "Dalle app mobili puoi aggiungere attività, ma l'AI non legge i tuoi dati. Su Mac invece vede tutto.",
+    "È una beta pubblica e le connessioni sono spente finché non le attivi.",
+    "In concreto: per iniziare scegli la versione cloud."
+  ],
+  "id": "2026-12-25-things-mcp",
+  "created": "2026-12-25T06:30:00+01:00"
+}

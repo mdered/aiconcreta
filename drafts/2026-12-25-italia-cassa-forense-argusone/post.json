@@ -1,0 +1,63 @@
+{
+  "kind": "italia",
+  "story_key": "https://www.ai4business.it/intelligenza-artificiale/cassa-forense-adotta-una-piattaforma-ai-per-avvocati-e-studi-legali/",
+  "sources": [
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/cassa-forense-adotta-una-piattaforma-ai-per-avvocati-e-studi-legali/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Cassa Forense porta *una piattaforma AI* agli avvocati",
+      "sub": "Un accordo con la startup ArgusOne, con prova gratuita.",
+      "image_prompt": "A closed leather-bound folder on a concrete desk, a single lime light on its edge, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "L'accordo",
+      "body": "La Cassa Forense, l'ente di previdenza degli avvocati, ha avviato una convenzione con la startup ArgusOne. Gli iscritti accedono alla sua piattaforma AI a condizioni agevolate."
+    },
+    {
+      "type": "point",
+      "title": "A cosa serve",
+      "body": "La piattaforma aiuta a preparare documenti professionali strutturati, analizzando insieme molti dati e documenti. È pensata per studi legali, consulenti, banche e fondi."
+    },
+    {
+      "type": "list",
+      "title": "Come si prova",
+      "items": [
+        "Si paga a crediti",
+        "Nessun costo extra per numero di professionisti dello studio",
+        "Una prova gratuita su un caso reale, concordata in anticipo"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se hai un avvocato, chiedigli se usa strumenti AI",
+        "La responsabilità del documento finale resta sempre del professionista",
+        "Se sei avvocato, chiedi alla Cassa i dettagli della convenzione"
+      ]
+    }
+  ],
+  "caption": "Gli avvocati italiani hanno una piattaforma AI a condizioni agevolate.\n\nLa Cassa Forense ha avviato una convenzione con ArgusOne. La piattaforma aiuta a preparare documenti professionali analizzando molti dati insieme. Si paga a crediti, senza costo extra per numero di professionisti, ed è prevista una prova gratuita su un caso reale. Controllo e responsabilità restano all'avvocato.\n\nIn concreto: se ti affidi a un legale, chiedi se usa strumenti AI.\n\nTi fideresti di un documento preparato con l'AI e verificato da un professionista?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#avvocati",
+    "#lavoro",
+    "#tecnologia",
+    "#italia"
+  ],
+  "voiceover": [
+    "La Cassa Forense porta una piattaforma AI agli avvocati italiani.",
+    "Ha avviato una convenzione con la startup ArgusOne, a condizioni agevolate per gli iscritti.",
+    "La piattaforma aiuta a preparare documenti professionali, analizzando molti dati insieme.",
+    "Si paga a crediti, ed è prevista una prova gratuita su un caso reale.",
+    "In concreto: la responsabilità del documento finale resta del professionista."
+  ],
+  "id": "2026-12-25-italia-cassa-forense-argusone",
+  "created": "2026-12-25T06:30:00+01:00"
+}

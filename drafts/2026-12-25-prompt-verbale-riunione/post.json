@@ -1,0 +1,58 @@
+{
+  "kind": "prompt",
+  "story_key": "evergreen:prompt-verbale-riunione",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Appunti di una riunione? *Trasformali* in un verbale",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A stack of rough paper notes beside one neat sheet on a concrete table, a single lime light on the neat sheet, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Dopo una riunione hai appunti sparsi. Nessuno ricorda chi doveva fare cosa. Un verbale breve risolve, ma scriverlo richiede tempo."
+    },
+    {
+      "type": "prompt",
+      "title": "Incolla i tuoi appunti dopo il prompt:",
+      "prompt": "Trasforma questi appunti in un verbale breve.\nStruttura: 1) decisioni prese, 2) cose da fare, ciascuna con persona e scadenza, 3) punti ancora aperti.\nUsa solo ciò che c'è negli appunti. Se manca una persona o una scadenza, scrivi \"da definire\". Non inventare nulla.\n\nAppunti:\n[incolla qui]"
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "La struttura fissa rende il verbale facile da leggere",
+        "\"Da definire\" evita che l'AI inventi scadenze",
+        "Le cose da fare hanno sempre un responsabile"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Rileggi il verbale prima di inviarlo",
+        "Togli nomi e dati sensibili se non puoi condividerli",
+        "Invialo entro un'ora, quando tutti ricordano"
+      ]
+    }
+  ],
+  "caption": "Appunti sparsi dopo una riunione? Un verbale in un minuto.\n\nCopia il prompt dalla slide 3 e incolla i tuoi appunti. Ottieni decisioni, cose da fare con persona e scadenza, e punti aperti. Dove manca un'informazione, l'AI scrive \"da definire\".\n\nIn concreto: rileggi sempre il verbale prima di inviarlo.\n\nChe riunione ti piacerebbe non dover più verbalizzare?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#lavoro",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Appunti sparsi dopo una riunione? Trasformali in un verbale.",
+    "Senza verbale nessuno ricorda chi doveva fare cosa.",
+    "Incolla gli appunti e chiedi decisioni, cose da fare con persona e scadenza, e punti aperti.",
+    "Se manca un'informazione, l'AI scrive da definire, invece di inventarla.",
+    "In concreto: rileggi il verbale prima di inviarlo."
+  ],
+  "id": "2026-12-25-prompt-verbale-riunione",
+  "created": "2026-12-25T06:30:00+01:00"
+}
