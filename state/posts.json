@@ -4004,6 +4004,7 @@
       1179
     ],
     "created": "2026-12-25T06:30:00+01:00",
+    "decided_at": "2026-12-25T23:08:33+00:00",
     "hash": "0b070aae8aa7720abef9e74bd663dc530edbbbb1f72c98fdfecb886c9930c1e0",
     "images": [
       "media/2026-12-25-italia-cassa-forense-argusone/01.jpg",
@@ -4016,7 +4017,8 @@
     "kind": "italia",
     "msg_id": 1180,
     "sent_at": "2026-12-25T05:33:42+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-29T18:30:00+01:00"
   },
   "2026-12-25-prompt-verbale-riunione": {
     "album": [
@@ -4028,6 +4030,7 @@
       1186
     ],
     "created": "2026-12-25T06:30:00+01:00",
+    "decided_at": "2026-12-25T23:08:31+00:00",
     "hash": "a68eec700754db74c7990ed5f78942697b7afe13f2b9a56544e6863e0d9eb764",
     "images": [
       "media/2026-12-25-prompt-verbale-riunione/01.jpg",
@@ -4040,7 +4043,8 @@
     "kind": "prompt",
     "msg_id": 1187,
     "sent_at": "2026-12-25T05:33:44+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-29T12:30:00+01:00"
   },
   "2026-12-25-things-mcp": {
     "album": [
@@ -4052,6 +4056,7 @@
       1193
     ],
     "created": "2026-12-25T06:30:00+01:00",
+    "decided_at": "2026-12-25T23:08:30+00:00",
     "hash": "3df685421b398dedbcc7494ab5c1c24f5e033b429a4301e9d4c51a0236fc6748",
     "images": [
       "media/2026-12-25-things-mcp/01.jpg",
@@ -4063,7 +4068,14 @@
     ],
     "kind": "news",
     "msg_id": 1194,
+    "reel": {
+      "msg_id": 1199,
+      "status": "scheduled",
+      "video": "media/2026-12-25-things-mcp/reel.mp4",
+      "when": "2026-12-28T21:00:00+01:00"
+    },
     "sent_at": "2026-12-25T05:33:47+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-28T18:30:00+01:00"
   }
 }
