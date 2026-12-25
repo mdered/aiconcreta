@@ -3713,8 +3713,11 @@
     "permalink": "https://www.instagram.com/p/DhYVAiJDHcd/",
     "published_at": "2026-12-25T17:36:22+00:00",
     "reel": {
+      "media_id": "18047540528889764",
       "msg_id": 1119,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhYl_SVhVo5/",
+      "published_at": "2026-12-25T20:05:04+00:00",
+      "status": "published",
       "video": "media/2026-12-21-openai-eim1-agenti/reel.mp4",
       "when": "2026-12-25T21:00:00+01:00"
     },
