@@ -3746,7 +3746,10 @@
       "media/2026-12-22-claude-5-6-3d/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18002085951109632",
     "msg_id": 1098,
+    "permalink": "https://www.instagram.com/p/DhaQHSZpXd8/",
+    "published_at": "2026-12-26T11:32:03+00:00",
     "reel": {
       "msg_id": 1120,
       "status": "scheduled",
@@ -3754,7 +3757,7 @@
       "when": "2026-12-26T13:00:00+01:00"
     },
     "sent_at": "2026-12-22T05:33:47+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-26T12:30:00+01:00"
   },
   "2026-12-22-prompt-recensione-negativa": {
