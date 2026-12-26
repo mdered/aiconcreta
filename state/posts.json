@@ -4089,5 +4089,77 @@
     "sent_at": "2026-12-25T05:33:47+00:00",
     "status": "scheduled",
     "when": "2026-12-28T18:30:00+01:00"
+  },
+  "2026-12-26-chatgpt-suoni-musica": {
+    "album": [
+      1202,
+      1203,
+      1204,
+      1205,
+      1206,
+      1207
+    ],
+    "created": "2026-12-26T06:30:00+01:00",
+    "hash": "768d4c5f86a24a844849299184590bb2c6feede3c372ea3bc54c2056c4a33439",
+    "images": [
+      "media/2026-12-26-chatgpt-suoni-musica/01.jpg",
+      "media/2026-12-26-chatgpt-suoni-musica/02.jpg",
+      "media/2026-12-26-chatgpt-suoni-musica/03.jpg",
+      "media/2026-12-26-chatgpt-suoni-musica/04.jpg",
+      "media/2026-12-26-chatgpt-suoni-musica/05.jpg",
+      "media/2026-12-26-chatgpt-suoni-musica/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1208,
+    "sent_at": "2026-12-26T05:33:31+00:00",
+    "status": "sent"
+  },
+  "2026-12-26-oss-scanner-falle": {
+    "album": [
+      1209,
+      1210,
+      1211,
+      1212,
+      1213,
+      1214
+    ],
+    "created": "2026-12-26T06:30:00+01:00",
+    "hash": "720be870f62c0efb2b645f6c84c907489e5d0c98e51ef6e572cb30daab11fdbd",
+    "images": [
+      "media/2026-12-26-oss-scanner-falle/01.jpg",
+      "media/2026-12-26-oss-scanner-falle/02.jpg",
+      "media/2026-12-26-oss-scanner-falle/03.jpg",
+      "media/2026-12-26-oss-scanner-falle/04.jpg",
+      "media/2026-12-26-oss-scanner-falle/05.jpg",
+      "media/2026-12-26-oss-scanner-falle/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1215,
+    "sent_at": "2026-12-26T05:33:33+00:00",
+    "status": "sent"
+  },
+  "2026-12-26-prompt-consegne-ferie": {
+    "album": [
+      1216,
+      1217,
+      1218,
+      1219,
+      1220,
+      1221
+    ],
+    "created": "2026-12-26T06:30:00+01:00",
+    "hash": "2dc5ea5701becb49c858c78faa469d0987c7f577cd331eccbf62a4be332586b7",
+    "images": [
+      "media/2026-12-26-prompt-consegne-ferie/01.jpg",
+      "media/2026-12-26-prompt-consegne-ferie/02.jpg",
+      "media/2026-12-26-prompt-consegne-ferie/03.jpg",
+      "media/2026-12-26-prompt-consegne-ferie/04.jpg",
+      "media/2026-12-26-prompt-consegne-ferie/05.jpg",
+      "media/2026-12-26-prompt-consegne-ferie/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 1222,
+    "sent_at": "2026-12-26T05:33:34+00:00",
+    "status": "sent"
   }
 }
