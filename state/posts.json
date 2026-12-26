@@ -3784,7 +3784,10 @@
       "media/2026-12-22-prompt-recensione-negativa/06.jpg"
     ],
     "kind": "prompt",
+    "media_id": "18127999633935044",
     "msg_id": 1105,
+    "permalink": "https://www.instagram.com/p/Dha5x9ADeNM/",
+    "published_at": "2026-12-26T17:36:09+00:00",
     "reel": {
       "msg_id": 1121,
       "status": "scheduled",
@@ -3792,7 +3795,7 @@
       "when": "2026-12-26T21:00:00+01:00"
     },
     "sent_at": "2026-12-22T05:33:48+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-26T18:30:00+01:00"
   },
   "2026-12-22-proton-translate": {
