@@ -4188,6 +4188,12 @@
     ],
     "kind": "prompt",
     "msg_id": 1222,
+    "reel": {
+      "msg_id": 1229,
+      "status": "scheduled",
+      "video": "media/2026-12-26-prompt-consegne-ferie/reel.mp4",
+      "when": "2026-12-31T13:00:00+01:00"
+    },
     "sent_at": "2026-12-26T05:33:34+00:00",
     "status": "scheduled",
     "when": "2026-12-31T12:30:00+01:00"
