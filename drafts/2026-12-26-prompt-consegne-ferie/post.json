@@ -1,0 +1,58 @@
+{
+  "kind": "prompt",
+  "story_key": "evergreen:prompt-consegne-ferie",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Vai in ferie? *Prepara le consegne* in un minuto",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A single brass key resting on a folded paper note on a concrete table, one lime light on the key, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Prima di staccare hai la testa piena di cose in corso. Se non le scrivi, il collega ti chiama in vacanza. Un messaggio di consegne chiaro lo evita."
+    },
+    {
+      "type": "prompt",
+      "title": "Incolla i tuoi appunti dopo il prompt:",
+      "prompt": "Scrivi un messaggio di consegne per un collega che mi sostituisce mentre sono via.\nStruttura: 1) cose urgenti da fare mentre non ci sono, 2) cose in corso e a che punto sono, 3) cosa può aspettare il mio ritorno, 4) a chi rivolgersi se c'è un problema.\nTono cordiale e breve. Usa solo ciò che c'è negli appunti. Se manca un'informazione, scrivi \"da definire\". Non inventare nulla.\n\nAppunti:\n[incolla qui]"
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Le quattro parti separano urgente e rimandabile",
+        "\"A chi rivolgersi\" evita le chiamate in ferie",
+        "\"Da definire\" ti mostra cosa hai dimenticato"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Rileggi il messaggio e correggi i dettagli",
+        "Togli dati riservati prima di incollare gli appunti",
+        "Mandalo il giorno prima, non l'ultimo minuto"
+      ]
+    }
+  ],
+  "caption": "Prima di andare in ferie, scrivi le consegne in un minuto.\n\nCopia il prompt dalla slide 3 e incolla i tuoi appunti. Ottieni cose urgenti, lavori in corso, cosa può aspettare e a chi rivolgersi. Dove manca un'informazione, l'AI scrive \"da definire\".\n\nIn concreto: mandalo il giorno prima di partire.\n\nQual è la cosa che dimentichi sempre di lasciare scritta?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#lavoro",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Vai in ferie? Prepara le consegne in un minuto.",
+    "Senza consegne chiare, il collega ti chiama anche in vacanza.",
+    "Incolla i tuoi appunti e chiedi urgenze, lavori in corso, cose rimandabili e a chi rivolgersi.",
+    "Se manca un'informazione, l'AI scrive da definire, invece di inventarla.",
+    "In concreto: mandalo il giorno prima di partire."
+  ],
+  "id": "2026-12-26-prompt-consegne-ferie",
+  "created": "2026-12-26T06:30:00+01:00"
+}

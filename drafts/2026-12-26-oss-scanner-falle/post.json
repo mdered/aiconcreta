@@ -1,0 +1,68 @@
+{
+  "kind": "news",
+  "story_key": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+  "sources": [
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/oss-scanner-di-anthropic-trova-le-falle-nellopen-source-ma-solo-una-su-quattro-viene-corretta/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "L'AI trova le falle più in fretta di *chi le ripara*",
+      "sub": "Il bilancio di OSS Scanner di Anthropic sul software open source.",
+      "image_prompt": "A concrete wall with many fine cracks, a single crack lit lime, a small steel patch beside it, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa è successo",
+      "body": "Anthropic, l'azienda di Claude, ha lanciato OSS Scanner l'8 ottobre 2026. Cerca falle di sicurezza nel software open source, cioè con codice pubblico, e le segnala a chi lo mantiene."
+    },
+    {
+      "type": "list",
+      "title": "I numeri al 15 dicembre",
+      "items": [
+        "85.077 segnalazioni inviate",
+        "594 progetti iscritti",
+        "Corretto il 25% delle falle segnalate",
+        "Tempo mediano per correggere: 6,6 giorni"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Il collo di bottiglia",
+      "body": "Cercare le falle ora è veloce. Il problema è chi deve ripararle: i manutentori, spesso poche persone, devono controllare e correggere ogni segnalazione. Su 100 falle gravi o critiche esaminate da esperti, 99 erano vere."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Installa gli aggiornamenti di app e sistema appena arrivano",
+        "Attiva gli aggiornamenti automatici, dove puoi",
+        "Se gestisci un sito o un'azienda, chiedi a chi se ne occupa di tenere tutto aggiornato"
+      ]
+    }
+  ],
+  "caption": "L'AI trova falle di sicurezza più in fretta di quanto vengano riparate.\n\nOSS Scanner di Anthropic cerca bug nel software open source. Al 15 dicembre: 85.077 segnalazioni a 594 progetti, il 25% delle falle segnalate corretto. Il tempo mediano per correggere è 6,6 giorni.\n\nIn concreto: installa gli aggiornamenti appena arrivano.\n\nControlli gli aggiornamenti o li rimandi sempre?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#claude",
+    "#anthropic",
+    "#sicurezza",
+    "#cybersecurity"
+  ],
+  "voiceover": [
+    "L'AI trova le falle di sicurezza più in fretta di chi le ripara.",
+    "OSS Scanner di Anthropic cerca falle nel software open source, con codice pubblico.",
+    "Al quindici dicembre ha inviato ottantacinquemila segnalazioni a cinquecentonovantaquattro progetti.",
+    "Le falle corrette sono il venticinque per cento. Riparare richiede tempo e persone.",
+    "In concreto: installa gli aggiornamenti appena arrivano."
+  ],
+  "id": "2026-12-26-oss-scanner-falle",
+  "created": "2026-12-26T06:30:00+01:00"
+}

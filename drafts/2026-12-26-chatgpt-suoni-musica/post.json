@@ -1,0 +1,74 @@
+{
+  "kind": "news",
+  "story_key": "https://www.androidheadlines.com/2026/12/chatgpt-codex-sound-generation-paid-plans.html",
+  "sources": [
+    {
+      "name": "Android Headlines",
+      "url": "https://www.androidheadlines.com/2026/12/chatgpt-codex-sound-generation-paid-plans.html"
+    },
+    {
+      "name": "ai.info",
+      "url": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "ChatGPT ora *crea suoni* e musica da un testo",
+      "sub": "Effetti, ambienti e musica strumentale. Solo con un piano a pagamento.",
+      "image_prompt": "A matte black loudspeaker cone on a concrete pedestal, a single lime light ripple spreading across its surface, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa cambia",
+      "body": "ChatGPT e Codex, lo strumento di OpenAI per scrivere software, generano audio da una descrizione. Scrivi che suono vuoi e quando deve partire, poi lo affini con altri messaggi."
+    },
+    {
+      "type": "list",
+      "title": "Cosa può creare",
+      "items": [
+        "Effetti sonori",
+        "Suoni d'ambiente",
+        "Musica strumentale",
+        "Voce, partendo da un testo che scrivi tu"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "I paletti",
+      "items": [
+        "Solo piani a pagamento, dal Go in su: gratis no",
+        "Su web e desktop, non in modalità Instant",
+        "Niente canzoni con testo o voce cantata",
+        "Niente voci clonate né musica nello stile di un artista",
+        "Ogni clip ha una filigrana invisibile, SynthID"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se hai un piano a pagamento, provalo per il sottofondo di un video",
+        "Descrivi il suono e il momento esatto in cui deve partire",
+        "Non servono canzoni con testo: per quelle ti serve un altro strumento"
+      ]
+    }
+  ],
+  "caption": "ChatGPT ora crea suoni e musica da una descrizione.\n\nEffetti sonori, suoni d'ambiente, musica strumentale e voce da un testo che scrivi tu. Funziona su web e desktop, nei piani a pagamento dal Go in su, non in modalità Instant. Niente canzoni cantate, voci clonate o musica nello stile di un artista.\n\nIn concreto: provalo per il sottofondo di un video, descrivendo anche quando il suono deve partire.\n\nLo useresti per i tuoi video o per le presentazioni?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#openai",
+    "#musica",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "ChatGPT adesso crea suoni e musica partendo da una descrizione.",
+    "Scrivi che suono vuoi e quando deve partire. Poi lo affini con altri messaggi.",
+    "Fa effetti sonori, suoni d'ambiente, musica strumentale e voce da un testo tuo.",
+    "Serve un piano a pagamento. Niente canzoni cantate né voci clonate.",
+    "In concreto: provalo per il sottofondo di un video."
+  ],
+  "id": "2026-12-26-chatgpt-suoni-musica",
+  "created": "2026-12-26T06:30:00+01:00"
+}
