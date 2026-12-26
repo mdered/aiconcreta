@@ -3789,8 +3789,11 @@
     "permalink": "https://www.instagram.com/p/Dha5x9ADeNM/",
     "published_at": "2026-12-26T17:36:09+00:00",
     "reel": {
+      "media_id": "17897955279653401",
       "msg_id": 1121,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhbKx9-xdeM/",
+      "published_at": "2026-12-26T20:05:01+00:00",
+      "status": "published",
       "video": "media/2026-12-22-prompt-recensione-negativa/reel.mp4",
       "when": "2026-12-26T21:00:00+01:00"
     },
