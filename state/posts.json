@@ -4156,6 +4156,12 @@
     ],
     "kind": "news",
     "msg_id": 1215,
+    "reel": {
+      "msg_id": 1228,
+      "status": "scheduled",
+      "video": "media/2026-12-26-oss-scanner-falle/reel.mp4",
+      "when": "2026-12-30T21:00:00+01:00"
+    },
     "sent_at": "2026-12-26T05:33:33+00:00",
     "status": "scheduled",
     "when": "2026-12-30T18:30:00+01:00"
