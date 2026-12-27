@@ -3865,8 +3865,11 @@
     "permalink": "https://www.instagram.com/p/Dhc1XqKkllm/",
     "published_at": "2026-12-27T11:36:07+00:00",
     "reel": {
+      "media_id": "18141420988709192",
       "msg_id": 1170,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/Dhc4uUHBpiU/",
+      "published_at": "2026-12-27T12:05:44+00:00",
+      "status": "published",
       "video": "media/2026-12-23-italia-antitrust-gemini-limiti/reel.mp4",
       "when": "2026-12-27T13:00:00+01:00"
     },
