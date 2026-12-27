@@ -3860,7 +3860,10 @@
       "media/2026-12-23-italia-antitrust-gemini-limiti/06.jpg"
     ],
     "kind": "italia",
+    "media_id": "18174379435470984",
     "msg_id": 1129,
+    "permalink": "https://www.instagram.com/p/Dhc1XqKkllm/",
+    "published_at": "2026-12-27T11:36:07+00:00",
     "reel": {
       "msg_id": 1170,
       "status": "scheduled",
@@ -3868,7 +3871,7 @@
       "when": "2026-12-27T13:00:00+01:00"
     },
     "sent_at": "2026-12-23T05:34:05+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-27T12:30:00+01:00"
   },
   "2026-12-23-muse-network-agenti": {
