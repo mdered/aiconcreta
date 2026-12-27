@@ -4197,5 +4197,77 @@
     "sent_at": "2026-12-26T05:33:34+00:00",
     "status": "scheduled",
     "when": "2026-12-31T12:30:00+01:00"
+  },
+  "2026-12-27-claude-progetti-messaggi": {
+    "album": [
+      1230,
+      1231,
+      1232,
+      1233,
+      1234,
+      1235
+    ],
+    "created": "2026-12-27T06:30:00+01:00",
+    "hash": "eb036a5fd172e3ad949f220e839a4a6ad88abe918601e26c3bead6c40288ba71",
+    "images": [
+      "media/2026-12-27-claude-progetti-messaggi/01.jpg",
+      "media/2026-12-27-claude-progetti-messaggi/02.jpg",
+      "media/2026-12-27-claude-progetti-messaggi/03.jpg",
+      "media/2026-12-27-claude-progetti-messaggi/04.jpg",
+      "media/2026-12-27-claude-progetti-messaggi/05.jpg",
+      "media/2026-12-27-claude-progetti-messaggi/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1236,
+    "sent_at": "2026-12-27T05:33:43+00:00",
+    "status": "sent"
+  },
+  "2026-12-27-prompt-rientro-mail": {
+    "album": [
+      1237,
+      1238,
+      1239,
+      1240,
+      1241,
+      1242
+    ],
+    "created": "2026-12-27T06:30:00+01:00",
+    "hash": "385bcc89658f1f6b1addcb0a65f8309dc15e0d0ffe26688b77b9f5321b677a1f",
+    "images": [
+      "media/2026-12-27-prompt-rientro-mail/01.jpg",
+      "media/2026-12-27-prompt-rientro-mail/02.jpg",
+      "media/2026-12-27-prompt-rientro-mail/03.jpg",
+      "media/2026-12-27-prompt-rientro-mail/04.jpg",
+      "media/2026-12-27-prompt-rientro-mail/05.jpg",
+      "media/2026-12-27-prompt-rientro-mail/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 1243,
+    "sent_at": "2026-12-27T05:33:45+00:00",
+    "status": "sent"
+  },
+  "2026-12-27-studio-chatbot-consigli-medici": {
+    "album": [
+      1244,
+      1245,
+      1246,
+      1247,
+      1248,
+      1249
+    ],
+    "created": "2026-12-27T06:30:00+01:00",
+    "hash": "a001e16225f81ebf6576f66b9b3d7962addb12c9131ca686fa287c52af83c97f",
+    "images": [
+      "media/2026-12-27-studio-chatbot-consigli-medici/01.jpg",
+      "media/2026-12-27-studio-chatbot-consigli-medici/02.jpg",
+      "media/2026-12-27-studio-chatbot-consigli-medici/03.jpg",
+      "media/2026-12-27-studio-chatbot-consigli-medici/04.jpg",
+      "media/2026-12-27-studio-chatbot-consigli-medici/05.jpg",
+      "media/2026-12-27-studio-chatbot-consigli-medici/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1250,
+    "sent_at": "2026-12-27T05:33:46+00:00",
+    "status": "sent"
   }
 }
