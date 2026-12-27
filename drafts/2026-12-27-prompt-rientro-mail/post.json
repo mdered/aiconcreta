@@ -1,0 +1,58 @@
+{
+  "kind": "prompt",
+  "story_key": "evergreen:prompt-rientro-mail",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Torni al lavoro? *Smista le mail* arretrate in 2 minuti",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A tall stack of paper envelopes on a concrete table, the top one lit by one lime light, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Dopo le feste la casella è piena. Rispondere in ordine di arrivo ti fa perdere tempo sulle cose sbagliate. Serve prima una priorità."
+    },
+    {
+      "type": "prompt",
+      "title": "Incolla le mail (senza dati riservati) dopo il prompt:",
+      "prompt": "Ti incollo le mail arrivate mentre ero via.\nDividile in quattro gruppi: 1) da rispondere oggi, 2) da rispondere questa settimana, 3) solo per informazione, 4) da ignorare.\nPer ogni mail scrivi: mittente, oggetto in 5 parole e la prossima azione.\nNon inventare nulla. Se una mail non è chiara, mettila nel gruppo 2 e scrivi \"da chiarire\".\n\nMail:\n[incolla qui]"
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Quattro gruppi fissi ti danno un ordine",
+        "\"Prossima azione\" trasforma la lista in cose da fare",
+        "\"Da chiarire\" evita decisioni inventate"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Togli nomi e dati sensibili prima di incollare",
+        "Controlla il gruppo \"da ignorare\" prima di cancellare",
+        "Parti dal gruppo 1 e fermati lì, se hai poco tempo"
+      ]
+    }
+  ],
+  "caption": "Torni al lavoro e la casella è piena? Parti dalla priorità.\n\nCopia il prompt dalla slide 3 e incolla le mail. Ottieni quattro gruppi: oggi, questa settimana, solo informazione, da ignorare. Per ognuna, la prossima azione.\n\nIn concreto: togli i dati riservati prima di incollare.\n\nQuante mail ti aspettano al rientro?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#lavoro",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Torni al lavoro? Smista le mail arretrate in due minuti.",
+    "Rispondere in ordine di arrivo ti fa perdere tempo.",
+    "Incolla le mail e chiedi quattro gruppi: oggi, settimana, informazione, ignorare.",
+    "Per ogni mail, chiedi la prossima azione.",
+    "In concreto: togli i dati riservati prima di incollare."
+  ],
+  "id": "2026-12-27-prompt-rientro-mail",
+  "created": "2026-12-27T06:30:00+01:00"
+}

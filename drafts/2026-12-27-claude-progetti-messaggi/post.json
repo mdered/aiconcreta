@@ -1,0 +1,67 @@
+{
+  "kind": "news",
+  "story_key": "https://claude.com/changelog/projects-can-message-each-other",
+  "sources": [
+    {
+      "name": "Claude changelog",
+      "url": "https://claude.com/changelog/projects-can-message-each-other"
+    },
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "I tuoi *progetti Claude* ora si scrivono tra loro",
+      "sub": "Una novità in beta, solo sui piani a pagamento.",
+      "image_prompt": "Two matte black concrete boxes connected by a thin glowing lime thread, a small paper note travelling along it, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa cambia",
+      "body": "Un progetto di Claude può mandare un messaggio a un altro dei tuoi progetti. Prima dovevi copiare e incollare a mano tra una chat e l'altra."
+    },
+    {
+      "type": "list",
+      "title": "Come funziona",
+      "items": [
+        "La prima volta Claude chiede il permesso",
+        "Puoi scegliere \"Allow once\" o \"Always allow\"",
+        "Puoi spegnere la funzione nelle impostazioni del progetto"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Chi ce l'ha",
+      "body": "È in beta sui piani Pro, Max e Ultra, nelle app di Claude. Anthropic scrive che può cambiare durante la beta."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Hai un progetto per ogni cliente o lavoro? Prova a farli parlare",
+        "Controlla cosa viene inviato prima di dare \"Always allow\"",
+        "Non serve fare nulla se non ti interessa: puoi disattivarla"
+      ]
+    }
+  ],
+  "caption": "I tuoi progetti Claude ora possono scriversi tra loro.\n\nÈ una funzione in beta, annunciata da Anthropic il 22 dicembre. Un progetto può mandare un messaggio a un altro. La prima volta Claude chiede il permesso: \"Allow once\" o \"Always allow\".\n\nCi sono i piani Pro, Max e Ultra. Si può spegnere nelle impostazioni del progetto.\n\nIn concreto: se lavori per progetti, provala con due che si completano.\n\nHai già un progetto per ogni cliente o lavoro?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#claude",
+    "#anthropic",
+    "#produttività",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "I tuoi progetti Claude ora possono scriversi tra loro.",
+    "Prima dovevi copiare e incollare a mano da una chat all'altra.",
+    "La prima volta Claude chiede il permesso. Puoi accettare una volta, o sempre.",
+    "È in beta sui piani Pro, Max e Ultra, e può cambiare.",
+    "In concreto: se hai un progetto per cliente, prova a farli parlare."
+  ],
+  "id": "2026-12-27-claude-progetti-messaggi",
+  "created": "2026-12-27T06:30:00+01:00"
+}
