@@ -16,10 +16,9 @@ import render                                                     # noqa: E402
 import images                                                     # noqa: E402
 from PIL import Image, ImageDraw                                  # noqa: E402
 
-TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts")
-VOICE = os.environ.get("REEL_VOICE", "Charon")
-STYLE = ("Leggi in italiano, con voce naturale, calda e sicura, come un giornalista che spiega una notizia a un amico. "
-         "Ritmo sostenuto, da reel informativo, ma chiaro e senza enfasi esagerata. Testo:\n")
+TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
+VOICE = os.environ.get("REEL_VOICE", "Kore")
+TEMPO = float(os.environ.get("REEL_TEMPO", "1.12"))               # a little faster than the voice reads by itself
 CLOSING = "Segui AI Essenziale: le novità dell'intelligenza artificiale, in italiano."
 SAY_AS = [(r"\bAI Essenziale\b", "Ei-Ai Essenziale")]             # how the voice says the name (screen text unchanged)
 W, H, FPS, RATE = 1080, 1920, 30, 24000
@@ -61,9 +60,10 @@ def speak(text, key):
     """16-bit mono PCM at RATE for one line."""
     for pattern, said in SAY_AS:
         text = re.sub(pattern, said, text)
-    body = {"contents": [{"parts": [{"text": STYLE + text}]}],
+    # the script only: this model reads any directions aloud
+    body = {"contents": [{"parts": [{"text": text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
-                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
+                                 "speechConfig": {"languageCode": "it-IT", "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
     req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{TTS_MODEL}:generateContent",
                                  data=json.dumps(body).encode(), method="POST",
                                  headers={"Content-Type": "application/json", "x-goog-api-key": key})
@@ -74,8 +74,16 @@ def speak(text, key):
         raise RuntimeError(f"Gemini TTS HTTP {e.code}: {e.read().decode()[:300]}") from None
     for part in data["candidates"][0]["content"]["parts"]:
         if "inlineData" in part:
-            return trim(base64.b64decode(part["inlineData"]["data"]))
+            return trim(faster(base64.b64decode(part["inlineData"]["data"])))
     raise RuntimeError("Gemini TTS returned no audio")
+
+
+def faster(audio):
+    """The API's audio (WAV, or bare PCM at RATE) as 16-bit mono PCM at RATE, sped up by TEMPO without changing the pitch."""
+    import imageio_ffmpeg
+    source = [] if audio[:4] == b"RIFF" else ["-f", "s16le", "-ar", str(RATE), "-ac", "1"]
+    return subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", *source, "-i", "-", "-af", f"atempo={TEMPO}",
+                           "-f", "s16le", "-ar", str(RATE), "-ac", "1", "-"], input=audio, capture_output=True, check=True).stdout
 
 
 def trim(pcm, threshold=500):
