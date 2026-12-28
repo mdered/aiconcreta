@@ -4296,6 +4296,11 @@
     ],
     "kind": "news",
     "msg_id": 1250,
+    "reel": {
+      "attempts": 1,
+      "error": "Chrome did not start (google-chrome)",
+      "status": "make_failed"
+    },
     "sent_at": "2026-12-27T05:33:46+00:00",
     "status": "scheduled",
     "when": "2027-01-01T18:30:00+01:00"
