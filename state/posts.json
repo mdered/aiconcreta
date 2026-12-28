@@ -3940,8 +3940,11 @@
     "permalink": "https://www.instagram.com/p/DhfaLIpGA-l/",
     "published_at": "2026-12-28T11:36:10+00:00",
     "reel": {
+      "media_id": "18106628903075995",
       "msg_id": 1171,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhfddT4BXNw/",
+      "published_at": "2026-12-28T12:05:12+00:00",
+      "status": "published",
       "video": "media/2026-12-23-prompt-auguri-natale/reel.mp4",
       "when": "2026-12-28T13:00:00+01:00"
     },
