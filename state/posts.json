@@ -3935,7 +3935,10 @@
       "media/2026-12-23-prompt-auguri-natale/06.jpg"
     ],
     "kind": "prompt",
+    "media_id": "18121200020133384",
     "msg_id": 1143,
+    "permalink": "https://www.instagram.com/p/DhfaLIpGA-l/",
+    "published_at": "2026-12-28T11:36:10+00:00",
     "reel": {
       "msg_id": 1171,
       "status": "scheduled",
@@ -3943,7 +3946,7 @@
       "when": "2026-12-28T13:00:00+01:00"
     },
     "sent_at": "2026-12-23T05:34:07+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-28T12:30:00+01:00"
   },
   "2026-12-24-claude-artifact-webcam": {
