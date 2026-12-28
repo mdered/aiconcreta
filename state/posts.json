@@ -4394,6 +4394,12 @@
     ],
     "kind": "prompt",
     "msg_id": 1276,
+    "reel": {
+      "msg_id": 1282,
+      "status": "scheduled",
+      "video": "media/2026-12-28-prompt-reclamo/reel.mp4",
+      "when": "2027-01-03T13:00:00+01:00"
+    },
     "sent_at": "2026-12-28T05:35:03+00:00",
     "status": "scheduled",
     "when": "2027-01-03T12:30:00+01:00"
