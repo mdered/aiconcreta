@@ -4281,5 +4281,79 @@
     "msg_id": 1250,
     "sent_at": "2026-12-27T05:33:46+00:00",
     "status": "sent"
+  },
+  "2026-12-28-gemini-crittografia-limiti": {
+    "album": [
+      1255,
+      1256,
+      1257,
+      1258,
+      1259,
+      1260,
+      1261
+    ],
+    "created": "2026-12-28T06:30:00+01:00",
+    "hash": "691a53141719e8270d6f62121b6c9c6fd1b72470d01ca31788c25b43d460104e",
+    "images": [
+      "media/2026-12-28-gemini-crittografia-limiti/01.jpg",
+      "media/2026-12-28-gemini-crittografia-limiti/02.jpg",
+      "media/2026-12-28-gemini-crittografia-limiti/03.jpg",
+      "media/2026-12-28-gemini-crittografia-limiti/04.jpg",
+      "media/2026-12-28-gemini-crittografia-limiti/05.jpg",
+      "media/2026-12-28-gemini-crittografia-limiti/06.jpg",
+      "media/2026-12-28-gemini-crittografia-limiti/07.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1262,
+    "sent_at": "2026-12-28T05:34:45+00:00",
+    "status": "sent"
+  },
+  "2026-12-28-italia-mercato-ai-2-miliardi": {
+    "album": [
+      1263,
+      1264,
+      1265,
+      1266,
+      1267,
+      1268
+    ],
+    "created": "2026-12-28T06:30:00+01:00",
+    "hash": "1ca7f93fc605c90bf3bd9a641d9daf86eeec38682d16c242c70cf24e3964d060",
+    "images": [
+      "media/2026-12-28-italia-mercato-ai-2-miliardi/01.jpg",
+      "media/2026-12-28-italia-mercato-ai-2-miliardi/02.jpg",
+      "media/2026-12-28-italia-mercato-ai-2-miliardi/03.jpg",
+      "media/2026-12-28-italia-mercato-ai-2-miliardi/04.jpg",
+      "media/2026-12-28-italia-mercato-ai-2-miliardi/05.jpg",
+      "media/2026-12-28-italia-mercato-ai-2-miliardi/06.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 1269,
+    "sent_at": "2026-12-28T05:34:48+00:00",
+    "status": "sent"
+  },
+  "2026-12-28-prompt-reclamo": {
+    "album": [
+      1270,
+      1271,
+      1272,
+      1273,
+      1274,
+      1275
+    ],
+    "created": "2026-12-28T06:30:00+01:00",
+    "hash": "2fdbe6decc9c393e07823aaca376b1981b9fa660e7f8f6b11d90f973f0c3d072",
+    "images": [
+      "media/2026-12-28-prompt-reclamo/01.jpg",
+      "media/2026-12-28-prompt-reclamo/02.jpg",
+      "media/2026-12-28-prompt-reclamo/03.jpg",
+      "media/2026-12-28-prompt-reclamo/04.jpg",
+      "media/2026-12-28-prompt-reclamo/05.jpg",
+      "media/2026-12-28-prompt-reclamo/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 1276,
+    "sent_at": "2026-12-28T05:35:03+00:00",
+    "status": "sent"
   }
 }
