@@ -4220,6 +4220,7 @@
       1235
     ],
     "created": "2026-12-27T06:30:00+01:00",
+    "decided_at": "2026-12-28T09:50:25+00:00",
     "hash": "eb036a5fd172e3ad949f220e839a4a6ad88abe918601e26c3bead6c40288ba71",
     "images": [
       "media/2026-12-27-claude-progetti-messaggi/01.jpg",
@@ -4231,8 +4232,15 @@
     ],
     "kind": "news",
     "msg_id": 1236,
+    "reel": {
+      "msg_id": 1277,
+      "status": "scheduled",
+      "video": "media/2026-12-27-claude-progetti-messaggi/reel.mp4",
+      "when": "2026-12-31T21:00:00+01:00"
+    },
     "sent_at": "2026-12-27T05:33:43+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2026-12-31T18:30:00+01:00"
   },
   "2026-12-27-prompt-rientro-mail": {
     "album": [
@@ -4244,6 +4252,7 @@
       1242
     ],
     "created": "2026-12-27T06:30:00+01:00",
+    "decided_at": "2026-12-28T09:50:26+00:00",
     "hash": "385bcc89658f1f6b1addcb0a65f8309dc15e0d0ffe26688b77b9f5321b677a1f",
     "images": [
       "media/2026-12-27-prompt-rientro-mail/01.jpg",
@@ -4256,7 +4265,8 @@
     "kind": "prompt",
     "msg_id": 1243,
     "sent_at": "2026-12-27T05:33:45+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-01T12:30:00+01:00"
   },
   "2026-12-27-studio-chatbot-consigli-medici": {
     "album": [
@@ -4268,6 +4278,7 @@
       1249
     ],
     "created": "2026-12-27T06:30:00+01:00",
+    "decided_at": "2026-12-28T09:50:27+00:00",
     "hash": "a001e16225f81ebf6576f66b9b3d7962addb12c9131ca686fa287c52af83c97f",
     "images": [
       "media/2026-12-27-studio-chatbot-consigli-medici/01.jpg",
@@ -4280,7 +4291,8 @@
     "kind": "news",
     "msg_id": 1250,
     "sent_at": "2026-12-27T05:33:46+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-01T18:30:00+01:00"
   },
   "2026-12-28-gemini-crittografia-limiti": {
     "album": [
@@ -4293,6 +4305,7 @@
       1261
     ],
     "created": "2026-12-28T06:30:00+01:00",
+    "decided_at": "2026-12-28T09:50:30+00:00",
     "hash": "691a53141719e8270d6f62121b6c9c6fd1b72470d01ca31788c25b43d460104e",
     "images": [
       "media/2026-12-28-gemini-crittografia-limiti/01.jpg",
@@ -4306,7 +4319,8 @@
     "kind": "news",
     "msg_id": 1262,
     "sent_at": "2026-12-28T05:34:45+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-02T12:30:00+01:00"
   },
   "2026-12-28-italia-mercato-ai-2-miliardi": {
     "album": [
@@ -4318,6 +4332,7 @@
       1268
     ],
     "created": "2026-12-28T06:30:00+01:00",
+    "decided_at": "2026-12-28T09:50:31+00:00",
     "hash": "1ca7f93fc605c90bf3bd9a641d9daf86eeec38682d16c242c70cf24e3964d060",
     "images": [
       "media/2026-12-28-italia-mercato-ai-2-miliardi/01.jpg",
@@ -4330,7 +4345,8 @@
     "kind": "italia",
     "msg_id": 1269,
     "sent_at": "2026-12-28T05:34:48+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-02T18:30:00+01:00"
   },
   "2026-12-28-prompt-reclamo": {
     "album": [
@@ -4342,6 +4358,7 @@
       1275
     ],
     "created": "2026-12-28T06:30:00+01:00",
+    "decided_at": "2026-12-28T09:50:32+00:00",
     "hash": "2fdbe6decc9c393e07823aaca376b1981b9fa660e7f8f6b11d90f973f0c3d072",
     "images": [
       "media/2026-12-28-prompt-reclamo/01.jpg",
@@ -4354,6 +4371,7 @@
     "kind": "prompt",
     "msg_id": 1276,
     "sent_at": "2026-12-28T05:35:03+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-03T12:30:00+01:00"
   }
 }
