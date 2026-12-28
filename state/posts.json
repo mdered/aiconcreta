@@ -4109,7 +4109,10 @@
       "media/2026-12-25-things-mcp/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18666624262019613",
     "msg_id": 1194,
+    "permalink": "https://www.instagram.com/p/DhgDZAiHqrl/",
+    "published_at": "2026-12-28T17:36:20+00:00",
     "reel": {
       "msg_id": 1199,
       "status": "scheduled",
@@ -4117,7 +4120,7 @@
       "when": "2026-12-28T21:00:00+01:00"
     },
     "sent_at": "2026-12-25T05:33:47+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-28T18:30:00+01:00"
   },
   "2026-12-26-chatgpt-suoni-musica": {
