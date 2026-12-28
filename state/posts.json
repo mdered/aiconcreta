@@ -4362,6 +4362,12 @@
     ],
     "kind": "italia",
     "msg_id": 1269,
+    "reel": {
+      "msg_id": 1281,
+      "status": "scheduled",
+      "video": "media/2026-12-28-italia-mercato-ai-2-miliardi/reel.mp4",
+      "when": "2027-01-02T21:00:00+01:00"
+    },
     "sent_at": "2026-12-28T05:34:48+00:00",
     "status": "scheduled",
     "when": "2027-01-02T18:30:00+01:00"
