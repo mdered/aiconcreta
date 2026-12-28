@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-28-italia-mercato-ai-2-miliardi",
+  "kind": "italia",
+  "story_key": "https://www.corrierecomunicazioni.it/digital-economy/digitale-lai-accelera-il-mercato-italiano-la-sfida-e-il-dopo-pnrr/",
+  "sources": [
+    {
+      "name": "Corriere Comunicazioni",
+      "url": "https://www.corrierecomunicazioni.it/digital-economy/digitale-lai-accelera-il-mercato-italiano-la-sfida-e-il-dopo-pnrr/"
+    },
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/mercato-dellintelligenza-artificiale-in-italia-verso-i-5-miliardi-nel-2029/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Il mercato AI italiano: circa *2 miliardi* nel 2026",
+      "sub": "E cresce del 35% l'anno, secondo Anitec-Assinform.",
+      "image_prompt": "A tall stack of concrete blocks of increasing height on a pedestal, the tallest lit by one lime light, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "I numeri",
+      "body": "Il rapporto \"Il Digitale in Italia 2026 – Previsioni 2026-2029\", di Anitec-Assinform e NetConsulting cube, stima il mercato italiano dell'AI in circa 2 miliardi di euro nel 2026. Crescita media: 35% l'anno fino al 2029."
+    },
+    {
+      "type": "list",
+      "title": "AI contro il resto del digitale",
+      "items": [
+        "AI: +35% l'anno in media, 2026-2029",
+        "Tecnologie abilitanti nel loro insieme: +11,5% l'anno",
+        "Per il rapporto, l'AI è la crescita più alta"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Come leggere il dato",
+      "body": "Sono previsioni di un'associazione di settore e di una società di ricerca, non misurazioni. Dicono dove si pensa che vada il mercato, non quante persone usano già l'AI al lavoro."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Leggi i numeri come previsioni, non come promesse",
+        "Chiedi in azienda o in studio dove si usa già l'AI",
+        "Prova uno strumento sul tuo compito più ripetitivo"
+      ]
+    }
+  ],
+  "caption": "L'AI in Italia vale circa 2 miliardi di euro nel 2026.\n\nÈ la stima del rapporto Anitec-Assinform e NetConsulting cube. Per il 2026-2029 prevede una crescita media del 35% l'anno. Tutte le tecnologie abilitanti insieme crescono dell'11,5%.\n\nSono previsioni, non misurazioni.\n\nIn concreto: prova l'AI sul tuo compito più ripetitivo.\n\nNel tuo lavoro l'AI è già arrivata?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#italia",
+    "#imprese",
+    "#lavoro",
+    "#pmi",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "In Italia il mercato dell'AI è stimato in circa due miliardi di euro nel 2026.",
+    "Il rapporto di Anitec-Assinform prevede una crescita media del trentacinque per cento l'anno.",
+    "Tutte le tecnologie abilitanti insieme crescono dell'undici e mezzo per cento.",
+    "Sono previsioni, non misurazioni.",
+    "In concreto: prova l'AI sul tuo compito più ripetitivo."
+  ],
+  "created": "2026-12-28T06:30:00+01:00"
+}

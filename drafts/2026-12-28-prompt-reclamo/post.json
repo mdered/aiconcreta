@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-28-prompt-reclamo",
+  "kind": "prompt",
+  "story_key": "evergreen:prompt-reclamo",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Un reclamo *chiaro e fermo* in 2 minuti",
+      "sub": "Il prompt da copiare per ChatGPT, Claude o Gemini.",
+      "image_prompt": "A single sheet of paper pinned to a concrete wall, one lime light across it, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Un reclamo scritto di pancia è lungo e arrabbiato. Chi lo legge non capisce cosa vuoi. Servono fatti, una richiesta e una scadenza."
+    },
+    {
+      "type": "prompt",
+      "title": "Compila le parti tra parentesi:",
+      "prompt": "Aiutami a scrivere un reclamo a [azienda].\nFatti: [cosa è successo, con date e importi].\nCosa chiedo: [rimborso, sostituzione o risposta].\nScrivi una mail di massimo 120 parole: tono fermo e cortese, solo fatti, una richiesta chiara e una scadenza.\nNon aggiungere dettagli che non ti ho dato."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "I fatti con date evitano discussioni",
+        "Una sola richiesta è più facile da accettare",
+        "\"Non aggiungere dettagli\" evita invenzioni"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Controlla date e importi prima di inviare",
+        "Allega ricevute e foto se le hai",
+        "Conserva copia della mail inviata"
+      ]
+    }
+  ],
+  "caption": "Un reclamo che viene letto, non ignorato.\n\nCopia il prompt dalla slide 3 e compila le parti tra parentesi: fatti, richiesta, scadenza. Ottieni una mail breve, ferma e cortese.\n\nIn concreto: controlla date e importi prima di inviare.\n\nPer cosa hai scritto l'ultimo reclamo?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#produttività",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "Devi scrivere un reclamo? Fallo chiaro e fermo in due minuti.",
+    "Un reclamo di pancia è lungo e confuso.",
+    "Dai all'AI i fatti, cosa chiedi e una scadenza.",
+    "Chiedi una mail breve, cortese e senza dettagli inventati.",
+    "In concreto: controlla date e importi prima di inviare."
+  ],
+  "created": "2026-12-28T06:30:00+01:00"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-28-gemini-crittografia-limiti",
+  "kind": "news",
+  "story_key": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "sources": [
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Gemini non aiuterà a *indebolire la crittografia*",
+      "sub": "Google parla di \"un numero limitato di richieste molto specifiche\".",
+      "image_prompt": "A heavy steel padlock on a concrete block, one lime light on its shackle, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa ha deciso Google",
+      "body": "Le regole d'uso ora dicono che usare i suoi modelli per ridurre la sicurezza della crittografia diffusa è vietato. La crittografia sono i codici che proteggono dati e pagamenti online. I controlli partono dagli ultimi modelli Gemini, oggi chiamati Carbon e Neon."
+    },
+    {
+      "type": "point",
+      "title": "Perché lo fa",
+      "body": "Google cita i progressi recenti nello studio della crittografia: alcuni sistemi molto usati sarebbero più deboli del previsto davanti ad AI o computer quantistici. Il 2 dicembre NSA, CISA e Office of the National Cyber Director hanno chiesto di passare prima alla crittografia post-quantistica."
+    },
+    {
+      "type": "list",
+      "title": "Cosa resta permesso",
+      "items": [
+        "Portare il codice alla crittografia post-quantistica",
+        "Usare librerie crittografiche e fare revisioni di sicurezza",
+        "Studiare la crittografia come su un manuale",
+        "Creare e controllare dimostrazioni matematiche"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Il limite ammesso da Google",
+      "body": "I controlli basati sull'AI possono \"occasionalmente\" causare rifiuti non necessari. Google dice di lavorare per ridurre questi falsi allarmi."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Per l'uso di ogni giorno non dovresti notare differenze",
+        "Lavori in sicurezza informatica? Difesa e post-quantistica restano consentite",
+        "Un rifiuto che sembra sbagliato può succedere: Google lo mette in conto"
+      ]
+    }
+  ],
+  "caption": "Gemini ora rifiuta le richieste per indebolire la crittografia.\n\nGoogle ha aggiornato le regole d'uso: vietato usare i suoi modelli per ridurre la sicurezza della crittografia diffusa. I controlli partono dagli ultimi modelli. Restano permessi difesa, studio e matematica.\n\nGoogle ammette che qualche rifiuto potrà essere sbagliato.\n\nIn concreto: per l'uso quotidiano non cambia nulla.\n\nSecondo te è giusto che un'AI abbia limiti su certi argomenti?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#gemini",
+    "#google",
+    "#sicurezza",
+    "#cybersecurity",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "Gemini non ti aiuterà a indebolire la crittografia, cioè i codici che proteggono i tuoi dati.",
+    "Google ha aggiornato le regole d'uso e lo vieta, a partire dagli ultimi modelli.",
+    "Il motivo: alcuni sistemi molto usati potrebbero essere più deboli del previsto.",
+    "Restano permessi difesa, studio della crittografia e dimostrazioni matematiche.",
+    "Google ammette che qualche rifiuto potrà essere sbagliato.",
+    "In concreto: per l'uso di ogni giorno non dovresti notare differenze."
+  ],
+  "created": "2026-12-28T06:30:00+01:00"
+}
