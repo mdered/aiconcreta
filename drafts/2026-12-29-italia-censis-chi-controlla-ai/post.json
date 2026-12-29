@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-29-italia-censis-chi-controlla-ai",
+  "kind": "italia",
+  "created": "2026-12-29T06:30:00+01:00",
+  "story_key": "https://www.tecnicadellascuola.it/wp-content/uploads/2026/12/Censis_Sintesi-Fenomenologico-2026.pdf.pdf",
+  "sources": [
+    {
+      "name": "Censis, sintesi del 60° Rapporto",
+      "url": "https://www.tecnicadellascuola.it/wp-content/uploads/2026/12/Censis_Sintesi-Fenomenologico-2026.pdf.pdf"
+    },
+    {
+      "name": "Agenda Digitale",
+      "url": "https://www.agendadigitale.eu/intelligenza-artificiale/etica-regole-societa/ai-come-bene-comune-dalla-paura-a-una-governance-partecipata/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "8 italiani su 10: chi controlla l'AI *controlla il mondo*",
+      "sub": "Il dato del 60° Rapporto Censis, e dove sta l'Europa.",
+      "image_prompt": "A heavy concrete key resting on a pedestal, a single lime light on it, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Il dato",
+      "body": "Nel 60° Rapporto Censis sulla situazione sociale del Paese, l'80,8% degli italiani pensa che chi controlla l'intelligenza artificiale controlli di fatto il mondo."
+    },
+    {
+      "type": "list",
+      "title": "Altri numeri dello stesso capitolo",
+      "items": [
+        "77,2%: usare commerci e tecnologie come arma equivale alla guerra",
+        "70,4%: l'Italia subisce già una guerra ibrida da potenze straniere"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "I brevetti sull'AI, 2014 → 2024",
+      "items": [
+        "Cina: dal 14,5% al 40,5% delle pubblicazioni",
+        "27 Paesi UE: dal 5,7% al 4,0%",
+        "Per la Cina sono oltre 26.000 pubblicazioni"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "È un sondaggio sulle opinioni, non una previsione",
+        "Chi usa l'AI al lavoro: scegli strumenti di cui sai dove vanno i dati",
+        "Il quadro europeo conta: segui le regole UE sull'AI"
+      ]
+    }
+  ],
+  "caption": "8 italiani su 10 pensano che chi controlla l'AI controlli il mondo.\n\nÈ l'80,8%, nel 60° Rapporto Censis. Nello stesso rapporto: tra il 2014 e il 2024 la quota di brevetti sull'AI dei 27 Paesi UE scende dal 5,7% al 4,0%. Quella della Cina sale dal 14,5% al 40,5%.\n\nIn concreto: è un sondaggio di opinioni, ma dice cosa pensiamo. Scegli con attenzione gli strumenti AI che usi al lavoro.\n\nSei d'accordo con l'80,8%?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#censis",
+    "#italia",
+    "#tecnologia",
+    "#europa"
+  ],
+  "voiceover": [
+    "Otto italiani su dieci pensano che chi controlla l'AI controlli il mondo.",
+    "Lo dice il sessantesimo Rapporto Censis: l'ottanta virgola otto per cento.",
+    "Per il settantasette per cento, usare la tecnologia come arma equivale alla guerra.",
+    "Sui brevetti AI, la Cina passa dal quattordici al quaranta per cento. L'Unione europea scende al quattro.",
+    "In concreto: è un sondaggio. Scegli con attenzione gli strumenti AI che usi al lavoro."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-29-tool-translate-practice",
+  "kind": "tool",
+  "created": "2026-12-29T06:30:00+01:00",
+  "story_key": "https://support.google.com/translate/answer/16475590",
+  "sources": [
+    {
+      "name": "Google Translate, assistenza",
+      "url": "https://support.google.com/translate/answer/16475590?hl=en"
+    },
+    {
+      "name": "Google, blog",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google Traduttore ti fa *allenare l'inglese*",
+      "sub": "La funzione Practice: ascolto e conversazione, nell'app.",
+      "image_prompt": "Two concrete speech bubbles facing each other on a pedestal, one lit by a lime light, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è",
+      "body": "Nell'app Google Traduttore c'è \"Practice\". Scegli livello e obiettivo, e l'app crea scenari per esercitarti ad ascoltare o a parlare."
+    },
+    {
+      "type": "list",
+      "title": "Come si inizia",
+      "items": [
+        "Apri l'app e tocca Practice, in basso",
+        "Scegli lingua e livello: base, intermedio o avanzato",
+        "Dì perché impari, poi scegli ascolto o parlato"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "I limiti",
+      "body": "È una beta limitata. Per chi parla italiano c'è l'inglese. Google avverte: l'AI generativa è sperimentale e può sbagliare. Serve l'app per Android o iOS."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Provala 10 minuti: scegli uno scenario di lavoro",
+        "Aggiorna prima l'app Traduttore",
+        "Non fidarti ciecamente: verifica le frasi dubbie"
+      ]
+    }
+  ],
+  "caption": "Vuoi allenare l'inglese nel 2027? C'è già nell'app Traduttore.\n\nSi chiama Practice: scegli livello e obiettivo e fai esercizi di ascolto o parlato. Italia inclusa, solo da app Android o iOS, ed è una beta limitata.\n\nIn concreto: provala 10 minuti con uno scenario di lavoro.\n\nChe lingua vorresti allenare?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#google",
+    "#inglese",
+    "#imparare",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Vuoi migliorare l'inglese? Nell'app Google Traduttore c'è un allenatore.",
+    "Si chiama Practice. Scegli livello e obiettivo, poi ascolto o parlato.",
+    "L'app crea gli scenari. Per chi parla italiano c'è l'inglese.",
+    "È una beta e può sbagliare. Serve l'app per Android o iOS.",
+    "In concreto: provala dieci minuti con uno scenario di lavoro."
+  ]
+}

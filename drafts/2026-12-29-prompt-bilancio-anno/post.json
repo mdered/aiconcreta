@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-29-prompt-bilancio-anno",
+  "kind": "prompt",
+  "created": "2026-12-29T06:30:00+01:00",
+  "story_key": "evergreen:prompt-bilancio-anno",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Il tuo anno di lavoro *in 5 risultati*",
+      "sub": "Il prompt per fare il bilancio prima del 2027.",
+      "image_prompt": "Five concrete blocks in a row on a pedestal, the last one lit by a lime light, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Perché farlo ora",
+      "body": "A fine anno ricordi solo gli ultimi mesi. Un bilancio scritto ti serve per il CV, per un colloquio o per chiedere un aumento."
+    },
+    {
+      "type": "prompt",
+      "title": "Elenca cosa hai fatto, poi incolla:",
+      "prompt": "Ecco cosa ho fatto nel 2026 al lavoro: [appunti sparsi, anche disordinati].\nTrasformali in massimo 5 risultati, ognuno in una frase che inizia con un verbo.\nDove ci sono numeri, usali. Se manca un numero, chiedimelo.\nNon inventare nulla."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Il verbo iniziale rende ogni risultato concreto",
+        "\"Chiedimelo\" evita numeri inventati",
+        "Il limite di 5 ti fa scegliere"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Scrivi gli appunti prima: anche 10 righe disordinate bastano",
+        "Controlla ogni cifra con i tuoi dati",
+        "Salva il risultato: ti servirà tutto l'anno"
+      ]
+    }
+  ],
+  "caption": "Fine anno: cosa hai ottenuto davvero nel 2026?\n\nElenca gli appunti e usa il prompt della slide 3: l'AI li trasforma in 5 risultati con un verbo e i numeri che hai. Utile per CV, colloqui e richieste di aumento.\n\nIn concreto: controlla ogni cifra con i tuoi dati.\n\nQual è il tuo risultato del 2026?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#lavoro",
+    "#produttività"
+  ],
+  "voiceover": [
+    "Cosa hai ottenuto nel 2026? Scoprilo in cinque righe.",
+    "A fine anno ricordi solo gli ultimi mesi.",
+    "Dai all'AI i tuoi appunti. Chiedi cinque risultati, ognuno con un verbo.",
+    "Le chiedi di non inventare e di domandarti i numeri mancanti.",
+    "In concreto: controlla ogni cifra con i tuoi dati."
+  ]
+}
