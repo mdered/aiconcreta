@@ -4077,7 +4077,10 @@
       "media/2026-12-25-prompt-verbale-riunione/06.jpg"
     ],
     "kind": "prompt",
+    "media_id": "18392865592229271",
     "msg_id": 1187,
+    "permalink": "https://www.instagram.com/p/Dhh--qfGJgF/",
+    "published_at": "2026-12-29T11:36:14+00:00",
     "reel": {
       "msg_id": 1200,
       "status": "scheduled",
@@ -4085,7 +4088,7 @@
       "when": "2026-12-29T13:00:00+01:00"
     },
     "sent_at": "2026-12-25T05:33:44+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-29T12:30:00+01:00"
   },
   "2026-12-25-things-mcp": {
