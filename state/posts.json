@@ -4426,6 +4426,7 @@
       1292
     ],
     "created": "2026-12-29T06:30:00+01:00",
+    "decided_at": "2026-12-29T10:01:30+00:00",
     "hash": "67f308a576f50b95ebd14811c5b19b7ba9daa97d511d90aa1d67f0efd696e691",
     "images": [
       "media/2026-12-29-italia-censis-chi-controlla-ai/01.jpg",
@@ -4437,8 +4438,15 @@
     ],
     "kind": "italia",
     "msg_id": 1293,
+    "reel": {
+      "msg_id": 1308,
+      "status": "scheduled",
+      "video": "media/2026-12-29-italia-censis-chi-controlla-ai/reel.mp4",
+      "when": "2027-01-03T21:00:00+01:00"
+    },
     "sent_at": "2026-12-29T05:34:18+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-03T18:30:00+01:00"
   },
   "2026-12-29-prompt-bilancio-anno": {
     "album": [
@@ -4450,6 +4458,7 @@
       1299
     ],
     "created": "2026-12-29T06:30:00+01:00",
+    "decided_at": "2026-12-29T10:01:35+00:00",
     "hash": "478a66e1ee5ca71bf9ee18528db3b0e9ac14070821f815be376e3e0baa7e8c19",
     "images": [
       "media/2026-12-29-prompt-bilancio-anno/01.jpg",
@@ -4462,7 +4471,8 @@
     "kind": "prompt",
     "msg_id": 1300,
     "sent_at": "2026-12-29T05:34:19+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-04T12:30:00+01:00"
   },
   "2026-12-29-tool-translate-practice": {
     "album": [
@@ -4474,6 +4484,7 @@
       1306
     ],
     "created": "2026-12-29T06:30:00+01:00",
+    "decided_at": "2026-12-29T10:01:36+00:00",
     "hash": "2daf394937af85ab700cdf08d32ae8e250515c5f7be1b698e16afb8c4ccd3c1c",
     "images": [
       "media/2026-12-29-tool-translate-practice/01.jpg",
@@ -4486,6 +4497,7 @@
     "kind": "tool",
     "msg_id": 1307,
     "sent_at": "2026-12-29T05:34:21+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-04T18:30:00+01:00"
   }
 }
