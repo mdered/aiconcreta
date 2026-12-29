@@ -4045,7 +4045,10 @@
       "media/2026-12-25-italia-cassa-forense-argusone/06.jpg"
     ],
     "kind": "italia",
+    "media_id": "17897063901686944",
     "msg_id": 1180,
+    "permalink": "https://www.instagram.com/p/DhioNSIjw_V/",
+    "published_at": "2026-12-29T17:36:31+00:00",
     "reel": {
       "msg_id": 1201,
       "status": "scheduled",
@@ -4053,7 +4056,7 @@
       "when": "2026-12-29T21:00:00+01:00"
     },
     "sent_at": "2026-12-25T05:33:42+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-29T18:30:00+01:00"
   },
   "2026-12-25-prompt-verbale-riunione": {
