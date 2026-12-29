@@ -4470,6 +4470,12 @@
     ],
     "kind": "prompt",
     "msg_id": 1300,
+    "reel": {
+      "msg_id": 1309,
+      "status": "scheduled",
+      "video": "media/2026-12-29-prompt-bilancio-anno/reel.mp4",
+      "when": "2027-01-04T13:00:00+01:00"
+    },
     "sent_at": "2026-12-29T05:34:19+00:00",
     "status": "scheduled",
     "when": "2027-01-04T12:30:00+01:00"
