@@ -4415,5 +4415,77 @@
     "sent_at": "2026-12-28T05:35:03+00:00",
     "status": "scheduled",
     "when": "2027-01-03T12:30:00+01:00"
+  },
+  "2026-12-29-italia-censis-chi-controlla-ai": {
+    "album": [
+      1287,
+      1288,
+      1289,
+      1290,
+      1291,
+      1292
+    ],
+    "created": "2026-12-29T06:30:00+01:00",
+    "hash": "67f308a576f50b95ebd14811c5b19b7ba9daa97d511d90aa1d67f0efd696e691",
+    "images": [
+      "media/2026-12-29-italia-censis-chi-controlla-ai/01.jpg",
+      "media/2026-12-29-italia-censis-chi-controlla-ai/02.jpg",
+      "media/2026-12-29-italia-censis-chi-controlla-ai/03.jpg",
+      "media/2026-12-29-italia-censis-chi-controlla-ai/04.jpg",
+      "media/2026-12-29-italia-censis-chi-controlla-ai/05.jpg",
+      "media/2026-12-29-italia-censis-chi-controlla-ai/06.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 1293,
+    "sent_at": "2026-12-29T05:34:18+00:00",
+    "status": "sent"
+  },
+  "2026-12-29-prompt-bilancio-anno": {
+    "album": [
+      1294,
+      1295,
+      1296,
+      1297,
+      1298,
+      1299
+    ],
+    "created": "2026-12-29T06:30:00+01:00",
+    "hash": "478a66e1ee5ca71bf9ee18528db3b0e9ac14070821f815be376e3e0baa7e8c19",
+    "images": [
+      "media/2026-12-29-prompt-bilancio-anno/01.jpg",
+      "media/2026-12-29-prompt-bilancio-anno/02.jpg",
+      "media/2026-12-29-prompt-bilancio-anno/03.jpg",
+      "media/2026-12-29-prompt-bilancio-anno/04.jpg",
+      "media/2026-12-29-prompt-bilancio-anno/05.jpg",
+      "media/2026-12-29-prompt-bilancio-anno/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 1300,
+    "sent_at": "2026-12-29T05:34:19+00:00",
+    "status": "sent"
+  },
+  "2026-12-29-tool-translate-practice": {
+    "album": [
+      1301,
+      1302,
+      1303,
+      1304,
+      1305,
+      1306
+    ],
+    "created": "2026-12-29T06:30:00+01:00",
+    "hash": "2daf394937af85ab700cdf08d32ae8e250515c5f7be1b698e16afb8c4ccd3c1c",
+    "images": [
+      "media/2026-12-29-tool-translate-practice/01.jpg",
+      "media/2026-12-29-tool-translate-practice/02.jpg",
+      "media/2026-12-29-tool-translate-practice/03.jpg",
+      "media/2026-12-29-tool-translate-practice/04.jpg",
+      "media/2026-12-29-tool-translate-practice/05.jpg",
+      "media/2026-12-29-tool-translate-practice/06.jpg"
+    ],
+    "kind": "tool",
+    "msg_id": 1307,
+    "sent_at": "2026-12-29T05:34:21+00:00",
+    "status": "sent"
   }
 }
