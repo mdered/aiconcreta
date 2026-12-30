@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-30-gemini-notebook-chat",
+  "kind": "news",
+  "created": "2026-12-30T06:30:00+01:00",
+  "story_key": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+  "sources": [
+    {
+      "name": "Google, blog",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
+    },
+    {
+      "name": "Google, riepilogo di dicembre",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Gemini Notebook risponde *con più fonti* e meno errori",
+      "sub": "La chat dei quaderni passa ai modelli Gemini 4.",
+      "image_prompt": "A stack of concrete slabs like open notebooks on a pedestal, a single lime thread linking them, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa cambia",
+      "body": "La chat di Notebook ora usa i modelli di ragionamento Gemini 4. Google dice che sintetizza meglio più documenti e dati complessi, e che le citazioni sono più frequenti e più precise."
+    },
+    {
+      "type": "list",
+      "title": "I numeri, secondo Google",
+      "items": [
+        "Allucinazioni (risposte inventate): -93% in totale",
+        "Citazioni: +21% di frequenza",
+        "Risposte segnate come poco utili: -33%",
+        "Query complesse: oltre il 33% più veloci"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Anche in background",
+      "body": "Se la connessione cade o chiudi l'app, la risposta si completa da sola e la trovi al ritorno. Nei quaderni grandi (fino a 600 fonti) divide le domande complesse in più ricerche."
+    },
+    {
+      "type": "point",
+      "title": "Chi lo ottiene",
+      "body": "Gli aggiornamenti di Gemini 4 sono in arrivo per gli abbonati Google AI. Il nuovo controllo per disattivare la ricerca web in chat è per tutti. Sono dati di Google, non di test indipendenti."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Apri notebook.google.com e carica i tuoi documenti",
+        "Per fogli di calcolo e budget, ricontrolla comunque i totali",
+        "Se vuoi solo le tue fonti, spegni la ricerca web"
+      ]
+    }
+  ],
+  "caption": "Gemini Notebook cambia motore: risposte con più citazioni e, dice Google, -93% di allucinazioni.\n\nLa chat dei quaderni usa ora i modelli Gemini 4, per gli abbonati Google AI. Calcoli su fogli e budget più affidabili, quaderni fino a 600 fonti, risposte che finiscono anche se chiudi l'app.\n\nI numeri sono di Google, non di test indipendenti. Il controllo per spegnere la ricerca web è per tutti.\n\nIn concreto: carica i tuoi documenti su notebook.google.com e ricontrolla sempre i totali.\n\nLo useresti per studiare o per lavorare?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#gemini",
+    "#google",
+    "#studio",
+    "#produttività",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "La chat di Gemini Notebook passa ai modelli Gemini 4, con meno errori secondo Google.",
+    "Sintetizza meglio più documenti e cita più spesso le fonti.",
+    "Google dice che le risposte inventate calano del 93 per cento.",
+    "Se chiudi l'app, la risposta si completa e la trovi dopo.",
+    "Sono dati di Google. Il controllo sulla ricerca web è per tutti.",
+    "In concreto: carica i tuoi documenti e ricontrolla sempre i totali."
+  ]
+}

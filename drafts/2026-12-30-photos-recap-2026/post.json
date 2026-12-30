@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-30-photos-recap-2026",
+  "kind": "tool",
+  "created": "2026-12-30T06:30:00+01:00",
+  "story_key": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+  "sources": [
+    {
+      "name": "Google, blog",
+      "url": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Il tuo 2026 in foto: *Recap* di Google Foto",
+      "sub": "Statistiche, storie e colonna sonora, già nell'app.",
+      "image_prompt": "A concrete photo-album slab with a lime light spilling from its open pages, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è",
+      "body": "Un riepilogo personale dell'anno con le tue foto e i tuoi video. È il terzo Recap annuale di Google, in arrivo a livello globale nei prossimi giorni."
+    },
+    {
+      "type": "list",
+      "title": "Cosa trovi",
+      "items": [
+        "Statistiche: momenti scattati, selfie, persone più fotografate",
+        "Con le funzioni Gemini attive: didascalie e storie personalizzate",
+        "Una colonna sonora a scelta",
+        "Modifica con i modelli CapCut"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Dove lo trovi",
+      "body": "Aggiorna l'app Google Foto su Android o iOS. Il Recap compare in alto, nel carosello Ricordi o nella scheda Raccolte."
+    },
+    {
+      "type": "point",
+      "title": "I limiti",
+      "body": "Didascalie e storie con Gemini dipendono dalla regione e da requisiti di idoneità. Puoi cambiare immagini, togliere momenti o escludere certe persone dal Recap."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Aggiorna Google Foto e cerca il Recap in Ricordi",
+        "Prima di condividerlo, togli momenti o persone che vuoi tenere private",
+        "Con Gemini attivo, controlla che le didascalie siano giuste"
+      ]
+    }
+  ],
+  "caption": "Google Foto ha il suo Recap 2026: l'anno in foto, in pochi tocchi.\n\nStatistiche (selfie, persone più fotografate), colonna sonora e, con le funzioni Gemini attive, didascalie e storie personalizzate. Arriva in tutto il mondo nei prossimi giorni, su Android e iOS.\n\nLe funzioni Gemini dipendono da regione e requisiti. Puoi togliere momenti o persone.\n\nIn concreto: aggiorna l'app e cerca il Recap in Ricordi.\n\nQual è la foto che non può mancare nel tuo 2026?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#google",
+    "#googlefoto",
+    "#gemini",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "Google Foto ha il Recap del tuo 2026: l'anno in foto, già nell'app.",
+    "Mostra statistiche, come i selfie e le persone più fotografate.",
+    "Lo trovi in alto, in Ricordi, dopo aver aggiornato l'app.",
+    "Con Gemini attivo, aggiunge didascalie e storie personalizzate.",
+    "Le storie con Gemini dipendono dalla regione. Puoi togliere momenti e persone.",
+    "In concreto: aggiorna l'app e controlla cosa vuoi condividere."
+  ]
+}

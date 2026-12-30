@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-30-italia-gigafactory-ai-bando",
+  "kind": "italia",
+  "created": "2026-12-30T06:30:00+01:00",
+  "story_key": "https://www.agendadigitale.eu/infrastrutture/gigafactory-ai-cosa-rischia-litalia-con-lo-stallo-tim-poste/",
+  "sources": [
+    {
+      "name": "Agenda Digitale",
+      "url": "https://www.agendadigitale.eu/infrastrutture/gigafactory-ai-cosa-rischia-litalia-con-lo-stallo-tim-poste/"
+    },
+    {
+      "name": "Corriere Comunicazioni",
+      "url": "https://www.corrierecomunicazioni.it/digital-economy/gigafactory-ai-tim-poste-verso-il-ritiro-a-rischio-la-candidatura-italiana-al-progetto-ue/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Gigafactory AI: *l'Italia* rischia di restare fuori?",
+      "sub": "Oggi scade il bando UE per i grandi centri di calcolo.",
+      "image_prompt": "A huge empty concrete hall with a single lime light on one empty server rack, dark empty space below."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è una gigafactory AI",
+      "body": "Un grande centro di calcolo per sviluppare e far girare modelli AI. La Commissione UE ha aperto il bando il 30 luglio 2026: fino a sette strutture, oltre 30 miliardi mobilitati, almeno 20 di privati."
+    },
+    {
+      "type": "point",
+      "title": "La posta per l'Italia",
+      "body": "L'Italia ha scelto il formato grande, con possibile sostegno UE fino a un miliardo. Sarebbe potenza di calcolo per imprese, startup, università e pubbliche amministrazioni."
+    },
+    {
+      "type": "point",
+      "title": "Il nodo",
+      "body": "Secondo Reuters, Tim e Poste, attese alla guida del consorzio, avrebbero dubbi sui ritorni economici. L'offerta scade il 30 dicembre 2026."
+    },
+    {
+      "type": "point",
+      "title": "Cosa è ufficiale",
+      "body": "Per ora non risulta alcun ritiro ufficiale dalla gara. Le società e Palazzo Chigi non hanno commentato. Un secondo bando, per i formati medi, scade il 4 febbraio 2027."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Non cambia nulla per i tool che usi oggi",
+        "Ti riguarda se lavori in una PMI o in un ateneo: più calcolo locale",
+        "Nei prossimi giorni controlla se l'offerta è stata presentata"
+      ]
+    }
+  ],
+  "caption": "Oggi scade il bando UE per le gigafactory AI. L'Italia presenterà l'offerta?\n\nUna gigafactory è un grande centro di calcolo per l'AI. Il bando UE, aperto il 30 luglio, prevede fino a sette strutture. L'Italia puntava al formato grande.\n\nSecondo Reuters, Tim e Poste avrebbero dubbi sui ritorni. Nessun ritiro ufficiale, per ora.\n\nIn concreto: nulla cambia per i tool di oggi, ma è calcolo che servirebbe a imprese e università italiane.\n\nServe davvero un'AI \"di casa\" in Europa?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#italia",
+    "#europa",
+    "#tecnologia",
+    "#pmi"
+  ],
+  "voiceover": [
+    "Oggi scade il bando europeo per le gigafactory AI. E l'Italia è in dubbio.",
+    "Sono grandi centri di calcolo per l'AI. L'Unione europea ne vuole fino a sette.",
+    "L'Italia puntava al formato grande, con fino a un miliardo di sostegno UE.",
+    "Secondo Reuters, Tim e Poste avrebbero dubbi sui ritorni economici.",
+    "Non risulta però alcun ritiro ufficiale.",
+    "In concreto: per i tuoi tool non cambia nulla. Per imprese e università, forse sì."
+  ]
+}
