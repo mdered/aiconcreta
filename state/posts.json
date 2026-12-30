@@ -4164,8 +4164,11 @@
     "permalink": "https://www.instagram.com/p/DhkjyvODyno/",
     "published_at": "2026-12-30T11:36:24+00:00",
     "reel": {
+      "media_id": "18442607053178396",
       "msg_id": 1227,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhknC9pJx4q/",
+      "published_at": "2026-12-30T12:05:10+00:00",
+      "status": "published",
       "video": "media/2026-12-26-chatgpt-suoni-musica/reel.mp4",
       "when": "2026-12-30T13:00:00+01:00"
     },
