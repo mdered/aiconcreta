@@ -4197,7 +4197,10 @@
       "media/2026-12-26-oss-scanner-falle/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18106710785433026",
     "msg_id": 1215,
+    "permalink": "https://www.instagram.com/p/DhlM-rrDeXX/",
+    "published_at": "2026-12-30T17:36:18+00:00",
     "reel": {
       "msg_id": 1228,
       "status": "scheduled",
@@ -4205,7 +4208,7 @@
       "when": "2026-12-30T21:00:00+01:00"
     },
     "sent_at": "2026-12-26T05:33:33+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-30T18:30:00+01:00"
   },
   "2026-12-26-prompt-consegne-ferie": {
