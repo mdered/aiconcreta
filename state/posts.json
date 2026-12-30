@@ -4159,7 +4159,10 @@
       "media/2026-12-26-chatgpt-suoni-musica/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18110456438199542",
     "msg_id": 1208,
+    "permalink": "https://www.instagram.com/p/DhkjyvODyno/",
+    "published_at": "2026-12-30T11:36:24+00:00",
     "reel": {
       "msg_id": 1227,
       "status": "scheduled",
@@ -4167,7 +4170,7 @@
       "when": "2026-12-30T13:00:00+01:00"
     },
     "sent_at": "2026-12-26T05:33:31+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-30T12:30:00+01:00"
   },
   "2026-12-26-oss-scanner-falle": {
