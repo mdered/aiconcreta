@@ -4523,5 +4523,83 @@
     "sent_at": "2026-12-29T05:34:21+00:00",
     "status": "scheduled",
     "when": "2027-01-04T18:30:00+01:00"
+  },
+  "2026-12-30-gemini-notebook-chat": {
+    "album": [
+      1315,
+      1316,
+      1317,
+      1318,
+      1319,
+      1320,
+      1321
+    ],
+    "created": "2026-12-30T06:30:00+01:00",
+    "hash": "69f506bccdca4ae381442949b667628370cb06e275bd321c965365aa3719dd14",
+    "images": [
+      "media/2026-12-30-gemini-notebook-chat/01.jpg",
+      "media/2026-12-30-gemini-notebook-chat/02.jpg",
+      "media/2026-12-30-gemini-notebook-chat/03.jpg",
+      "media/2026-12-30-gemini-notebook-chat/04.jpg",
+      "media/2026-12-30-gemini-notebook-chat/05.jpg",
+      "media/2026-12-30-gemini-notebook-chat/06.jpg",
+      "media/2026-12-30-gemini-notebook-chat/07.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1322,
+    "sent_at": "2026-12-30T05:34:19+00:00",
+    "status": "sent"
+  },
+  "2026-12-30-italia-gigafactory-ai-bando": {
+    "album": [
+      1323,
+      1324,
+      1325,
+      1326,
+      1327,
+      1328,
+      1329
+    ],
+    "created": "2026-12-30T06:30:00+01:00",
+    "hash": "13bcab51c59bc0ffc9997c99abd6babdcfd81a3780e1d2315fa140a9c6867781",
+    "images": [
+      "media/2026-12-30-italia-gigafactory-ai-bando/01.jpg",
+      "media/2026-12-30-italia-gigafactory-ai-bando/02.jpg",
+      "media/2026-12-30-italia-gigafactory-ai-bando/03.jpg",
+      "media/2026-12-30-italia-gigafactory-ai-bando/04.jpg",
+      "media/2026-12-30-italia-gigafactory-ai-bando/05.jpg",
+      "media/2026-12-30-italia-gigafactory-ai-bando/06.jpg",
+      "media/2026-12-30-italia-gigafactory-ai-bando/07.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 1330,
+    "sent_at": "2026-12-30T05:34:20+00:00",
+    "status": "sent"
+  },
+  "2026-12-30-photos-recap-2026": {
+    "album": [
+      1331,
+      1332,
+      1333,
+      1334,
+      1335,
+      1336,
+      1337
+    ],
+    "created": "2026-12-30T06:30:00+01:00",
+    "hash": "807e13ef2f184ae72e321ee1879a6868a8d773adc016b85d805b4ef23ac8f39d",
+    "images": [
+      "media/2026-12-30-photos-recap-2026/01.jpg",
+      "media/2026-12-30-photos-recap-2026/02.jpg",
+      "media/2026-12-30-photos-recap-2026/03.jpg",
+      "media/2026-12-30-photos-recap-2026/04.jpg",
+      "media/2026-12-30-photos-recap-2026/05.jpg",
+      "media/2026-12-30-photos-recap-2026/06.jpg",
+      "media/2026-12-30-photos-recap-2026/07.jpg"
+    ],
+    "kind": "tool",
+    "msg_id": 1338,
+    "sent_at": "2026-12-30T05:34:21+00:00",
+    "status": "sent"
   }
 }
