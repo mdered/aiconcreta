@@ -4544,6 +4544,7 @@
       1321
     ],
     "created": "2026-12-30T06:30:00+01:00",
+    "decided_at": "2026-12-30T18:26:26+00:00",
     "hash": "69f506bccdca4ae381442949b667628370cb06e275bd321c965365aa3719dd14",
     "images": [
       "media/2026-12-30-gemini-notebook-chat/01.jpg",
@@ -4556,8 +4557,15 @@
     ],
     "kind": "news",
     "msg_id": 1322,
+    "reel": {
+      "msg_id": 1342,
+      "status": "scheduled",
+      "video": "media/2026-12-30-gemini-notebook-chat/reel.mp4",
+      "when": "2027-01-05T13:00:00+01:00"
+    },
     "sent_at": "2026-12-30T05:34:19+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-05T12:30:00+01:00"
   },
   "2026-12-30-italia-gigafactory-ai-bando": {
     "album": [
@@ -4570,6 +4578,7 @@
       1329
     ],
     "created": "2026-12-30T06:30:00+01:00",
+    "decided_at": "2026-12-30T18:26:27+00:00",
     "hash": "13bcab51c59bc0ffc9997c99abd6babdcfd81a3780e1d2315fa140a9c6867781",
     "images": [
       "media/2026-12-30-italia-gigafactory-ai-bando/01.jpg",
@@ -4583,7 +4592,8 @@
     "kind": "italia",
     "msg_id": 1330,
     "sent_at": "2026-12-30T05:34:20+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-05T18:30:00+01:00"
   },
   "2026-12-30-photos-recap-2026": {
     "album": [
@@ -4596,6 +4606,7 @@
       1337
     ],
     "created": "2026-12-30T06:30:00+01:00",
+    "decided_at": "2026-12-30T18:26:28+00:00",
     "hash": "807e13ef2f184ae72e321ee1879a6868a8d773adc016b85d805b4ef23ac8f39d",
     "images": [
       "media/2026-12-30-photos-recap-2026/01.jpg",
@@ -4609,6 +4620,7 @@
     "kind": "tool",
     "msg_id": 1338,
     "sent_at": "2026-12-30T05:34:21+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-06T12:30:00+01:00"
   }
 }
