@@ -4235,7 +4235,10 @@
       "media/2026-12-26-prompt-consegne-ferie/06.jpg"
     ],
     "kind": "prompt",
+    "media_id": "17917153050570992",
     "msg_id": 1222,
+    "permalink": "https://www.instagram.com/p/DhnIkb5D1fM/",
+    "published_at": "2026-12-31T11:36:16+00:00",
     "reel": {
       "msg_id": 1229,
       "status": "scheduled",
@@ -4243,7 +4246,7 @@
       "when": "2026-12-31T13:00:00+01:00"
     },
     "sent_at": "2026-12-26T05:33:34+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-31T12:30:00+01:00"
   },
   "2026-12-27-claude-progetti-messaggi": {
