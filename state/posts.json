@@ -4273,7 +4273,10 @@
       "media/2026-12-27-claude-progetti-messaggi/06.jpg"
     ],
     "kind": "news",
+    "media_id": "17963200599297391",
     "msg_id": 1236,
+    "permalink": "https://www.instagram.com/p/DhnxwPSGiY0/",
+    "published_at": "2026-12-31T17:36:09+00:00",
     "reel": {
       "msg_id": 1277,
       "status": "scheduled",
@@ -4281,7 +4284,7 @@
       "when": "2026-12-31T21:00:00+01:00"
     },
     "sent_at": "2026-12-27T05:33:43+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2026-12-31T18:30:00+01:00"
   },
   "2026-12-27-prompt-rientro-mail": {
