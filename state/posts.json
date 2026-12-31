@@ -4240,8 +4240,11 @@
     "permalink": "https://www.instagram.com/p/DhnIkb5D1fM/",
     "published_at": "2026-12-31T11:36:16+00:00",
     "reel": {
+      "media_id": "17944426797199988",
       "msg_id": 1229,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhnL1rvB3zF/",
+      "published_at": "2026-12-31T12:05:09+00:00",
+      "status": "published",
       "video": "media/2026-12-26-prompt-consegne-ferie/reel.mp4",
       "when": "2026-12-31T13:00:00+01:00"
     },
