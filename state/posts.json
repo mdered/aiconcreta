@@ -4278,8 +4278,11 @@
     "permalink": "https://www.instagram.com/p/DhnxwPSGiY0/",
     "published_at": "2026-12-31T17:36:09+00:00",
     "reel": {
+      "media_id": "17971360370981781",
       "msg_id": 1277,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhoCw6MSDOU/",
+      "published_at": "2026-12-31T20:05:25+00:00",
+      "status": "published",
       "video": "media/2026-12-27-claude-progetti-messaggi/reel.mp4",
       "when": "2026-12-31T21:00:00+01:00"
     },
