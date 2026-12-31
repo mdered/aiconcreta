@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-31-italia-consip-sanita-ai",
+  "kind": "italia",
+  "created": "2026-12-31T06:30:00+01:00",
+  "story_key": "https://www.agendadigitale.eu/procurement/dati-sanitari-e-ai-accordo-consip-da-460-milioni-chi-ne-beneficera/",
+  "sources": [
+    {
+      "name": "Agenda Digitale",
+      "url": "https://www.agendadigitale.eu/procurement/dati-sanitari-e-ai-accordo-consip-da-460-milioni-chi-ne-beneficera/"
+    },
+    {
+      "name": "AI4Business",
+      "url": "https://www.ai4business.it/intelligenza-artificiale/ai-in-sanita-chi-si-contende-i-380-milioni-per-dati-e-applicazioni/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Sanità e AI: parte l'accordo *Consip* da 460 milioni",
+      "sub": "Le Asl possono comprare servizi per dati e AI senza nuove gare.",
+      "image_prompt": "A concrete hospital corridor model on a pedestal, a single lime light glowing at its far end, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è",
+      "body": "Un accordo quadro di Consip, la centrale acquisti della PA, su \"Sanità digitale: Data Governance e Artificial Intelligence\". Annunciato il 30 dicembre, vale 460 milioni di euro e dura 24 mesi."
+    },
+    {
+      "type": "list",
+      "title": "Come è diviso",
+      "items": [
+        "380 milioni per le applicazioni (lotti 1 e 2)",
+        "80 milioni per il supporto specialistico (lotti 3 e 4)",
+        "Due aree: Nord e Centro-Sud"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Come funziona",
+      "body": "Le amministrazioni del Servizio sanitario nazionale possono ordinare direttamente dai fornitori scelti. Per le applicazioni possono anche confrontare i fornitori prima di ordinare."
+    },
+    {
+      "type": "point",
+      "title": "Cosa non è",
+      "body": "I 460 milioni sono il valore base dei servizi aggiudicati, non soldi già spesi. Quanti ordini arriveranno non si sa. Il beneficio per i cittadini dipenderà da cosa le Asl sceglieranno di comprare."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Non cambia nulla da domani nel tuo ambulatorio",
+        "Se lavori in una Asl o in un ospedale: chiedi al tuo ufficio acquisti se userà l'accordo",
+        "Segui quali servizi AI arrivano davvero nella tua regione"
+      ]
+    }
+  ],
+  "caption": "460 milioni per dati e AI in sanità: parte l'accordo quadro Consip.\n\nLe Asl e gli enti del Servizio sanitario nazionale possono comprare servizi senza bandire nuove gare. Dura 24 mesi: 380 milioni per le applicazioni, 80 per il supporto, divisi tra Nord e Centro-Sud.\n\nÈ il valore base dei servizi aggiudicati, non soldi già spesi.\n\nIn concreto: nell'immediato non cambia nulla per i pazienti. Vedremo cosa compreranno davvero le Asl.\n\nQuale servizio AI vorresti vedere per primo nella tua Asl?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#sanità",
+    "#consip",
+    "#pa",
+    "#digitale"
+  ],
+  "voiceover": [
+    "Parte l'accordo Consip da 460 milioni di euro per dati e AI nella sanità.",
+    "Le Asl possono comprare servizi senza bandire nuove gare, per 24 mesi.",
+    "Trecentoottanta milioni vanno alle applicazioni, ottanta al supporto, tra Nord e Centro-Sud.",
+    "Gli enti possono ordinare direttamente dai fornitori scelti.",
+    "Sono soldi messi a disposizione, non già spesi. Vedremo cosa comprerà ogni Asl.",
+    "In concreto: per i pazienti non cambia nulla da domani. Segui cosa arriva nella tua regione."
+  ]
+}

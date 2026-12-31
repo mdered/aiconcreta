@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-31-docs-spegni-gemini",
+  "kind": "tool",
+  "created": "2026-12-31T06:30:00+01:00",
+  "story_key": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Google Docs: come *spegnere* i pop-up di Gemini",
+      "sub": "Due modi per togliere i suggerimenti AI mentre scrivi.",
+      "image_prompt": "A single lime toggle switch set into a slab of dark concrete, in the off position, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "In Google Docs compaiono suggerimenti \"scrivi con Gemini\" mentre lavori. Se ti distraggono, puoi ridurli o toglierli."
+    },
+    {
+      "type": "list",
+      "title": "Modo 1: togli la barra in basso",
+      "items": [
+        "Clicca \"Gemini\" nel menu in alto, sopra il documento",
+        "Scegli \"Preferenze barra inferiore\"",
+        "Disattiva la barra: sparisce il box AI in fondo allo schermo"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Modo 2: le funzioni smart",
+      "items": [
+        "Apri Gmail, poi Impostazioni (ingranaggio)",
+        "\"Visualizza tutte le impostazioni\"",
+        "\"Funzioni smart di Google Workspace\", poi gestisci le impostazioni",
+        "Il primo interruttore copre i pop-up Gemini in Docs"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Attenzione",
+      "body": "Le funzioni smart servono anche ad altro: per esempio creano eventi in calendario dalle mail di conferma dei voli. Spegnendole perdi anche quelle. Google continua a provare novità: altri elementi AI potrebbero comparire."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Prova prima il Modo 1: tocca solo la barra di Docs",
+        "Se vuoi di più, usa il Modo 2, ma tieni d'occhio cosa perdi"
+      ]
+    }
+  ],
+  "caption": "I pop-up di Gemini in Google Docs ti disturbano? Si possono togliere.\n\nModo 1: menu Gemini, poi \"Preferenze barra inferiore\" e disattiva la barra. Modo 2: in Gmail, Impostazioni, \"Funzioni smart di Google Workspace\".\n\nIl secondo modo spegne anche altre funzioni utili, come gli eventi creati dalle mail dei voli.\n\nIn concreto: parti dal Modo 1.\n\nI suggerimenti AI mentre scrivi li tieni o li spegni?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#googledocs",
+    "#gemini",
+    "#google",
+    "#produttività",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "I pop-up di Gemini in Google Docs ti danno fastidio? Puoi spegnerli.",
+    "Sono i suggerimenti che compaiono mentre scrivi.",
+    "Primo modo: dal menu Gemini, scegli preferenze barra inferiore e disattiva la barra.",
+    "Secondo modo: in Gmail, apri le impostazioni e cerca le funzioni smart di Google Workspace.",
+    "Attenzione: spegnendole perdi anche altre funzioni utili, come gli eventi creati dalle mail dei voli.",
+    "In concreto: parti dal primo modo. Tocca solo la barra di Docs."
+  ]
+}

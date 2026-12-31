@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-31-playstation-privacy-ai",
+  "kind": "news",
+  "created": "2026-12-31T06:30:00+01:00",
+  "story_key": "https://www.playstation.com/en-us/legal/privacy-policy/",
+  "sources": [
+    {
+      "name": "PlayStation, privacy policy",
+      "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
+    },
+    {
+      "name": "PPC Land",
+      "url": "https://ppc.land/playstations-ai-clause-took-effect-in-september-the-email-came-at-christmas/"
+    },
+    {
+      "name": "Agenda Digitale",
+      "url": "https://www.agendadigitale.eu/sicurezza/privacy/i-nostri-dati-usati-per-addestrare-lai-regalo-alle-big-tech-come-opporsi/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "PlayStation: i tuoi dati possono *addestrare l'AI*",
+      "sub": "Cosa dice la nuova privacy policy di Sony, e cosa puoi fare.",
+      "image_prompt": "A matte black game controller resting on a concrete pedestal, thin lime threads flowing out of it into the dark, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa è cambiato",
+      "body": "La privacy policy di PlayStation (versione 10) dice che Sony può usare i dati personali per sviluppare i suoi servizi, anche \"sviluppando e addestrando modelli di intelligenza artificiale\". Nella versione 9.3 l'AI non c'era."
+    },
+    {
+      "type": "point",
+      "title": "Cosa non sappiamo",
+      "body": "\"Può\" non vuol dire che lo stia già facendo. La policy non dice quali dati userebbe, né per quali modelli."
+    },
+    {
+      "type": "point",
+      "title": "Si può dire di no?",
+      "body": "Tra le sette scelte sulla privacy non ce n'è una sull'addestramento AI. In UE e UK esiste un diritto di opposizione, ma \"in alcune circostanze previste dalla legge\" e l'unico esempio è il marketing diretto."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Apri le impostazioni privacy del tuo account PlayStation e controlla le scelte sui dati",
+        "Per opporti, usa il modulo web di Sony: ha un mese per rispondere",
+        "Fai lo stesso controllo con gli altri servizi che usi: le policy cambiano spesso"
+      ]
+    }
+  ],
+  "caption": "La privacy policy di PlayStation ora cita l'addestramento dell'AI.\n\nSony può usare i dati personali per sviluppare i servizi, anche addestrando modelli di AI. Non dice quali dati né se l'ha già fatto.\n\nNessuna delle sette scelte sulla privacy riguarda l'AI. In UE e UK c'è un diritto di opposizione, ma limitato.\n\nIn concreto: controlla le impostazioni privacy del tuo account e usa il modulo web di Sony se vuoi opporti.\n\nControlli mai le policy dei servizi che usi?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#playstation",
+    "#sony",
+    "#privacy",
+    "#dati",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "La privacy policy di PlayStation ora dice che Sony può usare i tuoi dati per addestrare l'AI.",
+    "Il testo parla di sviluppare e addestrare modelli di intelligenza artificiale. Prima non c'era.",
+    "Può non vuol dire che lo faccia già. Non è chiaro quali dati userebbe.",
+    "Tra le scelte sulla privacy non ce n'è una sull'AI. In Europa c'è un diritto di opposizione, ma limitato.",
+    "In concreto: controlla le impostazioni privacy del tuo account e usa il modulo di Sony per opporti."
+  ]
+}
