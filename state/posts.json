@@ -4637,5 +4637,81 @@
     "sent_at": "2026-12-30T05:34:21+00:00",
     "status": "scheduled",
     "when": "2027-01-06T12:30:00+01:00"
+  },
+  "2026-12-31-docs-spegni-gemini": {
+    "album": [
+      1346,
+      1347,
+      1348,
+      1349,
+      1350,
+      1351,
+      1352
+    ],
+    "created": "2026-12-31T06:30:00+01:00",
+    "hash": "e7a4e7515de56602f77f58503f9c6201a0d8916e42995a9725a1f9e64530b038",
+    "images": [
+      "media/2026-12-31-docs-spegni-gemini/01.jpg",
+      "media/2026-12-31-docs-spegni-gemini/02.jpg",
+      "media/2026-12-31-docs-spegni-gemini/03.jpg",
+      "media/2026-12-31-docs-spegni-gemini/04.jpg",
+      "media/2026-12-31-docs-spegni-gemini/05.jpg",
+      "media/2026-12-31-docs-spegni-gemini/06.jpg",
+      "media/2026-12-31-docs-spegni-gemini/07.jpg"
+    ],
+    "kind": "tool",
+    "msg_id": 1353,
+    "sent_at": "2026-12-31T05:34:11+00:00",
+    "status": "sent"
+  },
+  "2026-12-31-italia-consip-sanita-ai": {
+    "album": [
+      1354,
+      1355,
+      1356,
+      1357,
+      1358,
+      1359,
+      1360
+    ],
+    "created": "2026-12-31T06:30:00+01:00",
+    "hash": "38ade6982b4ac9cafd1b09e70e0e13530340962d4137b519a5eb3926dc616e49",
+    "images": [
+      "media/2026-12-31-italia-consip-sanita-ai/01.jpg",
+      "media/2026-12-31-italia-consip-sanita-ai/02.jpg",
+      "media/2026-12-31-italia-consip-sanita-ai/03.jpg",
+      "media/2026-12-31-italia-consip-sanita-ai/04.jpg",
+      "media/2026-12-31-italia-consip-sanita-ai/05.jpg",
+      "media/2026-12-31-italia-consip-sanita-ai/06.jpg",
+      "media/2026-12-31-italia-consip-sanita-ai/07.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 1361,
+    "sent_at": "2026-12-31T05:34:12+00:00",
+    "status": "sent"
+  },
+  "2026-12-31-playstation-privacy-ai": {
+    "album": [
+      1362,
+      1363,
+      1364,
+      1365,
+      1366,
+      1367
+    ],
+    "created": "2026-12-31T06:30:00+01:00",
+    "hash": "ab8cf1f37547c3242509eb536008e9cb160621b59dded881a111f9329515a655",
+    "images": [
+      "media/2026-12-31-playstation-privacy-ai/01.jpg",
+      "media/2026-12-31-playstation-privacy-ai/02.jpg",
+      "media/2026-12-31-playstation-privacy-ai/03.jpg",
+      "media/2026-12-31-playstation-privacy-ai/04.jpg",
+      "media/2026-12-31-playstation-privacy-ai/05.jpg",
+      "media/2026-12-31-playstation-privacy-ai/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1368,
+    "sent_at": "2026-12-31T05:34:14+00:00",
+    "status": "sent"
   }
 }
