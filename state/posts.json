@@ -4774,6 +4774,12 @@
     ],
     "kind": "news",
     "msg_id": 1380,
+    "reel": {
+      "msg_id": 1398,
+      "status": "scheduled",
+      "video": "media/2027-01-01-claude-test-antifrode/reel.mp4",
+      "when": "2027-01-08T13:00:00+01:00"
+    },
     "sent_at": "2027-01-01T05:34:12+00:00",
     "status": "scheduled",
     "when": "2027-01-08T12:30:00+01:00"
