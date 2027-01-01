@@ -4708,6 +4708,12 @@
     ],
     "kind": "italia",
     "msg_id": 1361,
+    "reel": {
+      "msg_id": 1396,
+      "status": "scheduled",
+      "video": "media/2026-12-31-italia-consip-sanita-ai/reel.mp4",
+      "when": "2027-01-07T13:00:00+01:00"
+    },
     "sent_at": "2026-12-31T05:34:12+00:00",
     "status": "scheduled",
     "when": "2027-01-07T12:30:00+01:00"
@@ -4749,6 +4755,7 @@
       1379
     ],
     "created": "2027-01-01T06:30:00+01:00",
+    "decided_at": "2027-01-01T09:10:20+00:00",
     "hash": "bfcda7a3a06d25351926109318f3e46410de4a32ac76f9c88fa88062a9b57a8b",
     "images": [
       "media/2027-01-01-claude-test-antifrode/01.jpg",
@@ -4762,7 +4769,8 @@
     "kind": "news",
     "msg_id": 1380,
     "sent_at": "2027-01-01T05:34:12+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-08T12:30:00+01:00"
   },
   "2027-01-01-italia-mattarella-ai": {
     "album": [
@@ -4774,6 +4782,7 @@
       1386
     ],
     "created": "2027-01-01T06:30:00+01:00",
+    "decided_at": "2027-01-01T09:10:23+00:00",
     "hash": "3d20cbb0d5af567f844db5f9ac6dc177887e1902edcef4ab41cb25073075dea6",
     "images": [
       "media/2027-01-01-italia-mattarella-ai/01.jpg",
@@ -4786,7 +4795,8 @@
     "kind": "italia",
     "msg_id": 1387,
     "sent_at": "2027-01-01T05:34:13+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-08T18:30:00+01:00"
   },
   "2027-01-01-prompt-testo-tuo": {
     "album": [
@@ -4798,6 +4808,7 @@
       1393
     ],
     "created": "2027-01-01T06:30:00+01:00",
+    "decided_at": "2027-01-01T09:10:24+00:00",
     "hash": "6427e06057de4acf39e9fffc3e0eaa4c1ac30f9ce6e0f3d420a6cde6195c0821",
     "images": [
       "media/2027-01-01-prompt-testo-tuo/01.jpg",
@@ -4810,6 +4821,7 @@
     "kind": "prompt",
     "msg_id": 1394,
     "sent_at": "2027-01-01T05:34:16+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-09T12:30:00+01:00"
   }
 }
