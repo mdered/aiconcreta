@@ -4741,9 +4741,10 @@
     "kind": "news",
     "msg_id": 1368,
     "reel": {
-      "attempts": 1,
-      "error": "Gemini TTS HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. Prep",
-      "status": "make_failed"
+      "msg_id": 1397,
+      "status": "scheduled",
+      "video": "media/2026-12-31-playstation-privacy-ai/reel.mp4",
+      "when": "2027-01-07T21:00:00+01:00"
     },
     "sent_at": "2026-12-31T05:34:14+00:00",
     "status": "scheduled",
