@@ -4725,5 +4725,79 @@
     "msg_id": 1368,
     "sent_at": "2026-12-31T05:34:14+00:00",
     "status": "sent"
+  },
+  "2027-01-01-claude-test-antifrode": {
+    "album": [
+      1373,
+      1374,
+      1375,
+      1376,
+      1377,
+      1378,
+      1379
+    ],
+    "created": "2027-01-01T06:30:00+01:00",
+    "hash": "bfcda7a3a06d25351926109318f3e46410de4a32ac76f9c88fa88062a9b57a8b",
+    "images": [
+      "media/2027-01-01-claude-test-antifrode/01.jpg",
+      "media/2027-01-01-claude-test-antifrode/02.jpg",
+      "media/2027-01-01-claude-test-antifrode/03.jpg",
+      "media/2027-01-01-claude-test-antifrode/04.jpg",
+      "media/2027-01-01-claude-test-antifrode/05.jpg",
+      "media/2027-01-01-claude-test-antifrode/06.jpg",
+      "media/2027-01-01-claude-test-antifrode/07.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1380,
+    "sent_at": "2027-01-01T05:34:12+00:00",
+    "status": "sent"
+  },
+  "2027-01-01-italia-mattarella-ai": {
+    "album": [
+      1381,
+      1382,
+      1383,
+      1384,
+      1385,
+      1386
+    ],
+    "created": "2027-01-01T06:30:00+01:00",
+    "hash": "3d20cbb0d5af567f844db5f9ac6dc177887e1902edcef4ab41cb25073075dea6",
+    "images": [
+      "media/2027-01-01-italia-mattarella-ai/01.jpg",
+      "media/2027-01-01-italia-mattarella-ai/02.jpg",
+      "media/2027-01-01-italia-mattarella-ai/03.jpg",
+      "media/2027-01-01-italia-mattarella-ai/04.jpg",
+      "media/2027-01-01-italia-mattarella-ai/05.jpg",
+      "media/2027-01-01-italia-mattarella-ai/06.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 1387,
+    "sent_at": "2027-01-01T05:34:13+00:00",
+    "status": "sent"
+  },
+  "2027-01-01-prompt-testo-tuo": {
+    "album": [
+      1388,
+      1389,
+      1390,
+      1391,
+      1392,
+      1393
+    ],
+    "created": "2027-01-01T06:30:00+01:00",
+    "hash": "6427e06057de4acf39e9fffc3e0eaa4c1ac30f9ce6e0f3d420a6cde6195c0821",
+    "images": [
+      "media/2027-01-01-prompt-testo-tuo/01.jpg",
+      "media/2027-01-01-prompt-testo-tuo/02.jpg",
+      "media/2027-01-01-prompt-testo-tuo/03.jpg",
+      "media/2027-01-01-prompt-testo-tuo/04.jpg",
+      "media/2027-01-01-prompt-testo-tuo/05.jpg",
+      "media/2027-01-01-prompt-testo-tuo/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 1394,
+    "sent_at": "2027-01-01T05:34:16+00:00",
+    "status": "sent"
   }
 }
