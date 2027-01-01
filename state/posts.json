@@ -4316,8 +4316,11 @@
     "permalink": "https://www.instagram.com/p/DhptXEcif3N/",
     "published_at": "2027-01-01T11:36:13+00:00",
     "reel": {
+      "media_id": "18119884313273277",
       "msg_id": 1278,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhpwoTNBaBa/",
+      "published_at": "2027-01-01T12:05:08+00:00",
+      "status": "published",
       "video": "media/2026-12-27-prompt-rientro-mail/reel.mp4",
       "when": "2027-01-01T13:00:00+01:00"
     },
