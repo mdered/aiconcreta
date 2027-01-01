@@ -4838,9 +4838,10 @@
     "kind": "prompt",
     "msg_id": 1394,
     "reel": {
-      "attempts": 2,
-      "error": "Chrome did not start (google-chrome)",
-      "status": "make_failed"
+      "msg_id": 1400,
+      "status": "scheduled",
+      "video": "media/2027-01-01-prompt-testo-tuo/reel.mp4",
+      "when": "2027-01-09T13:00:00+01:00"
     },
     "sent_at": "2027-01-01T05:34:16+00:00",
     "status": "scheduled",
