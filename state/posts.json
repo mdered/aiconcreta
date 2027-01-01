@@ -4311,7 +4311,10 @@
       "media/2026-12-27-prompt-rientro-mail/06.jpg"
     ],
     "kind": "prompt",
+    "media_id": "18111230936346116",
     "msg_id": 1243,
+    "permalink": "https://www.instagram.com/p/DhptXEcif3N/",
+    "published_at": "2027-01-01T11:36:13+00:00",
     "reel": {
       "msg_id": 1278,
       "status": "scheduled",
@@ -4319,7 +4322,7 @@
       "when": "2027-01-01T13:00:00+01:00"
     },
     "sent_at": "2026-12-27T05:33:45+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2027-01-01T12:30:00+01:00"
   },
   "2026-12-27-studio-chatbot-consigli-medici": {
