@@ -4676,7 +4676,7 @@
     "msg_id": 1353,
     "reel": {
       "msg_id": 1395,
-      "status": "scheduled",
+      "status": "skipped",
       "video": "media/2026-12-31-docs-spegni-gemini/reel.mp4",
       "when": "2027-01-06T21:00:00+01:00"
     },
@@ -4740,6 +4740,11 @@
     ],
     "kind": "news",
     "msg_id": 1368,
+    "reel": {
+      "attempts": 1,
+      "error": "Gemini TTS HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. Prep",
+      "status": "make_failed"
+    },
     "sent_at": "2026-12-31T05:34:14+00:00",
     "status": "scheduled",
     "when": "2027-01-07T18:30:00+01:00"
