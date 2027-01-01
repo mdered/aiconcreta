@@ -1,0 +1,58 @@
+{
+  "kind": "prompt",
+  "created": "2027-01-01T06:30:00+01:00",
+  "story_key": "evergreen:prompt-testo-tuo",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Un testo che suona da robot? *Fallo tuo*",
+      "sub": "Il prompt per rendere naturale una bozza scritta dall'AI.",
+      "image_prompt": "A rough concrete slab being hand-sanded on one side, a lime glow on the smooth edge, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Le bozze dell'AI sono corrette ma generiche: frasi lunghe, parole da brochure. Chi legge se ne accorge."
+    },
+    {
+      "type": "prompt",
+      "title": "Incolla la bozza, poi scrivi:",
+      "prompt": "Ecco una bozza: [testo].\nRiscrivila come parlo io: frasi corte, parole semplici, niente formule da brochure.\nEcco un mio testo di esempio: [2-3 frasi tue].\nNon aggiungere fatti nuovi. Segnalami le frasi che hai cambiato di più."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Il tuo esempio dà il tono da imitare",
+        "\"Non aggiungere fatti\" evita invenzioni",
+        "Vedi cosa è cambiato e decidi tu"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Tieni 2-3 frasi tue da incollare ogni volta",
+        "Rileggi ad alta voce: se non lo diresti, cambialo",
+        "Controlla nomi, date e cifre prima di inviare"
+      ]
+    }
+  ],
+  "caption": "La bozza dell'AI è corretta ma sembra scritta da un robot?\n\nIncolla la bozza e 2-3 frasi tue nel prompt della slide 3: l'AI la riscrive col tuo tono, senza aggiungere fatti.\n\nIn concreto: rileggi ad alta voce. Se non lo diresti, cambialo.\n\nQual è la parola da robot che ti dà più fastidio?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#scrittura",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "Una bozza dell'AI che suona da robot? Ecco come renderla tua.",
+    "Le bozze dell'AI sono corrette, ma generiche.",
+    "Incolla la bozza e due o tre frasi scritte da te. Chiedi di riscrivere con il tuo tono.",
+    "Le chiedi di non aggiungere fatti nuovi, e di dirti cosa ha cambiato.",
+    "In concreto: rileggi ad alta voce. Se non lo diresti, cambialo."
+  ],
+  "id": "2027-01-01-prompt-testo-tuo"
+}

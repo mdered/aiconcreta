@@ -1,0 +1,67 @@
+{
+  "kind": "italia",
+  "created": "2027-01-01T06:30:00+01:00",
+  "story_key": "https://www.open.online/2026/12/31/discorso-fine-anno-2026-mattarella-testo-integrale/",
+  "sources": [
+    {
+      "name": "Open (testo integrale)",
+      "url": "https://www.open.online/2026/12/31/discorso-fine-anno-2026-mattarella-testo-integrale/"
+    },
+    {
+      "name": "Il Post",
+      "url": "https://www.ilpost.it/2026/12/31/mattarella-discorso-fine-anno-2026/"
+    },
+    {
+      "name": "Agenda Digitale",
+      "url": "https://www.agendadigitale.eu/cultura-digitale/le-accuse-di-mattarella-ai-signori-dellai-tema-chiave-2027/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Mattarella: un augurio scritto dall'AI *sarebbe un falso*",
+      "sub": "Il messaggio di fine anno 2026 parla anche di intelligenza artificiale.",
+      "image_prompt": "A blank sheet of paper resting on a concrete pedestal, a single lime pen laid across it, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "L'esempio del Presidente",
+      "body": "Nel messaggio del 31 dicembre, Mattarella ha immaginato di chiedere a un'AI di scrivere gli auguri. Avrebbe fatto un testo elegante, ma \"un falso perché privo d'anima\"."
+    },
+    {
+      "type": "point",
+      "title": "Il rimprovero alle aziende",
+      "body": "Secondo Mattarella, chi sviluppa l'AI ha messo al centro non la persona umana ma \"il successo, l'ambizione del primato e soprattutto il profitto\"."
+    },
+    {
+      "type": "point",
+      "title": "Benefici e rischi",
+      "body": "Ha riconosciuto i grandi benefici dell'AI, che però rischiano di \"declinare in senso negativo\". Ha parlato anche di una \"subalternità\" a questi prodotti, usati senza regolarne lo sviluppo."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Usa l'AI per la bozza, ma rileggi e firma tu",
+        "Per gli auguri e i messaggi personali, scrivi con parole tue",
+        "Controlla sempre ciò che l'AI produce prima di inviarlo"
+      ]
+    }
+  ],
+  "caption": "Mattarella sull'AI: un augurio scritto da una macchina sarebbe \"un falso perché privo d'anima\".\n\nNel messaggio di fine anno 2026 ha criticato le aziende che sviluppano l'AI: al centro, dice, hanno messo \"il successo, l'ambizione del primato e soprattutto il profitto\". E ha parlato di benefici che rischiano di \"declinare in senso negativo\".\n\nIn concreto: l'AI aiuta con la bozza, il messaggio importante lo firmi tu.\n\nI tuoi auguri li hai scritti a mano o con l'AI?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#mattarella",
+    "#italia",
+    "#tecnologia",
+    "#lavoro"
+  ],
+  "voiceover": [
+    "Mattarella dice che un augurio scritto dall'AI sarebbe un falso.",
+    "Nel messaggio di fine anno ha fatto questo esempio. Un testo elegante, ma privo d'anima.",
+    "Ha criticato le aziende dell'AI: al centro hanno messo il profitto, non la persona.",
+    "E ha parlato di benefici che rischiano di diventare negativi.",
+    "In concreto: usa l'AI per la bozza, ma il messaggio importante lo firmi tu."
+  ],
+  "id": "2027-01-01-italia-mattarella-ai"
+}

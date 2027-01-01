@@ -1,0 +1,74 @@
+{
+  "kind": "news",
+  "created": "2027-01-01T06:30:00+01:00",
+  "story_key": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "sources": [
+    {
+      "name": "Anthropic (pagina di supporto)",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "name": "Slashdot",
+      "url": "https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Claude Desktop: il test che *raccoglieva dati* sul tuo PC",
+      "sub": "Anthropic lo ha spento. Ecco cosa raccoglieva e cosa fare.",
+      "image_prompt": "A small concrete computer-shaped block with a single lime magnifying glass hovering over it, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cosa è successo",
+      "body": "Dal 15 al 27 dicembre Anthropic ha fatto un \"test antifrode\" nell'app Claude Desktop, su meno del 10% degli account Free, Pro, Max e Ultra. Ora è spento."
+    },
+    {
+      "type": "list",
+      "title": "Cosa poteva raccogliere",
+      "items": [
+        "Numeri identificativi del dispositivo, cifrati sul tuo computer",
+        "Processore, scheda grafica, sistema operativo",
+        "Se il disco è cifrato e se c'è un antivirus",
+        "Se usi una VPN o un proxy"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Cosa dice Anthropic",
+      "body": "Il test non ha letto chat, documenti o testo digitato. Serviva contro gli account falsi rivenduti. Il codice però era \"broader than the test required\", più ampio del necessario. I dati raccolti vengono cancellati."
+    },
+    {
+      "type": "point",
+      "title": "Chi era escluso",
+      "body": "Team, Enterprise e API non erano inclusi. Un account personale usato su un PC di lavoro poteva esserlo. Anche le app per iPhone e Android avevano codice simile, ora spento."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Aggiorna Claude Desktop: di solito lo fa da sola",
+        "Versione stabile: 20.3155.2 o successiva",
+        "Su app mobile non serve fare nulla: arriveranno gli aggiornamenti"
+      ]
+    }
+  ],
+  "caption": "Claude Desktop ha raccolto dati sul tuo PC senza dirlo? Anthropic ha spento il test.\n\nDal 15 al 27 dicembre, su meno del 10% degli account Free, Pro, Max e Ultra, un test antifrode raccoglieva dati del dispositivo: modello, cifratura del disco, antivirus, VPN. Anthropic dice che non leggeva chat e documenti, e che cancella i dati.\n\nIn concreto: aggiorna Claude Desktop (stabile: 20.3155.2 o successiva).\n\nTi fidi di un'app che fa test senza avvisarti?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#claude",
+    "#anthropic",
+    "#privacy",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "Claude Desktop ha fatto un test che raccoglieva dati sul tuo computer. Ora è spento.",
+    "Dal quindici al ventisette dicembre, su meno del dieci per cento degli account.",
+    "Raccoglieva dati del dispositivo, come la cifratura del disco e l'uso di una VPN.",
+    "Anthropic dice che non leggeva chat o documenti, e che cancella i dati.",
+    "Anche le app per iPhone e Android avevano codice simile. Ora è spento.",
+    "In concreto: aggiorna Claude Desktop. Di solito lo fa da sola."
+  ],
+  "id": "2027-01-01-claude-test-antifrode"
+}
