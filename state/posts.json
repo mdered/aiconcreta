@@ -4661,6 +4661,7 @@
       1352
     ],
     "created": "2026-12-31T06:30:00+01:00",
+    "decided_at": "2027-01-01T09:08:19+00:00",
     "hash": "e7a4e7515de56602f77f58503f9c6201a0d8916e42995a9725a1f9e64530b038",
     "images": [
       "media/2026-12-31-docs-spegni-gemini/01.jpg",
@@ -4673,8 +4674,15 @@
     ],
     "kind": "tool",
     "msg_id": 1353,
+    "reel": {
+      "msg_id": 1395,
+      "status": "scheduled",
+      "video": "media/2026-12-31-docs-spegni-gemini/reel.mp4",
+      "when": "2027-01-06T21:00:00+01:00"
+    },
     "sent_at": "2026-12-31T05:34:11+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-06T18:30:00+01:00"
   },
   "2026-12-31-italia-consip-sanita-ai": {
     "album": [
@@ -4687,6 +4695,7 @@
       1360
     ],
     "created": "2026-12-31T06:30:00+01:00",
+    "decided_at": "2027-01-01T09:08:20+00:00",
     "hash": "38ade6982b4ac9cafd1b09e70e0e13530340962d4137b519a5eb3926dc616e49",
     "images": [
       "media/2026-12-31-italia-consip-sanita-ai/01.jpg",
@@ -4700,7 +4709,8 @@
     "kind": "italia",
     "msg_id": 1361,
     "sent_at": "2026-12-31T05:34:12+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-07T12:30:00+01:00"
   },
   "2026-12-31-playstation-privacy-ai": {
     "album": [
@@ -4712,6 +4722,7 @@
       1367
     ],
     "created": "2026-12-31T06:30:00+01:00",
+    "decided_at": "2027-01-01T09:08:20+00:00",
     "hash": "ab8cf1f37547c3242509eb536008e9cb160621b59dded881a111f9329515a655",
     "images": [
       "media/2026-12-31-playstation-privacy-ai/01.jpg",
@@ -4724,7 +4735,8 @@
     "kind": "news",
     "msg_id": 1368,
     "sent_at": "2026-12-31T05:34:14+00:00",
-    "status": "sent"
+    "status": "scheduled",
+    "when": "2027-01-07T18:30:00+01:00"
   },
   "2027-01-01-claude-test-antifrode": {
     "album": [
