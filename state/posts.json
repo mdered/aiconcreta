@@ -4349,7 +4349,10 @@
       "media/2026-12-27-studio-chatbot-consigli-medici/06.jpg"
     ],
     "kind": "news",
+    "media_id": "18111549506200030",
     "msg_id": 1250,
+    "permalink": "https://www.instagram.com/p/DhqWi3WGpFg/",
+    "published_at": "2027-01-01T17:36:05+00:00",
     "reel": {
       "msg_id": 1279,
       "status": "scheduled",
@@ -4357,7 +4360,7 @@
       "when": "2027-01-01T21:00:00+01:00"
     },
     "sent_at": "2026-12-27T05:33:46+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2027-01-01T18:30:00+01:00"
   },
   "2026-12-28-gemini-crittografia-limiti": {
