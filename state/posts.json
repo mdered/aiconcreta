@@ -4427,7 +4427,10 @@
       "media/2026-12-28-italia-mercato-ai-2-miliardi/06.jpg"
     ],
     "kind": "italia",
+    "media_id": "18365098174219243",
     "msg_id": 1269,
+    "permalink": "https://www.instagram.com/p/Dhs7WiKDy42/",
+    "published_at": "2027-01-02T17:36:13+00:00",
     "reel": {
       "msg_id": 1281,
       "status": "scheduled",
@@ -4435,7 +4438,7 @@
       "when": "2027-01-02T21:00:00+01:00"
     },
     "sent_at": "2026-12-28T05:34:48+00:00",
-    "status": "scheduled",
+    "status": "published",
     "when": "2027-01-02T18:30:00+01:00"
   },
   "2026-12-28-prompt-reclamo": {
