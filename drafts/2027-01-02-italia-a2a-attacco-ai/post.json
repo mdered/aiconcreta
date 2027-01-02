@@ -1,0 +1,74 @@
+{
+  "kind": "italia",
+  "created": "2027-01-02T06:30:00+01:00",
+  "story_key": "https://www.ilsole24ore.com/art/attacco-informatico-ad-a2a-violati-dati-anagrafici-e-contatto-AJbocG2C",
+  "sources": [
+    {
+      "name": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/attacco-informatico-ad-a2a-violati-dati-anagrafici-e-contatto-AJbocG2C"
+    },
+    {
+      "name": "Cremonaoggi",
+      "url": "https://www.cremonaoggi.it/2027/01/01/attacco-hacker-ad-a2a-attraverso-lia-violati-dati-anagrafici-e-di-contatto-dei-clienti/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "A2A: attacco *con l'AI*, dati di alcuni clienti violati",
+      "sub": "Cosa dice l'azienda e cosa fare se sei cliente.",
+      "image_prompt": "A concrete vault door slightly ajar on a pedestal, a thin lime light leaking through the gap, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è successo",
+      "body": "A2A ha comunicato una violazione dei dati di alcuni clienti di A2A Energia, dopo un attacco informatico del 24 dicembre."
+    },
+    {
+      "type": "list",
+      "title": "Quali dati",
+      "items": [
+        "Di solito nome, cognome, codice fiscale, telefono o email",
+        "Solo in pochi casi altre informazioni",
+        "Toccati i server di sito, area clienti e app MyA2A"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Il ruolo dell'AI",
+      "body": "A2A dice che l'attacco è stato fatto con l'uso dell'intelligenza artificiale. E parla di oltre 100 attacchi tra il 23 e il 28 dicembre, contro 6 nello stesso periodo dell'anno scorso."
+    },
+    {
+      "type": "point",
+      "title": "Sito e app",
+      "body": "Sito, area clienti e app sono stati spenti per precauzione. A2A prevede che tornino online nei prossimi giorni."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se sei cliente A2A Energia, aspetta la comunicazione dell'azienda",
+        "Diffida di email, SMS e telefonate su contratti o rimborsi, anche se dicono di essere A2A",
+        "Nel dubbio, contatta A2A solo dai canali ufficiali"
+      ]
+    }
+  ],
+  "caption": "A2A: violati i dati di alcuni clienti Energia. L'azienda parla di un attacco fatto con l'AI.\n\nL'attacco è del 24 dicembre. Di solito sono coinvolti nome, cognome, codice fiscale, telefono o email. Sito, area clienti e app sono spenti per precauzione.\n\nA2A segnala oltre 100 attacchi tra il 23 e il 28 dicembre, contro 6 un anno prima.\n\nIn concreto: se sei cliente, diffida di messaggi e chiamate non richiesti, anche se dicono di essere A2A.\n\nTi è mai arrivato un messaggio sospetto che sembrava vero?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#a2a",
+    "#cybersecurity",
+    "#privacy",
+    "#truffe",
+    "#italia"
+  ],
+  "voiceover": [
+    "A2A ha subito un attacco informatico. L'azienda dice che è stato fatto con l'AI.",
+    "Sono stati violati i dati di alcuni clienti di A2A Energia.",
+    "Di solito nome, cognome, codice fiscale, telefono o email.",
+    "A2A parla di oltre cento attacchi in sei giorni. Un anno fa erano sei.",
+    "Sito e app sono spenti per precauzione, e torneranno nei prossimi giorni.",
+    "In concreto: se sei cliente, diffida di messaggi e chiamate non richiesti."
+  ],
+  "id": "2027-01-02-italia-a2a-attacco-ai"
+}

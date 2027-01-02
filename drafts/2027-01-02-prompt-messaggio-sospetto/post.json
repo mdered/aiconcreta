@@ -1,0 +1,59 @@
+{
+  "kind": "prompt",
+  "created": "2027-01-02T06:30:00+01:00",
+  "story_key": "evergreen:prompt-messaggio-sospetto",
+  "sources": [],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Un messaggio sospetto? *Fatti dare un secondo parere*",
+      "sub": "Il prompt per riconoscere i segnali di una truffa.",
+      "image_prompt": "A concrete magnifying lens resting on a folded paper note, a lime glow under the glass, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Il problema",
+      "body": "Email e SMS truffa sembrano sempre più credibili. Un secondo parere veloce aiuta a fermarsi prima di cliccare."
+    },
+    {
+      "type": "prompt",
+      "title": "Incolla il messaggio, poi scrivi:",
+      "prompt": "Ecco un messaggio che ho ricevuto: [testo].\nElenca i segnali che potrebbero indicare una truffa.\nDimmi cosa verificare, senza cliccare sui link.\nSe non puoi esserne certo, dillo."
+    },
+    {
+      "type": "list",
+      "title": "Perché funziona",
+      "items": [
+        "Ti dà segnali concreti, non un verdetto",
+        "\"Senza cliccare\" ti porta a verificare da fuori",
+        "Ammette l'incertezza: la decisione resta tua"
+      ]
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Non incollare codici, password o dati bancari",
+        "Verifica sempre dal sito o dal numero ufficiale",
+        "L'AI può sbagliare: nel dubbio, non cliccare"
+      ]
+    }
+  ],
+  "caption": "Ti arriva un messaggio che sembra vero ma qualcosa non torna?\n\nIncolla il testo nel prompt della slide 3: l'AI elenca i segnali sospetti e cosa verificare, senza cliccare sui link.\n\nIn concreto: non incollare mai codici o password, e verifica dal canale ufficiale.\n\nQual è il messaggio più strano che hai ricevuto?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#chatgpt",
+    "#prompt",
+    "#truffe",
+    "#sicurezza",
+    "#phishing"
+  ],
+  "voiceover": [
+    "Un messaggio sospetto? Chiedi un secondo parere all'AI, prima di cliccare.",
+    "Le truffe sembrano sempre più credibili.",
+    "Incolla il testo e chiedi i segnali di truffa, senza cliccare sui link.",
+    "Le chiedi anche di dirti quando non è sicura.",
+    "In concreto: non incollare mai codici o password, e verifica dal canale ufficiale."
+  ],
+  "id": "2027-01-02-prompt-messaggio-sospetto"
+}

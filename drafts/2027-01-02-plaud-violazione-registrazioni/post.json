@@ -1,0 +1,65 @@
+{
+  "kind": "news",
+  "created": "2027-01-02T06:30:00+01:00",
+  "story_key": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+  "sources": [
+    {
+      "name": "9to5Google",
+      "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/"
+    }
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Plaud: un hacker ha visto *registrazioni e riassunti* AI",
+      "sub": "Il registratore AI avvisa i clienti di una violazione.",
+      "image_prompt": "A concrete cassette-like block cracked open on a pedestal, lime light spilling from the crack, empty dark space below."
+    },
+    {
+      "type": "point",
+      "title": "Cos'è successo",
+      "body": "Plaud, che produce registratori con AI, ha rilevato attività non autorizzata nel suo archivio cloud AWS. Il 31 dicembre ha stabilito che sono coinvolti file di alcuni clienti."
+    },
+    {
+      "type": "list",
+      "title": "Cosa è stato visto",
+      "items": [
+        "Registrazioni",
+        "Trascrizioni",
+        "Riassunti fatti dall'AI",
+        "I dati cambiano da cliente a cliente"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Cosa dice Plaud",
+      "body": "\"Non abbiamo prove che i dati coinvolti siano stati usati in modo illecito.\" Il problema su AWS, dice, è stato risolto."
+    },
+    {
+      "type": "concreto",
+      "items": [
+        "Se usi Plaud, cerca la sua email: conferma se i tuoi dati sono coinvolti",
+        "Rivedi cosa hai registrato: riunioni, temi medici, legali",
+        "Registra solo con il consenso di chi parla"
+      ]
+    }
+  ],
+  "caption": "Plaud avvisa: un hacker ha avuto accesso a registrazioni, trascrizioni e riassunti AI di alcuni clienti.\n\nL'azienda ha visto attività non autorizzata nel cloud AWS. Il 31 dicembre ha confermato che sono coinvolti file di alcuni clienti. Plaud dice di non avere prove di un uso illecito dei dati.\n\nIn concreto: se usi Plaud, cerca la sua email per sapere se sei coinvolto.\n\nCosa ti senti di far registrare a un'app?",
+  "hashtags": [
+    "#intelligenzaartificiale",
+    "#ai",
+    "#plaud",
+    "#privacy",
+    "#cybersecurity",
+    "#sicurezza",
+    "#tecnologia"
+  ],
+  "voiceover": [
+    "Un hacker ha avuto accesso a registrazioni e riassunti AI di alcuni clienti Plaud.",
+    "Plaud produce registratori con AI. Ha visto attività non autorizzata nel suo cloud.",
+    "Sono coinvolte registrazioni, trascrizioni e riassunti. I dati cambiano da cliente a cliente.",
+    "Plaud dice di non avere prove di un uso illecito.",
+    "In concreto: se usi Plaud, cerca la sua email per sapere se sei coinvolto."
+  ],
+  "id": "2027-01-02-plaud-violazione-registrazioni"
+}
