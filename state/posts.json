@@ -4394,8 +4394,11 @@
     "permalink": "https://www.instagram.com/p/DhsSMkSD5Gf/",
     "published_at": "2027-01-02T11:36:36+00:00",
     "reel": {
+      "media_id": "18085152011418190",
       "msg_id": 1280,
-      "status": "scheduled",
+      "permalink": "https://www.instagram.com/reel/DhsVa0UhQ6J/",
+      "published_at": "2027-01-02T12:05:03+00:00",
+      "status": "published",
       "video": "media/2026-12-28-gemini-crittografia-limiti/reel.mp4",
       "when": "2027-01-02T13:00:00+01:00"
     },
