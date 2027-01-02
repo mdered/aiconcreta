@@ -4858,5 +4858,79 @@
     "sent_at": "2027-01-01T05:34:16+00:00",
     "status": "scheduled",
     "when": "2027-01-09T12:30:00+01:00"
+  },
+  "2027-01-02-italia-a2a-attacco-ai": {
+    "album": [
+      1405,
+      1406,
+      1407,
+      1408,
+      1409,
+      1410,
+      1411
+    ],
+    "created": "2027-01-02T06:30:00+01:00",
+    "hash": "77950b19c2df2f2df41bf4718558d306c5bcd8f59c900529508b721f74471b49",
+    "images": [
+      "media/2027-01-02-italia-a2a-attacco-ai/01.jpg",
+      "media/2027-01-02-italia-a2a-attacco-ai/02.jpg",
+      "media/2027-01-02-italia-a2a-attacco-ai/03.jpg",
+      "media/2027-01-02-italia-a2a-attacco-ai/04.jpg",
+      "media/2027-01-02-italia-a2a-attacco-ai/05.jpg",
+      "media/2027-01-02-italia-a2a-attacco-ai/06.jpg",
+      "media/2027-01-02-italia-a2a-attacco-ai/07.jpg"
+    ],
+    "kind": "italia",
+    "msg_id": 1412,
+    "sent_at": "2027-01-02T05:34:13+00:00",
+    "status": "sent"
+  },
+  "2027-01-02-plaud-violazione-registrazioni": {
+    "album": [
+      1413,
+      1414,
+      1415,
+      1416,
+      1417,
+      1418
+    ],
+    "created": "2027-01-02T06:30:00+01:00",
+    "hash": "94e42822ef8ec08f63ca7dc7c1a197573cbf270fde35a2c9d48d432c98631150",
+    "images": [
+      "media/2027-01-02-plaud-violazione-registrazioni/01.jpg",
+      "media/2027-01-02-plaud-violazione-registrazioni/02.jpg",
+      "media/2027-01-02-plaud-violazione-registrazioni/03.jpg",
+      "media/2027-01-02-plaud-violazione-registrazioni/04.jpg",
+      "media/2027-01-02-plaud-violazione-registrazioni/05.jpg",
+      "media/2027-01-02-plaud-violazione-registrazioni/06.jpg"
+    ],
+    "kind": "news",
+    "msg_id": 1419,
+    "sent_at": "2027-01-02T05:34:14+00:00",
+    "status": "sent"
+  },
+  "2027-01-02-prompt-messaggio-sospetto": {
+    "album": [
+      1420,
+      1421,
+      1422,
+      1423,
+      1424,
+      1425
+    ],
+    "created": "2027-01-02T06:30:00+01:00",
+    "hash": "26d2ebbb2d1686547910eb994e608df1564d117a767cb1efc7011f06abbd1ca4",
+    "images": [
+      "media/2027-01-02-prompt-messaggio-sospetto/01.jpg",
+      "media/2027-01-02-prompt-messaggio-sospetto/02.jpg",
+      "media/2027-01-02-prompt-messaggio-sospetto/03.jpg",
+      "media/2027-01-02-prompt-messaggio-sospetto/04.jpg",
+      "media/2027-01-02-prompt-messaggio-sospetto/05.jpg",
+      "media/2027-01-02-prompt-messaggio-sospetto/06.jpg"
+    ],
+    "kind": "prompt",
+    "msg_id": 1426,
+    "sent_at": "2027-01-02T05:34:16+00:00",
+    "status": "sent"
   }
 }
